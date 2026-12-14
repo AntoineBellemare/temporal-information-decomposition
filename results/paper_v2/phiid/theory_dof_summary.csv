@@ -1,0 +1,29 @@
+quantity,value
+linear rank of the 16 atoms over random triples,10.0
+number of reversal+swap orbits,10.0
+"Jacobian rank wrt (a,b,c): max over 2000 points",3.0
+"Jacobian rank wrt (a,b,c): fraction of points with rank 3",1.0
+principal components for 95% variance (covariance PCA),5.0
+principal components for 99% variance (covariance PCA),8.0
+principal components for 99% variance (correlation PCA),9.0
+mean number of atoms that are exactly zero per triple,5.291267900309588
+min number of exactly-zero atoms per triple,3.0
+number of min() branches visited,12.0
+max linear rank within one branch,6.0
+n random admissible triples,70739.0
+fraction of triples with rtr exactly zero,0.0
+fraction of triples with rtx exactly zero,0.7264733739521338
+fraction of triples with rty exactly zero,0.5923041038182615
+fraction of triples with rts exactly zero,0.0
+fraction of triples with xtr exactly zero,0.5923041038182615
+fraction of triples with xtx exactly zero,0.6652907165778424
+fraction of triples with xty exactly zero,0.2735266260478661
+fraction of triples with xts exactly zero,0.10729583398125504
+fraction of triples with ytr exactly zero,0.7264733739521338
+fraction of triples with ytx exactly zero,0.4076958961817385
+fraction of triples with yty exactly zero,0.6652907165778424
+fraction of triples with yts exactly zero,0.21365866071049916
+fraction of triples with str exactly zero,0.0
+fraction of triples with stx exactly zero,0.21365866071049916
+fraction of triples with sty exactly zero,0.10729583398125504
+fraction of triples with sts exactly zero,0.0

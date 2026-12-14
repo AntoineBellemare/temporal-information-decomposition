@@ -1,0 +1,9 @@
+process,n_tau,linear_rank,pcs_for_99pct_var,n_atoms_identically_zero,atoms_nonzero,atoms_ever_negative,frac_tau_with_negative_atom,max_abs_net_integration_balance
+ar1_0.5,40,3,1,12,rtr rtx ytr ytx,,0.0,1.0408340855860843e-17
+ar1_0.9,40,3,2,12,rtr rtx ytr ytx,,0.0,4.5102810375396984e-17
+ar1_0.99,40,3,1,12,rtr rtx ytr ytx,,0.0,5.551115123125783e-17
+ar2_osc,40,10,5,0,rtr rtx rty rts xtr xtx xty xts ytr ytx yty yts str stx sty sts,xty xts ytx yts stx sty,0.425,2.220446049250313e-16
+ar2_v1,40,6,2,7,rtr rtx rts ytr ytx yts str stx sts,ytx,0.025,1.3877787807814457e-17
+sine_T20,40,6,5,0,rtr rtx rty rts xtr xtx xty xts ytr ytx yty yts str stx sty sts,xty xts yts stx sty,0.9,3.3306690738754696e-16
+powerlaw,40,6,2,7,rtr rtx rts ytr ytx yts str stx sts,yts stx,0.025,6.938893903907228e-18
+ar1_plus_osc,40,10,5,0,rtr rtx rty rts xtr xtx xty xts ytr ytx yty yts str stx sty sts,xty xts ytx yts stx sty,0.325,5.551115123125783e-17

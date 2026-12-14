@@ -1,0 +1,41 @@
+check,item,value_a,label_a,value_b,label_b,value_c,label_c
+v1_fig4_ar1_0.9_tau5,rtr,0.02,v1 printed value (labelled bits),0.021657945783991935,closed form in nats,0.031245810978407198,closed form in bits
+v1_fig4_ar1_0.9_tau5,rtx,0.04,v1 printed value (labelled bits),0.043155369907762996,closed form in nats,0.06226003815365848,closed form in bits
+v1_fig4_ar1_0.9_tau5,ytr,0.04,v1 printed value (labelled bits),0.043155369907762996,closed form in nats,0.06226003815365848,closed form in bits
+v1_fig4_ar1_0.9_tau5,ytx,0.1,v1 printed value (labelled bits),0.10640721995372632,closed form in nats,0.15351316854202213,closed form in bits
+discrete_internal_vs_public_binary_input,"max abs difference (bits), noisy XOR, N=100000, seed 104",0.0,bits,,,,
+discrete_internal_on_continuous_input,raises KeyError,,internal route does not binarise; public route binarises at the mean,,,,
+ccs_runs_ar1_0.9_tau1,sum of 16 atoms minus TDMI (nats),-2.220446049250313e-16,nats,-0.01668099295549468,most negative CCS atom (nats),0.0011022765430538373,max |atom - reversal+swap partner| (nats)
+ccs_atoms_ar1_0.9_tau1,rtr,0.4119708717662879,CCS (nats),0.3816626164271802,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,rtx,0.15218196701708123,CCS (nats),0.15414993848591033,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,rty,-0.012769046996293488,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,rts,0.012800661495466709,CCS (nats),2.7741973962762733e-06,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,xtr,-0.012601061977130257,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,xtx,-0.01573922189314824,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,xty,-0.004938146365683885,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,xts,0.004909306063906941,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,ytr,0.15328424356013506,CCS (nats),0.1541424589474545,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,ytx,0.11449731941525249,CCS (nats),0.14197938789821155,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,yty,-0.01668099295549468,CCS (nats),-2.220512664630252e-20,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,yts,0.016650567479493034,CCS (nats),-1.5851742246996615e-06,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,str,0.012631268219562779,CCS (nats),2.813303796619565e-06,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,stx,0.015710243143409353,CCS (nats),-1.5858111029876808e-06,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,sty,0.004910753427047984,CCS (nats),2.442563931093277e-20,MMI (nats),,
+ccs_atoms_ar1_0.9_tau1,sts,-0.004880326989058208,CCS (nats),1.5861362128320659e-06,MMI (nats),,
+ccs_runs_ar1_0.9_tau5,sum of 16 atoms minus TDMI (nats),5.551115123125783e-17,nats,-0.015526494192472736,most negative CCS atom (nats),0.00026031565657673623,max |atom - reversal+swap partner| (nats)
+ccs_atoms_ar1_0.9_tau5,rtr,0.03878166367818668,CCS (nats),0.02098884700850808,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,rtx,0.05081280360458512,CCS (nats),0.043638550557949844,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,rty,-0.00945360408207984,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,rts,0.009449363480730427,CCS (nats),1.0291445477326233e-05,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,xtr,-0.00944057552384115,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,xtx,-0.015526494192472736,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,xty,0.00110136293624239,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,xts,-0.001086830889415651,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,ytr,0.050587688885835765,CCS (nats),0.04366072293753853,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,ytx,0.07564292828262488,CCS (nats),0.107536963947236,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,yty,-0.015266178535896,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,yts,0.01527678107705462,CCS (nats),-3.929505668121401e-06,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,str,0.009436623728886057,CCS (nats),1.039511050560525e-05,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,stx,0.015536967741642918,CCS (nats),-3.873356290516211e-06,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,sty,-0.0010870160307816915,CCS (nats),0.0,MMI (nats),,
+ccs_atoms_ar1_0.9_tau5,sts,0.0010774697824851873,CCS (nats),4.985798530234768e-06,MMI (nats),,

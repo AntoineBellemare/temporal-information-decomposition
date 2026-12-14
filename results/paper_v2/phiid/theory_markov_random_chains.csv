@@ -1,0 +1,2 @@
+test,n_chains,seed,max_abs_dev_from_markov_closed_form_bits,frac_ytx_negative,min_ytx_bits
+random 3-state first-order Markov chains (exact pmf),20000,3,8.547849927875717e-15,0.0,4.7908105628081354e-09

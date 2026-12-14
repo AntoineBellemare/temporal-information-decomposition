@@ -1,0 +1,6 @@
+version,version_id,old_phrase_present,new_phrase_present,n_chars
+v1,7a3bfc18-6b25-4353-9edd-5ace4d8d1021,True,False,75232
+v2,a0cf575c-46dd-4ea1-80f5-f31299ae6cf7,False,True,75267
+v3 (current),ab48ea87-8919-4489-be8f-796e8491035d,False,True,75448
+repo copy,,False,True,73601
+workspace copy,,False,True,75448

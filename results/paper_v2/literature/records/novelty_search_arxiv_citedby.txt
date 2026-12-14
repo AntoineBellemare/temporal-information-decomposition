@@ -1,0 +1,116 @@
+## arXiv: all:"partial information decomposition" AND all:"time-delay embedding"
+## arXiv: all:"partial information decomposition" AND all:"delay embedding"
+## arXiv: all:"partial information decomposition" AND abs:"single time series"
+## arXiv: all:"partial information decomposition" AND abs:lags AND abs:autocorrelation
+## arXiv: abs:"information decomposition" AND abs:"own past" AND abs:synergy
+## arXiv: abs:"temporal" AND abs:"partial information decomposition" AND abs:"single" AND abs:"lag"
+## arXiv: abs:"active information storage" AND abs:"partial information decomposition"
+   2018-07-27 | Patricia Wollstadt, Joseph T. Lizier, Raul Vicente, Conor Finn | IDTxl: The Information Dynamics Toolkit xl: a Python package for the efficient analysis of multivariate information dynamics in networks | 1807.10459v2 | jref Journal of Open Source Software, 4(34), 1081 | doi 10.21105/joss.01081
+   2022-03-21 | Patricia Wollstadt, Daniel L. Rathbun, W. Martin Usrey and, André Moraes Bastos | Information-theoretic analyses of neural data to minimize the effect of researchers' assumptions in predictive coding studies | 2203.10810v3 | jref None | doi None
+## arXiv: abs:"information storage" AND abs:synergistic AND abs:redundant AND abs:lags
+## arXiv: ti:"Shannon invariants"
+   2025-04-22 | Aaron J. Gutknecht, Fernando E. Rosas, David A. Ehrlich, Abdullah Makkeh | Shannon invariants: A scalable approach to information decomposition | 2504.15779v1 | jref None | doi None
+## arXiv: abs:"integrated information" AND abs:"time lags" AND au:Mediano
+## arXiv: abs:"integrated information" AND abs:timescales AND au:Mediano
+   2025-04-14 | Alberto Liardi, Madalina I. Sas, George Blackburne, William J. Knottenbelt | Simple physical systems as a reference for multivariate information dynamics | 2504.10372v1 | jref None | doi None
+## arXiv: abs:synergy AND abs:redundancy AND abs:"time-lagged" AND abs:"univariate"
+## arXiv: abs:"predictive information" AND abs:"partial information decomposition"
+   2025-11-22 | Padegal Amit, Omkar Mahesh Kashyap, Namitha Rayasam, Nidhi Shekhar | Quantifying Modality Contributions via Disentangling Multimodal Representations | 2511.19470v1 | jref None | doi None
+   2026-02-17 | Hongxuan Wu, Yukun Zhang, Xueqing Zhou | How Vision Becomes Language: A Layer-wise Information-Theoretic Analysis of Multimodal Reasoning | 2602.15580v1 | jref None | doi None
+## arXiv: abs:"partial information decomposition" AND abs:"memory" AND abs:"time series" AND abs:"past"
+## cited-by vonWegner2018 PAIF 13
+   2025 | Linman Weng, Simon Theodor Jülich, Xu Lei | Linear and nonlinear features of EEG microstate associated with insomnia | Sleep Medicine | 10.1016/j.sleep.2025.106645 | article c9
+   2025 | Xinran Chen, Huan Fang | Markov property checking methods for time series data | International Conference on Big Data, Computational Intelligence, and Applications (BDCIA) | 10.1117/12.3059731 | conference-paper c0
+   2025 | David Haydock, Shabnam Kadir, Robert Leech, Chrystopher L. Nehaniv +1 | EEG microstate syntax analysis: A review of methodological challenges and advances | NeuroImage | 10.1016/j.neuroimage.2025.121090 | review c39
+   2024 | Mengting Zhao, Wenjun Jia, Sion A. Jennings, Andrew J. J. Law +6 | Monitoring pilot trainees’ cognitive control under a simulator-based training process with EEG microstate analysis | Scientific Reports | 10.1038/s41598-024-76046-0 | article c17
+   2024 | П.В. Білошицький | USE OF TECHNOLOGIES OF HIGHER NERVOUS ACTIVITY AND PSYCHO-PHYSIOLOGICAL HUMAN FUNCTIONS STUDYING IN EXTREME CONDITIONS | Biotechnologia Acta | 10.15407/biotech17.04.005 | article c1
+   2024 | Licinius Benea, Mikaël Carmona, Viktor Fischer, Florian Pebay-Peyroula +1 | Impact of the Flicker Noise on the Ring Oscillator-based TRNGs | IACR Transactions on Cryptographic Hardware and Embedded Systems | 10.46586/tches.v2024.i2.870-889 | article c5
+   2024 | Gesine Hermann, Inken Tödt, Enzo Tagliazucchi, Inga Karin Todtenhaupt +2 | Propofol Reversibly Attenuates Short-Range Microstate Ordering and 20 Hz Microstate Oscillations | Brain Topography | 10.1007/s10548-023-01023-1 | article c14
+   2023 | Frederic von Wegner, Milena Wiemers, Gesine Hermann, Inken Tödt +2 | Complexity Measures for EEG Microstate Sequences: Concepts and Algorithms | Brain Topography | 10.1007/s10548-023-01006-2 | article c43
+   2023 | Milena Wiemers, Helmut Laufs, Frederic von Wegner | Frequency Analysis of EEG Microstate Sequences in Wakefulness and NREM Sleep | Brain Topography | 10.1007/s10548-023-00971-y | article c26
+   2021 | Wenjun Jia, Frederic von Wegner, Mengting Zhao, Yong Zeng | Network oscillations imply the highest cognitive workload and lowest cognitive control during idea generation in open-ended creation tasks | Scientific Reports | 10.1038/s41598-021-03577-1 | article c41
+   2021 | Arturo Tozzi, James Francis Peters, Norbert Jaušovec, Arjuna P. H. Don +3 | Nervous Activity of the Brain in Five Dimensions | Biophysica | 10.3390/biophysica1010004 | article c6
+   2020 | Arturo Tozzi, James Francis Peters, Norbert Jaušovec, Irina Legchenkova +1 | Quaternionic Assessment of EEG Traces on Nervous Multidimensional Hyperspheres | bioRxiv (Cold Spring Harbor Laboratory) | 10.1101/2020.03.05.979062 | preprint c1
+   2020 | Mengting Zhao, Wenjun Jia, Daocheng Yang, Philon Nguyen +2 | A tEEG framework for studying designer’s cognitive and affective states | Design Science | 10.1017/dsj.2020.28 | article c30
+## cited-by Lizier2013 modification 70
+   2026 | András Telcs | Empirical Nonnegative Finite-Resolution MAR-PID for Continuous Variables | Entropy | 10.3390/e28060641 | article c0
+   2026 | Aobo Lyu, Andrew Clark, Netanel Raviv | Structural Impossibility of Antichain-Lattice Partial Information Decomposition | IEEE International Symposium on Information Theory (ISIT) | 10.1109/isit62367.2026.11653796 | conference-paper c2
+   2026 | Chetan Gohil, Oliver M. Cliff, James M. Shine, Ben Fulcher +1 | Estimating measures of information processing during cognitive tasks using functional magnetic resonance imaging | Network Neuroscience | 10.1162/netn.a.595 | article c0
+   2025 | Qiang Li, Shujian Yu, Jesús Malo, Godfrey D. Pearlson +2 | Higher‐Order Triadic Interactions: Insights Into the Multiscale Network Organization in Schizophrenia | Human Brain Mapping | 10.1002/hbm.70399 | article c3
+   2025 | Thomas F. Varley | Information theory for complex systems scientists: What, why, and how | Physics Reports | 10.1016/j.physrep.2025.09.007 | article c34
+   2025 | Maria Pope, Thomas F. Varley, Maria Grazia Puxeddu, Joshua Faskowitz +1 | Time-varying synergy/redundancy dominance in the human cerebral cortex | Journal of Physics Complexity | 10.1088/2632-072x/adbaa9 | article c14
+   2024 | Casper van Elteren, Rick Quax, Peter M. A. Sloot | Cascades Towards Noise-Induced Transitions on Networks Revealed Using Information Flows | Entropy | 10.3390/e26121050 | article c5
+   2024 | Thomas F. Varley | A Synergistic Perspective on Multivariate Computation and Causality in Complex Systems | Entropy | 10.3390/e26100883 | article c6
+   2024 | Aobo Lyu, Andrew Clark, Netanel Raviv | Explicit Formula for Partial Information Decomposition | IEEE International Symposium on Information Theory (ISIT) | 10.1109/isit57864.2024.10619369 | conference-paper c5
+   2024 | Tobias Mages, Elli Anastasiadi, Christian Rohner | Non-Negative Decomposition of Multivariate Information: From Minimum to Blackwell-Specific Information | Entropy | 10.3390/e26050424 | article c8
+   2024 | André F. C. Gomes, Mário A. T. Figueiredo | A Measure of Synergy Based on Union Information | Entropy | 10.3390/e26030271 | article c5
+   2024 | Thomas F. Varley, Daniel Havert, Leandro J. Fosque, Abolfazl Alipour +5 | The serotonergic psychedelic N,N-dipropyltryptamine alters information-processing dynamics in in vitro cortical neural circuits | Network Neuroscience | 10.1162/netn_a_00408 | article c12
+   2023 | Nicole Voges, Vinícius Lima, Johannes Hausmann, Andrea Brovelli +1 | Decomposing Neural Circuit Function into Information Processing Primitives | Journal of Neuroscience | 10.1523/jneurosci.0157-23.2023 | article c9
+   2023 | Wesley P. Clawson, Benjamin Waked, Tanguy Madec, Antoine Ghestem +3 | Perturbed Information Processing Complexity in Experimental Epilepsy | Journal of Neuroscience | 10.1523/jneurosci.0383-23.2023 | article c9
+   2023 | André F. C. Gomes, Mário A. T. Figueiredo | Orders between Channels and Implications for Partial Information Decomposition | Entropy | 10.3390/e25070975 | article c4
+   2023 | Thomas F. Varley, Maria Pope, Joshua Faskowitz, Olaf Sporns | Multivariate information theory uncovers synergistic subsystems of the human cerebral cortex | Communications Biology | 10.1038/s42003-023-04843-w | article c112
+   2023 | Giovanni Chiarion, Laura Sparacino, Yuri Antonacci, Luca Faes +1 | Connectivity Analysis in EEG Data: A Tutorial Review of the State of the Art and Emerging Trends | Bioengineering | 10.3390/bioengineering10030372 | review c231
+   2023 | Edoardo Pinzuti, Patricia Wollstadt, Oliver Tüscher, Michael Wibral | Information theoretic evidence for layer- and frequency-specific changes in cortical information processing under anesthesia | PLoS Computational Biology | 10.1371/journal.pcbi.1010380 | article c9
+   2023 | Thomas F. Varley, Olaf Sporns, Stefan Schaffelhofer, Hansjörg Scherberger +1 | Information-processing dynamics in neural networks of macaque cerebral cortex reflect cognitive state and behavior | Proceedings of the National Academy of Sciences | 10.1073/pnas.2207677120 | article c82
+   2023 | Aaron J. Gutknecht | Information, Logic, and Inference in the Analysis of Complex Networks | eDiss (Georg-August-Universität Göttingen) | 10.53846/goediss-10265 | dissertation c1
+   2022 | Ehren Lee Newman, Thomas F. Varley, Vibin Parakkattu, Samantha P. Sherrill +1 | Revealing the Dynamics of Neural Information Processing with Multivariate Information Decomposition | Entropy | 10.3390/e24070930 | review c44
+   2022 | Casper van Elteren, Rick Quax, Peter M. A. Sloot | Dynamic importance of network nodes is poorly predicted by static structural features | Physica A Statistical Mechanics and its Applications | 10.1016/j.physa.2022.126889 | article c20
+   2021 | Nicola Pedreschi | Temporal networks : from network theory to brain science | theses.fr (ABES) | 10.70675/2c6a8512z4f2fz4c59z84b5z21ce06ccbcd2 | dissertation c0
+   2021 | Aaron J. Gutknecht, Michael Wibral, Abdullah Makkeh | Bits and pieces: understanding information decomposition from part-whole relationships and formal logic | Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences | 10.1098/rspa.2021.0110 | article c86
+   2021 | Wesley P. Clawson | Information dynamics in hippocampus and cortex and alterations in epilepsy | theses.fr (ABES) | 10.70675/d9c8ea84zfcb3z40ddz9f5cz3998a270d4b2 | dissertation c0
+   2021 | Abdullah Makkeh, Aaron J. Gutknecht, Michael Wibral | Introducing a differentiable measure of pointwise shared information | Physical review. E | 10.1103/physreve.103.032149 | article c52
+   2021 | Ari Pakman, Amin Nejatbakhsh, Dar Gilboa, Abdullah Makkeh +3 | Estimating the Unique Information of Continuous Variables | PubMed | 10.48550/arxiv.2102.00218 | article c9
+   2020 | Masahiro Takimoto | An Approximation Scheme for Multivariate Information based on Partial Information Decomposition | arXiv (Cornell University) | 10.48550/arxiv.2009.00791 | preprint c0
+   2020 | Conor Finn, Joseph T. Lizier | Generalised Measures of Multivariate Information Content | Entropy | 10.3390/e22020216 | article c37
+   2020 | Immo Weber, Esther Florin, Michael von Papen, Veerle E. R. M. Visser-Vandewalle +1 | Characterization of information processing in the subthalamic area of Parkinson’s patients | NeuroImage | 10.1016/j.neuroimage.2020.116518 | article c10
+   2020 | Nicola Pedreschi, Christophe Bernard, Wesley P. Clawson, Pascale Quilichini +2 | Dynamic core-periphery structure of information sharing networks in entorhinal cortex and hippocampus | Network Neuroscience | 10.1162/netn_a_00142 | article c28
+   2019 | Abdullah Makkeh, Daniel Chicharro, Dirk Oliver Theis, Raul Vicente | MAXENT3D_PID: An Estimator for the Maximum-Entropy Trivariate Partial Information Decomposition | Entropy | 10.3390/e21090862 | article c5
+   2019 | Conor Finn | A New Framework for Decomposing Multivariate Information | The Sydney eScholarship Repository (The University of Sydney) |  | dissertation c2
+   2018 | Adam Rupe, James P. Crutchfield | Local causal states and discrete coherent structures | Chaos An Interdisciplinary Journal of Nonlinear Science | 10.1063/1.5021130 | article c22
+   2018 | Seth Frey, Dominic K. Albino, Paul L. Williams | Synergistic Information Processing Encrypts Strategic Reasoning in Poker | Cognitive Science | 10.1111/cogs.12632 | article c12
+   2018 | Ryan G. James, Christopher J. Ellison, James P. Crutchfield | dit: a Python package for discrete information theory | The Journal of Open Source Software | 10.21105/joss.00738 | software-paper c73
+   2018 | Joseph T. Lizier, Nils Bertschinger, Jürgen Jost, Michael Wibral | Information Decomposition of Target Effects from Multi-Source Interactions: Perspectives on Previous, Current and Future Work | Entropy | 10.3390/e20040307 | article c160
+   2018 | Conor Finn, Joseph T. Lizier | Pointwise Partial Information Decomposition Using the Specificity and Ambiguity Lattices | Entropy | 10.3390/e20040297 | article c98
+   2018 | Rick Quax, Gregor Chliamovitch, Alexandre Dupuis, Jean-Luc Falcone +3 | Information Processing Features Can Detect Behavioral Regimes of Dynamical Systems | Complexity | 10.1155/2018/6047846 | article c1
+   2017 | Peter Dittrich | Towards measuring the semantic capacity of a physical medium demonstrated with elementary cellular automata | Biosystems | 10.1016/j.biosystems.2017.11.007 | article c5
+## cited-by Rosas2016 50
+   2026 | Roberta Saputo, Chiara Barà, Irene Franzone, Michal Javorka +2 | Partial decomposition of information dynamics elicits unique and shared modes of cardiovascular and cardiorespiratory control in response to | The European Physical Journal Special Topics | 10.1140/epjs/s11734-026-02270-6 | article c2
+   2026 | Andrea I. Luppi, Lynn Uhrig, Jordy Tasserie, Pedro A. M. Mediano +21 | Convergent transcriptomic and connectomic controllers of information integration and its anaesthetic breakdown across mammalian brains | Nature Human Behaviour | 10.1038/s41562-025-02381-5 | article c6
+   2026 | Niels Van Santen, Yves Rosseel, Daniele Marinazzo | A hitchhiker’s guide to information theoretical measures in psychology | Journal of Mathematical Psychology | 10.1016/j.jmp.2025.102969 | article c0
+   2025 | Edoardo Chidichimo, Andrea I. Luppi, Pedro A. M. Mediano, Victoria Leong +3 | Towards an informational account of interpersonal coordination | Nature reviews. Neuroscience | 10.1038/s41583-025-00989-0 | review c14
+   2025 | Tianqi Wu, Haisha Zhang, Wu Kun | Information thinking: the transformation of complexity and scientific thinking | Frontiers in Psychology | 10.3389/fpsyg.2025.1687884 | article c4
+   2025 | Hardik Rajpal, Clem von Stengel, Pedro A. M. Mediano, Fernando E. Rosas +3 | Information dynamics and the emergence of high-order individuality in ecosystems | Communications Biology | 10.1038/s42003-025-08619-2 | article c11
+   2025 | Hélder Pinto, Yuri Antonacci, Gorana Mijatović, Laura Sparacino +3 | Information-Theoretic Sequential Framework to Elicit Dynamic High-Order Interactions in High-Dimensional Network Processes | Mathematics | 10.3390/math13132081 | article c2
+   2025 | Niels Van Santen, Yves Rosseel, Daniele Marinazzo | A hitchhiker’s guide to information theoretical measures in psychology | PsyArXiv (OSF Preprints) | 10.31234/osf.io/vb5s6 | preprint c0
+   2024 | Thomas F. Varley | A Synergistic Perspective on Multivariate Computation and Causality in Complex Systems | Entropy | 10.3390/e26100883 | article c6
+   2024 | Daniele Marinazzo, Jan Van Roozendaal, Fernando E. Rosas, Massimo Stella +4 | An information-theoretic approach to build hypergraphs in psychometrics | Behavior Research Methods | 10.3758/s13428-024-02471-8 | article c26
+   2024 | Fernando E. Rosas, Pedro A. M. Mediano, Michael Gastpar | Characterising Directed and Undirected Metrics of High-Order Interdependence | None | 10.1109/isit-w61686.2024.10591754 | conference-paper c7
+   2024 | Thomas F. Varley | A scalable synergy-first backbone decomposition of higher-order structures in complex systems | npj Complexity | 10.1038/s44260-024-00011-1 | article c8
+   2024 | Artemy Kolchinsky | Partial Information Decomposition: Redundancy as Information Bottleneck | Entropy | 10.3390/e26070546 | article c2
+   2023 | Dah‐Jing Jwo, Ta-Shun Cho, Amita Biswal | Geometric Insights into the Multivariate Gaussian Distribution and Its Entropy and Mutual Information | Entropy | 10.3390/e25081177 | article c19
+   2023 | Damiano Sgarbossa, Umberto Lupo, Anne‐Florence Bitbol | Generative power of a protein language model trained on multiple sequence alignments | eLife | 10.7554/elife.79854 | article c47
+   2022 | Marilyn Gatica, Fernando E. Rosas, Pedro A. M. Mediano, Ibai Palacio Diez +4 | High-order functional redundancy in ageing explained via alterations in the connectome in a whole-brain model | PLoS Computational Biology | 10.1371/journal.pcbi.1010431 | article c43
+   2022 | Lucy J. Colwell | Editor's evaluation: Generative power of a protein language model trained on multiple sequence alignments | eLife | 10.7554/elife.79854.sa0 | peer-review c0
+   2022 |  | Decision letter: Generative power of a protein language model trained on multiple sequence alignments | eLife | 10.7554/elife.79854.sa1 | peer-review c0
+   2022 | Fran Hancock, Fernando E. Rosas, Pedro A. M. Mediano, Andrea I. Luppi +3 | May the 4C's be with you: an overview of complexity-inspired frameworks for analysing resting-state neuroimaging data | Journal of The Royal Society Interface | 10.1098/rsif.2022.0214 | review c26
+   2022 | Pedro A. M. Mediano, Fernando E. Rosas, Andrea I. Luppi, Henrik Jeldtoft Jensen +4 | Greater than the parts: a review of the information decomposition approach to causal emergence | Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences | 10.1098/rsta.2021.0246 | review c85
+   2022 | Tomas Scagliarini, Daniele Marinazzo, Yike Guo, Sebastiano Stramaglia +1 | Quantifying high-order interdependencies on individual patterns via the local O-information: Theory and applications to music analysis | Physical Review Research | 10.1103/physrevresearch.4.013184 | article c25
+   2021 | Andrea I. Luppi, Pedro A. M. Mediano, Fernando E. Rosas, David J Harrison +3 | What it is like to be a bit: an integrated information decomposition account of emergent mental phenomena | Neuroscience of Consciousness | 10.1093/nc/niab027 | article c47
+   2021 | Pablo A. Morales, Fernando E. Rosas | Generalization of the maximum entropy principle for curved statistical manifolds | Physical Review Research | 10.1103/physrevresearch.3.033216 | article c13
+   2021 | Anibal M. Medina-Mardones, Fernando E. Rosas, Sebastián E. Rodríguez, Rodrigo Cofré | Hyperharmonic analysis for the study of high-order information-theoretic signals | Journal of Physics Complexity | 10.1088/2632-072x/abf231 | article c12
+   2021 | Xiao-Zhi Gao, Xia Li | Intelligent Online Political Education Model of Colleges based on Multimedia and Complex Information Transmission | International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV) | 10.1109/icicv50876.2021.9388612 | conference-paper c0
+   2021 | Andrea I. Luppi, Pedro A. M. Mediano, Fernando E. Rosas, David J. Harrison +3 | What it is like to be a bit: An Integrated Information Decomposition account of emergent mental phenomena | PsyArXiv (OSF Preprints) | 10.31234/osf.io/g9p3r | preprint c5
+   2020 | Jianfei He, Weilong Zhang, Hongming Na, Jingchao Sun +4 | Optimization and Analysis of Minimizing Exergy Loss in Ironmaking System | Energy Technology | 10.1002/ente.202000838 | article c15
+   2020 | Nihat Ay, Daniel Polani, Nathaniel Virgo | Information decomposition based on cooperative game theory | Kybernetika | 10.14736/kyb-2020-5-0979 | article c25
+   2020 | Fernando E Rosas, Pedro A. M. Mediano, Borzoo Rassouli, Adam B Barrett | An operational information decomposition via synergistic disclosure | Journal of Physics A Mathematical and Theoretical | 10.1088/1751-8121/abb723 | article c51
+   2020 | David Sigtermans | A Path-Based Partial Information Decomposition | Entropy | 10.3390/e22090952 | article c7
+   2020 | Vaiva Vasiliauskaitė, Fernando E. Rosas | Understanding complexity via network theory: a gentle introduction | arXiv (Cornell University) | 10.48550/arxiv.2004.14845 | preprint c11
+   2020 | Conor Finn, Joseph T. Lizier | Generalised Measures of Multivariate Information Content | Entropy | 10.3390/e22020216 | article c37
+   2019 | Borzoo Rassouli, Fernando E. Rosas, Denız Gündüz | Data Disclosure Under Perfect Sample Privacy | IEEE Transactions on Information Forensics and Security | 10.1109/tifs.2019.2954652 | article c37
+   2019 | Fernando E. Rosas, Pedro A. M. Mediano, Michael Gastpar, Henrik Jeldtoft Jensen | Quantifying high-order interdependencies via multivariate extensions of the mutual information | Physical review. E | 10.1103/physreve.100.032305 | article c243
+   2018 | Pedro A. M. Mediano, Anil Seth, Adam Barrett | Measuring Integrated Information: Comparison of Candidate Measures in Theory and Simulation | Entropy | 10.3390/e21010017 | article c164
+   2018 | Ryan G. James, Jeffrey Emenheiser, James P. Crutchfield | Unique Information and Secret Key Agreement | Entropy | 10.3390/e21010012 | article c35
+   2018 | Borzoo Rassouli, Fernando E. Rosas, Denız Gündüz | Latent Feature Disclosure under Perfect Sample Privacy | IEEE International Workshop on Information Forensics and Security | 10.1109/wifs.2018.8630780 | conference-paper c13
+   2018 | Fernando E. Rosas, Kwang‐Cheng Chen, Denız Gündüz | Social learning for resilient data fusion against data falsification attacks | Computational Social Networks | 10.1186/s40649-018-0057-7 | article c9
+   2018 | Fernando Rosas, Pedro A. M. Mediano, Martín Ugarte, Henrik J. Jensen | An Information-Theoretic Approach to Self-Organisation: Emergence of Complex Interdependencies in Coupled Dynamical Systems | Entropy | 10.3390/e20100793 | article c60
+   2018 | Ryan G. James, Christopher J. Ellison, James P. Crutchfield | dit: a Python package for discrete information theory | The Journal of Open Source Software | 10.21105/joss.00738 | software-paper c73

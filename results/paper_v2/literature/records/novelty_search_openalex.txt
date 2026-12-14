@@ -1,0 +1,87 @@
+## ta temporal partial information decomposition
+   2020 | Luca Faes, Riccardo Pernice, Martha Feucht, Karin Schiecke | Partial Information Decomposition of Brain-Heart Interactions in Temporal Lobe Epilepsy in the Childhood | Nova Science Publishers (Nova Science Publishers, Inc.) |  | conference-paper c0
+   2025 | Luca Faes, Laura Sparacino, Gorana Mijatović, Yuri Antonacci +3 | Partial Information Rate Decomposition | Physical Review Letters | 10.1103/nrwj-n8lj | article c15
+   1991 | Ritske de Jong | Partial information or facilitation? Different interpretations of results from speed-accuracy decomposition | Perception & Psychophysics | 10.3758/bf03212226 | article c18
+   2016 | Georg Ch. Pflug, Alois Pichler | Time-Consistent Decisions and Temporal Decomposition of Coherent Risk Functionals | Mathematics of Operations Research | 10.1287/moor.2015.0747 | article c62
+   2023 | Thomas F. Varley, Maria Pope, Maria Grazia Puxeddu, Joshua Joshua +1 | Partial entropy decomposition reveals higher-order information structures in human brain activity | Proceedings of the National Academy of Sciences | 10.1073/pnas.2300888120 | article c103
+   2017 | Luca Faes, Daniele Marinazzo, Sebastiano Stramaglia | Multiscale Information Decomposition: Exact Computation for Multivariate Gaussian Processes | Entropy | 10.3390/e19080408 | article c99
+   2023 | Michael Penwarden, Ameya D. Jagtap, Shandian Zhe, George Em Karniadakis +1 | A Unified Scalable Framework for Causal Sweeping Strategies for Physics-Informed Neural Networks (Pinns) and Their Temporal Decompositions | Journal of Computational Physics | 10.1016/j.jcp.2023.112464 | article c151
+   2025 | Laura Sparacino, Gorana Mijatović, Yuri Antonacci, Leonardo Ricci +3 | Decomposing multivariate information rates in networks of random processes | Physical review. E | 10.1103/mn8p-kf6t | article c8
+   2023 | Jiahao Ji, Jingyuan Wang, Mou, Yu, Cheng Long | Multi-Factor Spatio-Temporal Prediction based on Graph Decomposition Learning | arXiv (Cornell University) | 10.48550/arxiv.2310.10374 | preprint c6
+   1996 | Daniel William Stashuk, Yanping Qu | Adaptive motor unit action potential clustering using shape and temporal information | Medical & Biological Engineering & Computing | 10.1007/bf02637021 | article c50
+   2026 | Ye Liu, Jiaxin Chen, Biao Li | Sequential domain decomposition physics-informed neural networks for forward and inverse problems of nonlinear partial differential equation | Physica A Statistical Mechanics and its Applications | 10.1016/j.physa.2026.131799 | article c1
+   2025 | Hao Ma, Yan Wang, Xiang Liu, Jie Yuan +1 | Quality-Oriented Dynamic Sparse Latent Variable Detection Approach for Industrial IoT Based on Joint Spatial and Temporal Decomposition | IEEE Internet of Things Journal | 10.1109/jiot.2025.3538627 | article c3
+## ta "partial information decomposition" "delay embedding"
+## ta "partial information decomposition" "time-delay"
+   2025 | Christoph Riedl | Emergent Coordination in Multi-Agent Language Models | arXiv (Cornell University) | 10.48550/arxiv.2510.05174 | preprint c31
+   2026 | Christopher Michael Dickherber | Relational Theory Framework v5.2 | Zenodo (CERN European Organization for Nuclear Research) | 10.5281/zenodo.20611037 | preprint c0
+## ta "partial information decomposition" "time lags" single process
+## ta "partial information decomposition" autocorrelation
+   2026 | Liutao Hu | Dynamical Observability in Complex Systems: A Negative Result on Temporal Mutual Information as a Structural Diagnostic | Research Square | 10.21203/rs.3.rs-9870042/v1 | preprint c0
+## ta "partial information decomposition" "information storage"
+   2011 | Benjamin Flecker, Wesley T. Alford, John M. Beggs, Paul L. Williams +1 | Partial information decomposition as a spatiotemporal filter | Chaos An Interdisciplinary Journal of Nonlinear Science | 10.1063/1.3638449 | article c30
+   2013 | Joseph T. Lizier, Benjamin Flecker, Paul L. Williams | Towards a synergy-based approach to measuring information modification | IEEE Symposium on Artificial Life (ALIFE) | 10.1109/alife.2013.6602430 | conference-paper c70
+   2025 | Antonio Lacalamita, Alfonso Monaco, Grazia Serino, Daniele Marinazzo +11 | Unveiling complex patterns: An information-theoretic approach to high-order behaviors in microarray data | PLoS ONE | 10.1371/journal.pone.0336379 | article c1
+   2023 | Patricia Wollstadt, Daniel L. Rathbun, W. Martin Usrey, André M. Bastos +3 | Information-theoretic analyses of neural data to minimize the effect of researchers’ assumptions in predictive coding studies | PLoS Computational Biology | 10.1371/journal.pcbi.1011567 | article c7
+## ta "information storage" synergy redundancy decomposition past
+## ta "synergistic" "information storage"
+   2025 | Shuangshuang Wu, Yu Zhang, Minhuan Lan, Youju Huang | Carbon dots gels: synergistic platforms for advanced visual information storage | Materials Horizons | 10.1039/d5mh01219h | review c7
+   2025 |  | Review for "Carbon dots gels: synergistic platforms for advanced visual information storage" | Publons reviews and discussion | 10.1039/d5mh01219h/v1/review1 | peer-review c0
+   2025 |  | Review for "Carbon dots gels: synergistic platforms for advanced visual information storage" | Publons reviews and discussion | 10.1039/d5mh01219h/v1/review2 | peer-review c0
+   2025 |  | Review for "Carbon dots gels: synergistic platforms for advanced visual information storage" | Publons reviews and discussion | 10.1039/d5mh01219h/v2/review1 | peer-review c0
+   2025 | Pengcheng Wu, Chundong Shan, Yang Ding, Heyi Yang +5 | Synergistical modulating photochromism and up-conversion luminescence for advanced optical information storage | Materials Today Chemistry | 10.1016/j.mtchem.2025.103108 | article c0
+   2025 | Shuangshuang Wu, Yu Zhang, Minhuan Lan, Youju Huang | Author response for "Carbon dots gels: synergistic platforms for advanced visual information storage" | Publons reviews and discussion | 10.1039/d5mh01219h/v2/response1 | peer-review c0
+   2025 |  | Decision letter for "Carbon dots gels: synergistic platforms for advanced visual information storage" | Publons reviews and discussion | 10.1039/d5mh01219h/v2/decision1 | peer-review c0
+   2025 |  | Decision letter for "Carbon dots gels: synergistic platforms for advanced visual information storage" | Publons reviews and discussion | 10.1039/d5mh01219h/v1/decision1 | peer-review c0
+   2026 | Liangying Shen, Rongyi Kuang, Yinyue Cao, Xiaofeng Lin +4 | Synergistic High‐Contrast Photochromism and Dynamic Luminescence in Defective ZnS Enabling Multilevel Information Storage and Display | Advanced Functional Materials | 10.1002/adfm.75877 | article c2
+   2022 | Xiaoxu Liu, Dongyang Chen, Yang Chen, Yanpeng Li +6 | Study on energy and information storage properities of 2D-MXene/polyimide composites | Composites Part B Engineering | 10.1016/j.compositesb.2022.110014 | article c38
+   2022 | Gongmeiyue Su, Zhao Li, Junyi Gong, Ruoyao Zhang +3 | Information‐Storage Expansion Enabled by a Resilient Aggregation‐Induced‐Emission‐Active Nanocomposite Hydrogel | Advanced Materials | 10.1002/adma.202207212 | article c72
+   2025 | Cunjian Lin, Yixi Zhuang, Rong‐Jun Xie | Persistent Luminescent Materials for Optical Information Storage Applications | Wiley eBooks | 10.1002/9783527845347.ch9 | book-chapter c2
+## ta "predictive information" decomposition synergy redundancy
+   2025 | Luca Faes, Gorana Mijatović, Laura Sparacino, Alberto Porta | Predictive Information Decomposition as a Tool to Quantify Emergent Dynamical Behaviors in Physiological Networks | IEEE Transactions on Biomedical Engineering | 10.1109/tbme.2025.3570937 | article c7
+   2023 | Luca Faes, Gorana Mijatović, Laura Sparacino, Yuri Antonacci +2 | Investigating Dynamic High-Order Interactions in Physiological Networks through Predictive Information Decomposition | Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | 10.1109/embc40787.2023.10340690 | conference-paper c1
+   2018 | Alberto Porta, Roberto Maestri, Vlasta Bari, Beatrice DE MARIA +4 | Paced Breathing Increases the Redundancy of Cardiorespiratory Control in Healthy Individuals and Chronic Heart Failure Patients | Entropy | 10.3390/e20120949 | article c31
+   2019 | Beatrice Cairo, Pietro Cortelli, Alberto Porta, Vlasta Bari +7 | Assessing Synergy/Redundancy of Baroreflex and Non-Baroreflex Components of the Cardiac Control during Sleep | Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | 10.1109/embc.2019.8856887 | conference-paper c0
+   2025 | Vlasta Bari, Beatrice Cairo, Nicoletta Curcio, Michele Conti +8 | Net Synergy/Redundancy Balance of Cardiovascular Interactions Allows the Stratification of the Risk in Patients with Asymptomatic Carotid St | Computing in cardiology | 10.22489/cinc.2025.041 | conference-paper c0
+   2026 | Zeruo Yang, Shiqi Wu, Shujian Yu | Information bottleneck-driven Gaussian PID enables modality-level interpretability in multimodal survival prediction | Computer Methods and Programs in Biomedicine | 10.1016/j.cmpb.2026.109566 | article c0
+   2026 | Hongxuan Wu, Yukun Zhang, Xueqing Zhou | How Vision Becomes Language: A Layer-wise Information-Theoretic Analysis of Multimodal Reasoning | arXiv (Cornell University) | 10.48550/arxiv.2602.15580 | preprint c9
+   2026 | Yulin Hu | Seasonal PM10 Dependency Decomposition Based on SURD: An Information Bottleneck Approach | E3S Web of Conferences | 10.1051/e3sconf/202673401020 | conference-paper c0
+   2013 | Luca Faes, Alessandro Montalto, Giandomenico Nollo, Daniele Marinazzo | Information decomposition of short-term cardiovascular and cardiorespiratory variability | Nova Science Publishers (Nova Science Publishers, Inc.) |  | article c9
+   2026 | Emmanuel Olarewaju, Lena K. Palaniyappan, Guillaume Dumas | Tetradic Dynamics of Dyadic Sensorimotor Coordination: A Multiscale EEG Hyperscanning Study | bioRxiv (Cold Spring Harbor Laboratory) | 10.64898/2026.06.21.732435 | preprint c0
+## ta "partial information decomposition" "univariate" time series
+## ta "partial information decomposition" memory history "Markov order"
+## ta synergy redundancy "lagged" "own past" time series information
+## ta "O-information" lags "single" time series temporal
+## ta "partial information decomposition" "active information storage"
+   2023 | Patricia Wollstadt, Daniel L. Rathbun, W. Martin Usrey, André M. Bastos +3 | Information-theoretic analyses of neural data to minimize the effect of researchers’ assumptions in predictive coding studies | PLoS Computational Biology | 10.1371/journal.pcbi.1011567 | article c7
+## ta "redundancy" "synergy" "past states" "self-prediction"
+## ta "partial information decomposition" EEG sleep
+   2026 | Julia Rathmann-Bloch, Eti Ben Simon, Matthew P. Walker, Daniel Bor +1 | Neural dynamics of sleep as markers of cognitive performance, resilience, and decline in healthy ageing | Open Science Framework | 10.17605/osf.io/mh8f9 | study-registration c0
+## ta "information decomposition" "history" "single neuron" synergy past spikes
+## ta "temporal synergy" information time series
+   2025 | Mingyang Sun, Shiwei Qin | Research on Multi-Step Prediction of Pipeline Corrosion Rate Based on Adaptive MTGNN Spatio-Temporal Correlation Analysis | Applied Sciences | 10.3390/app15105686 | article c2
+## ta "partial information decomposition" "embedding" "time series" "lags" sources
+## ta "higher-order" temporal dependencies "single time series" information-theoretic synergy
+## ft "temporal PID"
+   1999 | Jaume Pi-Mira, Eduard Mateo, Ramón Sarrate, Joseba Quevedo Casín | A three-stage automatic PID tuning system | European Control Conference (ECC) | 10.23919/ecc.1999.7099544 | conference-paper c4
+   2023 | Michael A. Demetriou | Adaptive Spatial PID and PD Coupling in Synchronization Control of Collocated Infinite and Finite Dimensional Systems | IEEE Conference on Decision and Control (CDC) | 10.1109/cdc49753.2023.10383249 | conference-paper c1
+   2026 | Ioannis Prokopiou, Pantelis Vikatos, Maximos A. Kaliakatsos-Papakostas, Θεόδωρος Γιαννακόπουλος +1 | Closing the Loop: PID Feedback Control for Interpretable Activation Steering in Symbolic Music Generation | arXiv (Cornell University) | 10.48550/arxiv.2606.18790 | preprint c2
+   2009 | Jürgen Kleine‐Vehn, Fang Lue Huang, Satoshi Naramoto, Jing Zhang +3 | PIN Auxin Efflux Carrier Polarity Is Regulated by PINOID Kinase-Mediated Recruitment into GNOM-Independent Trafficking inArabidopsis | The Plant Cell | 10.1105/tpc.109.071639 | article c191
+   2015 | María Melina Guardamagna, Walter José Cueto | La implementación de la Política de Ordenamiento Territorial en Mendoza, Argentina: una mirada crítica sobre diseño del Plan Provincial | Revista Enfoques: Ciencia Política y Administración Pública |  | article c0
+   2023 | Thomas F. Varley | Decomposing past and future: Integrated information decomposition based on shared probability mass exclusions | PLoS ONE | 10.1371/journal.pone.0282950 | article c31
+   2026 | Arash Mohammadzadeh Gonabadi, Farahnaz Fallahtafti, Sara A. Myers, Judith M. Burnfield | Dynamic stability is tied to gait assistance when walking with a hip exoskeleton | Scientific Reports | 10.1038/s41598-026-61659-4 | article c0
+   2022 | Frank Billy Djupkep Dizeu, Michel Picard, Marc-Antoine Drouin, Guillaume Gagné | Extracting Unambiguous Drone Signature Using High-Speed Camera | IEEE Access | 10.1109/access.2022.3170481 | article c16
+   2012 | Jeider Augusto Perez Arenas | Performance measurement of speed controllers hydraulic plant 3 | Universidad Industrial de Santander |  | dissertation c0
+   2011 | Jing Zhang | Phosphorylation-mediated regulation of cell polarity and auxin transport in plants | Ghent University Academic Bibliography (Ghent University) |  | dissertation c0
+## ft "lagged copies" "partial information decomposition"
+## ta "integrated information decomposition" "time-delay embedding"
+## ta "partial information decomposition" "autoregressive" "lags" "past"
+## ta "information decomposition" "long memory" OR "long-range" synergy redundancy time series
+   2021 | Yuri Antonacci, Ludovico Minati, Davide Nuzzi, Gorana Mijatović +4 | Measuring High-Order Interactions in Rhythmic Processes Through Multivariate Spectral Information Decomposition | IEEE Access | 10.1109/access.2021.3124601 | article c40
+   2021 | Yuri Antonacci, Ludovico Minati, Gorana Mijatović, Luca Faes | A new Framework for the Spectral Information Decomposition of Multivariate Gaussian Processes | Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | 10.1109/embc46164.2021.9630952 | conference-paper c0
+   2025 | Luca Faes, Gorana Mijatović, Laura Sparacino, Alberto Porta | Predictive Information Decomposition as a Tool to Quantify Emergent Dynamical Behaviors in Physiological Networks | IEEE Transactions on Biomedical Engineering | 10.1109/tbme.2025.3570937 | article c7
+   2015 | Adam B. Barrett | Exploration of synergistic and redundant information sharing in static and dynamical Gaussian systems | Physical Review E | 10.1103/physreve.91.052802 | article c236
+   2025 | Vlasta Bari, Beatrice Cairo, Nicoletta Curcio, Michele Conti +8 | Net Synergy/Redundancy Balance of Cardiovascular Interactions Allows the Stratification of the Risk in Patients with Asymptomatic Carotid St | Computing in cardiology | 10.22489/cinc.2025.041 | conference-paper c0
+   2026 | Yusen Liu, Shouxing Ma, Hua Cai Lu, Xu Cheng +2 | TRIAD: Ternary Information Routing for Multimodal Time-Series Sensing Signals | ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | 10.1145/3770855.3818194 | conference-paper c0
+   2025 | Qing Xu, Shunbo Wang, Yunxiang Jiang, Simon Parkinson +2 | Characterizing High-order Interactions between Eye Movement and Head Motion Variables in Augmented Reality-based Navigation Experience | IEEE International Conference on Multimedia and Expo (ICME) | 10.1109/icme59968.2025.11209820 | conference-paper c1
+   2017 | Alok Kumar Maity, Pinaki Chaudhury, Suman Kumar Banik | Information Theoretical Study of Cross-Talk Mediated Signal Transduction in MAPK Pathways | Entropy | 10.3390/e19090469 | article c1

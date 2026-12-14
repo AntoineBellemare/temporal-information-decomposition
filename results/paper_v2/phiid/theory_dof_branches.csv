@@ -1,0 +1,13 @@
+branch_code,frac_triples,n_triples,linear_rank,n_atoms_identically_zero,atoms_identically_zero
+12,0.008496020582705438,601,6,5,rtx xtx ytr ytx yty
+21,0.023240362459180933,1644,6,3,rtx ytr ytx
+102,0.016511401065890104,1168,6,6,rtx rty xtr xtx ytr yty
+120,0.09605733753657812,6795,6,6,rtx rty xtr xtx ytr yty
+201,0.09540705975487355,6749,6,3,rty xtr xty
+210,0.10729583398125504,7590,6,7,rty xtr xtx xty xts yty sty
+1012,0.21365866071049916,15114,6,7,rtx xtx ytr ytx yty yts stx
+1021,0.16230085242935297,11481,6,3,rtx ytr ytx
+1102,0.19256704222564638,13622,6,6,rtx rty xtr xtx ytr yty
+1120,0.01364169694228078,965,6,6,rtx rty xtr xtx ytr yty
+1201,0.05376100877875005,3803,6,3,rty xtr xty
+1210,0.01706272353298746,1207,6,5,rty xtr xtx xty yty

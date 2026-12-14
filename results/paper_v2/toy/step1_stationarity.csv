@@ -1,0 +1,5 @@
+check,value,note
+"triplet correlations equal ACF at (l1, l2, l2-l1); AR(2) oscillator, N=200000, 28 pairs",2.211374019300827e-05,max abs difference between directly computed triplet correlations and sample ACF
+Gaussian co-information symmetric under l1 -> l2-l1; AR(1) phi=0.9,3.4416913763379853e-15,max abs difference over 24 pairs; the same comparison for S gives 0.0000 bits (S is not symmetric)
+Gaussian co-information symmetric under l1 -> l2-l1; AR(2) oscillator,2.220446049250313e-15,max abs difference over 24 pairs; the same comparison for S gives 0.1747 bits (S is not symmetric)
+Gaussian co-information symmetric under l1 -> l2-l1; noisy sinusoid (ACF),1.2212453270876722e-15,max abs difference over 24 pairs; the same comparison for S gives 0.5325 bits (S is not symmetric)

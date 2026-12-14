@@ -1,0 +1,256 @@
+claim,paper,computed,ok
+epoch-channels kept,49031.0,49031.0,True
+epoch-channels scored,55734.0,55734.0,True
+rejected non-EEG,398.0,398.0,True
+rejected amplitude,2253.0,2253.0,True
+rejected line,4052.0,4052.0,True
+C3 kept,6728.0,6728.0,True
+C3 scored,9289.0,9289.0,True
+kept share %,88.0,87.97322998528726,True
+C3 removed %,28.0,27.570244375067286,True
+pred info vs LZc median rho,-0.94,-0.9400318658146336,True
+... min,-0.98,-0.9789038605878118,True
+... max,-0.89,-0.8888713374386304,True
+... within stage,-0.75,-0.750308257630827,True
+pred info median Wake,2.37,2.370810866355896,True
+pred info median N1,2.69,2.6863454580307007,True
+pred info median N2,3.74,3.7388200759887695,True
+pred info median N3,4.75,4.753454208374023,True
+pred info median REM,3.59,3.593335151672364,True
+"white-noise total (4,8) ms",1.16,1.1554907786066029,True
+"white-noise synergy (4,8) ms",0.58,0.5846914459257654,True
+primary pairs,28.0,28.0,True
+total interpretable,28.0,28.0,True
+R interpretable,21.0,21.0,True
+S interpretable,18.0,18.0,True
+both interpretable,15.0,15.0,True
+COPY exact R,0.547,0.5470574518127167,True
+COPY exact U1,0.167,0.1665455910713271,True
+"binned6 R, phi .99, N 7680",0.025,0.0250105865762949,True
+"binned6 S, phi .99, N 7680",0.096,0.0961176183680445,True
+class std logreg bal acc,0.682,0.6817359115216897,True
+class std logreg F1,0.588,0.5884526552665694,True
+class std hgb bal acc,0.601,0.6010415527904992,True
+class std hgb F1,0.577,0.5768680903228142,True
+class std n features,11.0,11.0,True
+class acf logreg bal acc,0.671,0.6710974652183028,True
+class acf logreg F1,0.586,0.5863695099608032,True
+class acf hgb bal acc,0.624,0.624265747933944,True
+class acf hgb F1,0.58,0.579763788178332,True
+class acf n features,29.0,29.0,True
+class tpid_atoms logreg bal acc,0.654,0.6537874010024589,True
+class tpid_atoms logreg F1,0.567,0.5671420038483153,True
+class tpid_atoms hgb bal acc,0.579,0.5791828110059924,True
+class tpid_atoms hgb F1,0.561,0.5612434919353658,True
+class tpid_atoms n features,112.0,112.0,True
+class tpid_norm logreg bal acc,0.636,0.6360507398077611,True
+class tpid_norm logreg F1,0.578,0.5780006735246054,True
+class tpid_norm hgb bal acc,0.59,0.5899055302006573,True
+class tpid_norm hgb F1,0.571,0.570574903444955,True
+class tpid_norm n features,112.0,112.0,True
+class tpid logreg bal acc,0.639,0.6388281769062181,True
+class tpid logreg F1,0.573,0.5732096782343981,True
+class tpid hgb bal acc,0.591,0.5909758149984468,True
+class tpid hgb F1,0.575,0.5752555503085024,True
+class tpid n features,224.0,224.0,True
+class std+tpid logreg bal acc,0.66,0.6599227549355237,True
+class std+tpid logreg F1,0.58,0.5796857252719451,True
+class std+tpid hgb bal acc,0.593,0.5931286456203042,True
+class std+tpid hgb F1,0.574,0.5737958451536052,True
+class std+tpid n features,235.0,235.0,True
+class std+acf logreg bal acc,0.68,0.679887863747693,True
+class std+acf logreg F1,0.593,0.5934669024340262,True
+class std+acf hgb bal acc,0.633,0.6334541659568387,True
+class std+acf hgb F1,0.593,0.5932092665815585,True
+class std+acf n features,40.0,40.0,True
+R2 median over 28 pairs: total,0.99,0.9902363592113655,True
+R2 median over 28 pairs: R,0.92,0.9244553331053162,True
+R2 median over 28 pairs: S,0.73,0.7341537030055412,True
+R2 median over 28 pairs: S_frac,0.45,0.4513909205548201,True
+"R2 S_frac (31,125) ms",0.52,0.5153295844653449,True
+"R2 S_frac (125,500) ms",0.03,0.0296569513820491,True
+KSG excess total min,0.057,0.057162970867429,True
+KSG excess total max,0.063,0.0626243837130967,True
+KSG excess R min,0.034,0.0337575730887092,True
+KSG excess R max,0.042,0.0423583293849866,True
+KSG excess S min,0.018,0.0176174675925174,True
+KSG excess S max,0.021,0.0211549684815827,True
+KSG subjects positive (min over 5 pairs),10.0,10.0,True
+KSG p,0.002,0.001953125,True
+KSG epochs,899.0,899.0,True
+XOR truth S,0.714,0.7136030428840439,True
+XOR plug-in S,0.713,0.7131946127298219,True
+"XOR lag-3 info (R at (1,3) is 0; I2)",0.547,0.5470574518127167,True
+"hier truth R (1,2)",0.098,0.0977641855584821,True
+"hier truth S (5,6)",0.04,0.0395000732280943,True
+"hier truth S (5,7)",0.031,0.0307957072743785,True
+"AR2 truth S (1,2)",1.215,1.2152787585918836,True
+AR2 GC S,1.18,1.1766904987296702,True
+AR2 KSG S,1.19,1.186065197653425,True
+AR2 binned4 S,0.06,0.0561672555180524,True
+"xgv truth S (1,2)",0.366,0.3656818670603634,True
+"xgv truth S (1,3)",0.14,0.1399885821219268,True
+xgv GC S,0.0,3.4448053755936734e-05,True
+xgv KSG S,0.333,0.3334297666609475,True
+xgv binned4 S,0.21,0.2096870639074839,True
+"sine truth S (3,6)",0.78,0.7831796566577534,True
+"sine KSG S (3,6)",0.79,0.7913139646323432,True
+"sine GC S (3,6)",0.34,0.3372423531313323,True
+GC floor R phi .99 N 7680,0.004,0.0035778087288427,True
+GC floor S phi .99 N 7680,0.004,0.0038171682426005,True
+audit R share min %,90.0,89.98903796138214,True
+audit R share max %,113.0,112.90530039120344,True
+audit S share min %,92.0,91.65807232207564,True
+audit S share max %,105.0,105.32203888202103,True
+audit N3/Wake R floor,3.8,3.8334499616069975,True
+audit N3/Wake R observed,4.2,4.214648610839947,True
+audit n subjects both stages (R),8.0,8.0,True
+audit N3/Wake S floor,3.9,3.861071484456271,True
+audit N3/Wake S observed,4.3,4.259341820550722,True
+audit n subjects both stages (S),8.0,8.0,True
+1-s floor S min,0.6,0.5760966487628927,True
+1-s floor S max,0.8,0.7810437484884498,True
+total: N3>Wake pairs,28.0,28.0,True
+total: n participants,9.0,9.0,True
+total: all 9/9 (n_pos==0 for Wake-N3),0.0,0.0,True
+S_frac interpretable pairs,15.0,15.0,True
+S_frac rank-biserial min,0.29,0.2888888888888888,True
+S_frac rank-biserial max,1.0,1.0,True
+S_frac q<0.05 count,8.0,8.0,True
+"S_frac Wake (16,62) ms",0.26,0.2626212951383673,True
+"S_frac N3 (16,62) ms",0.1,0.0969930805587443,True
+"S_frac (16,62): participants Wake>N3",9.0,9.0,True
+far-250 N3 S_frac min,0.81,0.8139061607170937,True
+far-250 N3 S_frac max,0.91,0.9080893961406004,True
+far-250 Wake S_frac max,0.55,0.551165585762739,True
+total pairwise significant,258.0,258.0,True
+GC S bias N=250,-0.61,-0.6124084315223892,True
+KSG S bias N=250,-0.8,-0.7950756122225147,True
+GC S bias N=1000,-0.25,-0.2520239248104912,True
+KSG S bias N=1000,-0.34,-0.3355146118245626,True
+GC S bias N=8000,-0.04,-0.0376954655336541,True
+KSG S bias N=8000,-0.03,-0.0308780318910231,True
+matched acf1: max S_frac,0.64,0.6429589091961945,True
+matched acf1: min S_frac,0.0,1.153524174397894e-15,True
+matched pred: max S_frac,0.58,0.5805487801055702,True
+matched pred: min S_frac,0.0,1.153524174397894e-15,True
+matched tau: max S_frac,0.2,0.198677999899136,True
+matched tau: min S_frac,0.0,1.153524174397894e-15,True
+matched lz: max S_frac,0.36,0.3561377748805308,True
+matched lz: min S_frac,0.0,1.153524174397894e-15,True
+"xgv S_minus_gc (1,2)",1.0,1.0,True
+"xgv S_minus_gc (1,3)",1.0,1.0,True
+xgv other pairs count,3.0,3.0,True
+xgv other pairs max frac,0.0,0.0,True
+"AR2 direct total (1,2)",0.9,0.9,True
+"AR2 difference statistic total (1,2)",0.0,0.0,True
+floor max after screening < 0.03,0.024,0.0241707917302846,True
+floor median all cells,0.004,0.0044135674834251,True
+far-250 Wake S_frac min (n=9 pairwise),0.28,0.2785215763975972,True
+"linear AR: max fraction above, difference statistic",0.1,0.1,True
+floor median Wake (all channels),0.003,0.0031487070955336,True
+floor median N3 (all channels),0.015,0.0151836248114704,True
+"[refinement] 8{,}128 pairs <- lag_dense_maps_C3.npz",8128.0,8128.0,True
+[refinement] 2.90 bits in wakefulness <- pacf_memory_depth.csv,2.9,2.9,True
+[refinement] 4.79 bits in N3 <- pacf_memory_depth.csv,4.79,4.79,True
+[refinement] within 16 ms in wakefulness <- pacf_memory_depth.csv,16.0,16.0,True
+[refinement] 8 ms in N3 <- pacf_memory_depth.csv,8.0,8.0,True
+"[refinement] 99\,\% within 125 ms <- pacf_memory_depth.csv",125.0,125.0,True
+[refinement] 86 ms in N1 <- pacf_memory_depth.csv,86.0,86.0,True
+[refinement] 39 ms in N2 <- pacf_memory_depth.csv,39.0,39.0,True
+[refinement] 20 ms in N3 <- pacf_memory_depth.csv,20.0,20.0,True
+[refinement] 31 ms in REM sleep (Friedman <- pacf_memory_depth.csv,31.0,31.0,True
+"[refinement] carried 53\,\% <- pacf_band_information.csv",53.0,53.0,True
+"[refinement] 78\,\% in N3 <- pacf_band_information.csv",78.0,78.0,True
+"[refinement] about 2\,\% and 0.6\,\% <- pacf_band_information.csv",2.0,2.0,True
+"[refinement] about 2\,\% and 0.6\,\% <- pacf_band_information.csv",0.6,0.6,True
+"[refinement] carried 82\,\% of the information <- pacf_tpid_relation.csv",82.0,82.0,True
+"[refinement] 98\,\% in N3. The synergy <- pacf_tpid_relation.csv",98.0,98.0,True
+[refinement] from 0.21 at a far lag of 125 ms <- lag_dense_maps_C3.npz,0.21,0.21,True
+[refinement] to 0.88 at 250 ms <- lag_dense_maps_C3.npz,0.88,0.88,True
+[refinement] fell back to 0.20 at 500 ms <- lag_dense_maps_C3.npz,0.2,0.2,True
+[refinement] between 0.26 and 0.55 <- lag_dense_maps_C3.npz,0.26,0.26,True
+[refinement] between 0.26 and 0.55 <- lag_dense_maps_C3.npz,0.55,0.55,True
+[refinement] 145 ms in REM sleep <- lag_landmarks_subject_stage.csv,145.0,145.0,True
+[refinement] 166 ms in N1 <- lag_landmarks_subject_stage.csv,166.0,166.0,True
+[refinement] 178 ms in wakefulness <- lag_landmarks_subject_stage.csv,178.0,178.0,True
+[refinement] 191 ms in N2 <- lag_landmarks_subject_stage.csv,191.0,191.0,True
+[refinement] 254 ms in N3 <- lag_landmarks_subject_stage.csv,254.0,254.0,True
+[refinement] Friedman $p = 0.006$ <- lag_landmark_stats.csv,0.006,0.006,True
+"[refinement] at 91\,\% of all lag pairs <- lag_dense_maps_C3.npz",91.0,91.0,True
+"[refinement] at 55\,\% in N3 <- lag_dense_maps_C3.npz",55.0,55.0,True
+"[refinement] 57\,\% in REM sleep <- lag_dense_maps_C3.npz",57.0,57.0,True
+"[refinement] extended to 2{,}354 epochs <- ksgA_excess_by_stage.csv",2354.0,2354.0,True
+"[refinement] (1{,}455 epochs; phase <- ksg_extended_per_epoch.csv",1455.0,1455.0,True
+[refinement] 0.034 to 0.046 bits in REM <- ksgA_excess_by_stage.csv,0.034,0.034,True
+[refinement] 0.034 to 0.046 bits in REM <- ksgA_excess_by_stage.csv,0.046,0.046,True
+[refinement] 0.036 to 0.051 in N1 <- ksgA_excess_by_stage.csv,0.036,0.036,True
+[refinement] 0.036 to 0.051 in N1 <- ksgA_excess_by_stage.csv,0.051,0.051,True
+[refinement] 0.058 to 0.088 in wakefulness <- ksgA_excess_by_stage.csv,0.058,0.058,True
+[refinement] 0.058 to 0.088 in wakefulness <- ksgA_excess_by_stage.csv,0.088,0.088,True
+[refinement] 0.067 to 0.086 in N3 <- ksgA_excess_by_stage.csv,0.067,0.067,True
+[refinement] 0.067 to 0.086 in N3 <- ksgA_excess_by_stage.csv,0.086,0.086,True
+[refinement] 0.077 to 0.086 in N2 <- ksgA_excess_by_stage.csv,0.077,0.077,True
+[refinement] 0.077 to 0.086 in N2 <- ksgA_excess_by_stage.csv,0.086,0.086,True
+[refinement] significant at 5 of 5 lag pairs <- ksgA_excess_stage_tests.csv,5.0,5.0,True
+[refinement] 20 of 50 pairwise contrasts <- ksgA_excess_stage_tests.csv,20.0,20.0,True
+[refinement] 20 of 50 pairwise contrasts <- ksgA_excess_stage_tests.csv,50.0,50.0,True
+[refinement] among the 42 significant <- ksgA_contrast_decomposition.csv,42.0,42.0,True
+"[refinement] median of 3.5\,\% <- ksgA_contrast_decomposition.csv",3.5,3.5,True
+[refinement] interquartile range 1.2 to 8.3 <- ksgA_contrast_decomposition.csv,1.2,1.2,True
+[refinement] interquartile range 1.2 to 8.3 <- ksgA_contrast_decomposition.csv,8.3,8.3,True
+"[refinement] carried a median of 98\,\% <- ksgA_contrast_decomposition.csv",98.0,98.0,True
+"[refinement] (89\,\% for redundancy <- ksgA_contrast_decomposition.csv",89.0,89.0,True
+"[refinement] 95\,\% for synergy) <- ksgA_contrast_decomposition.csv",95.0,95.0,True
+"[refinement] 2 to 12\,\% of the Gaussian-copula total <- ksgA_excess_by_stage.csv",2.0,2.0,True
+"[refinement] 2 to 12\,\% of the Gaussian-copula total <- ksgA_excess_by_stage.csv",12.0,12.0,True
+"[refinement] 38 to 129\,\% at $(125,500)$ <- ksgA_excess_by_stage.csv",38.0,38.0,True
+"[refinement] 38 to 129\,\% at $(125,500)$ <- ksgA_excess_by_stage.csv",129.0,129.0,True
+"[refinement] 25\,\% (N3) to 73\,\% (wakefulness) <- ksgA_excess_by_stage.csv",25.0,25.0,True
+"[refinement] 25\,\% (N3) to 73\,\% (wakefulness) <- ksgA_excess_by_stage.csv",73.0,73.0,True
+"[refinement] reproduced 39\,\% of its excess <- ksgA_envelope_share.csv",39.0,39.0,True
+"[refinement] (368 epochs, all stages <- ksgA_envelope_share.csv",368.0,368.0,True
+"[refinement] 18 to 33\,\% in the stages other than N3 <- ksgA_envelope_share.csv",18.0,18.0,True
+"[refinement] 18 to 33\,\% in the stages other than N3 <- ksgA_envelope_share.csv",33.0,33.0,True
+"[refinement] 71\,\% in N3) <- ksgA_envelope_share.csv",71.0,71.0,True
+"[refinement] 44 to 73\,\% at 0.5 s <- ksgA_envelope_share.csv",44.0,44.0,True
+"[refinement] 44 to 73\,\% at 0.5 s <- ksgA_envelope_share.csv",73.0,73.0,True
+"[refinement] 55 to 107\,\% at 0.25 s <- ksgA_envelope_share.csv",55.0,55.0,True
+"[refinement] 55 to 107\,\% at 0.25 s <- ksgA_envelope_share.csv",107.0,107.0,True
+"[refinement] (134 and 178\,\%) <- ksgA_envelope_share.csv",134.0,134.0,True
+"[refinement] (134 and 178\,\%) <- ksgA_envelope_share.csv",178.0,178.0,True
+[refinement] $R^2$ of 0.40 and 0.44 <- power_resid_fit.csv,0.4,0.4,True
+[refinement] $R^2$ of 0.40 and 0.44 <- power_resid_fit.csv,0.44,0.44,True
+[refinement] synergy of 0.06 <- power_resid_fit.csv,0.06,0.06,True
+[refinement] 115 of 137 <- power_resid_summary.csv,115.0,115.0,True
+[refinement] 115 of 137 <- power_resid_summary.csv,137.0,137.0,True
+[refinement] 88 of 122 <- power_resid_summary.csv,88.0,88.0,True
+[refinement] 88 of 122 <- power_resid_summary.csv,122.0,122.0,True
+[refinement] 48 of 96 <- power_resid_summary.csv,48.0,48.0,True
+[refinement] 48 of 96 <- power_resid_summary.csv,96.0,96.0,True
+[refinement] 39 of 63 <- power_resid_summary.csv,39.0,39.0,True
+[refinement] 39 of 63 <- power_resid_summary.csv,63.0,63.0,True
+[refinement] 51 of 98 <- power_resid_summary.csv,51.0,51.0,True
+[refinement] 51 of 98 <- power_resid_summary.csv,98.0,98.0,True
+[refinement] none of the 750 tests <- power_resid_summary.csv,0.0,0.0,True
+[refinement] none of the 750 tests <- power_resid_summary.csv,750.0,750.0,True
+"[refinement] $R^2$ of 0.97, redundancy 0.93 <- power_resid_fit.csv",0.97,0.97,True
+"[refinement] $R^2$ of 0.97, redundancy 0.93 <- power_resid_fit.csv",0.93,0.93,True
+"[refinement] synergy 0.78, the synergy fraction 0.68 <- power_resid_fit.csv",0.78,0.78,True
+"[refinement] synergy 0.78, the synergy fraction 0.68 <- power_resid_fit.csv",0.68,0.68,True
+[refinement] co-information ratio 0.85 <- power_resid_fit.csv,0.85,0.85,True
+"[refinement] (9 participants, 280 matched epochs) <- power_matched_feasibility.csv",280.0,280.0,True
+"[refinement] (9 participants, 280 matched epochs) <- power_matched_feasibility.csv",9.0,9.0,True
+"[refinement] median of 17\,\% of their unmatched size <- power_matched_tests.csv",17.0,17.0,True
+"[refinement] 12\,\% for redundancy, remained <- power_matched_tests.csv",12.0,12.0,True
+[refinement] at 13 and 10 of 15 lag pairs <- power_matched_tests.csv,13.0,13.0,True
+[refinement] at 13 and 10 of 15 lag pairs <- power_matched_tests.csv,10.0,10.0,True
+[refinement] at 3 of 15 for the synergy fraction <- power_matched_tests.csv,3.0,3.0,True
+[refinement] at none for the co-information ratio <- power_matched_tests.csv,0.0,0.0,True
+[refinement] (no participant had ten matched epochs) <- power_matched_feasibility.csv,0.0,0.0,True
+[refinement] rose from 0.09 at a signal-to-noise ratio of 30 dB <- power_snr_simulation.csv,0.09,0.09,True
+[refinement] to 0.31 at 0 dB <- power_snr_simulation.csv,0.31,0.31,True
+[refinement] 0.46 at $-10$ dB <- power_snr_simulation.csv,0.46,0.46,True
+[refinement] fell from 0.32 to 0.08 and 0.003 bits <- power_snr_simulation.csv,0.32,0.32,True
+[refinement] fell from 0.32 to 0.08 and 0.003 bits <- power_snr_simulation.csv,0.08,0.08,True
+[refinement] fell from 0.32 to 0.08 and 0.003 bits <- power_snr_simulation.csv,0.003,0.003,True

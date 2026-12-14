@@ -1,0 +1,2 @@
+n_random_triplets,n_capped_by_tpid_clip,tpid_mi_cap_bits,n_near_dominant,n_far_dominant,max_abs_S_minus_partialcorr_formula,max_abs_I12_closed_minus_logdet,max_abs_err_near_dominant,max_abs_err_far_dominant,max_I12_logdet_bits
+20000,1,19.931568569324174,10131,9868,4.2891386442533985e-08,1.2031284057911762e-07,1.2259903314770781e-08,4.2891386442533985e-08,21.337592316515995

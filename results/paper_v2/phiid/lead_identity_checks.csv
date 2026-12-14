@@ -1,0 +1,5 @@
+check,max_abs_diff_bits,n_triples
+"Causal_density (2x str) == [U_far+S](2tau,3tau) + [U_near+S](tau,2tau)",5.262457136723242e-14,50000
+Integrated_information (script) == I(past pair; future pair) - I(x_t; x_t+2tau) - I(x_t+tau; x_t+3tau)  (whole-minus-sum),1.7763568394002505e-15,50000
+Upward_causation == Downward_causation,8.881784197001252e-16,50000
+Erasure (rtx+rty) == spreading (ytr+xtr),0.0,50000

@@ -1,0 +1,49 @@
+{
+ "methods": "Toy models. Temporal PID decomposes I(X[t-l1], X[t-l2]; X[t]) = R + U1 + U2 + S for lags l1 < l2 (samples), with the minimum-mutual-information redundancy R = min(I1, I2), S = I12 - max(I1, I2). Processes: i.i.d. Gaussian noise; binary noisy COPY x[t] = x[t-1] XOR b[t] and noisy XOR x[t] = x[t-1] XOR x[t-2] XOR b[t], b ~ Bernoulli(0.05); a hierarchical binary process (probability 0.6 copy of lag 1, 0.3 XOR of lags 5 and 6, 0.1 fair coin); Gaussian AR(1) with coefficient 0.5, 0.9, 0.99; a Gaussian AR(2) oscillator with period 20 samples and pole modulus 0.95 (coefficients 1.8070, -0.9025); a noisy sinusoid sin(2 pi t/20) + N(0, 0.2^2); the logistic map (r = 3.9) and the x-coordinate of the Henon map (a = 1.4, b = 0.3), noise-free and with additive Gaussian observation noise of 5% of the signal SD; and an XOR-gated variance process x[t] = g[t] e[t], e ~ N(0,1), g[t] = 0.5 if sign(x[t-1]) = sign(x[t-2]) and 2 otherwise, which has zero autocorrelation at all lags and synergy at lags (1,2). Ground truth: exact stationary block distributions for the binary chains; closed-form Gaussian atoms from the theoretical autocorrelation function for the Gaussian processes; Monte-Carlo integration (1e5-2e5 samples) of the exact mixture density over the 20 phases for the sinusoid; numerical integration for the XOR-gated variance process (I12 = 0.366 bits at lags (1,2), 0.140 bits at (1,3), zero elsewhere). The noise-free maps have no finite mutual information. Estimators: (i) Gaussian copula: rank-normalise the series, compute the biased sample autocorrelation, and evaluate the closed-form Gaussian atoms; (ii) Kraskov-Stoegbauer-Grassberger estimator (algorithm 1, k = 4, maximum norm) on rank-normalised lagged triplets; (iii) plug-in estimator on the symbols (binary processes) or on 4 equal-occupancy bins (continuous processes), without and with the Miller-Madow correction. Lag-pair maps used 20 realisations of 10,000 samples (all pairs of lags 1-8 for binary processes; lags 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20 for continuous ones). Estimator bias and SD were measured at lags (1,2) over 100 realisations for N = 250 to 16,000 on nine Gaussian processes (AR(1) with coefficient 0 to 0.99, two AR(2) processes), with 4 and 8 bins for the plug-in estimator; the asymptotic binned value was taken from one realisation of 4e6 samples. The v1 sleep configuration was emulated with three mutually independent AR(1) series as sources and target (6 bins, N = 256 and 7680, 200 realisations). Nonlinearity was tested by comparing, for each of 10 realisations (N = 5000), the difference between the KSG and the Gaussian-copula estimate on the data with the same difference on 39 surrogates obtained by phase-randomising the rank-normalised series (one-sided rank test, p = 0.025 per realisation); the difference is used because phase randomisation preserves the circular, not the linear, autocorrelation, which biases a direct comparison for highly predictable linear processes. PID-free measures for 2-6 lags were the predictive information and the O-information (closed form for Gaussian processes, exact for binary chains). Positioning against standard metrics used 20 realisations of 15,000 samples (60 s at a nominal 250 Hz) per family member: AR(1) with coefficient 0.1-0.99; AR(2) processes matched to AR(1) (0.9) on lag-1 autocorrelation, linear predictive information, 1/e autocorrelation time or Lempel-Ziv complexity (the last by bisection on simulated series); Gaussian noise with spectrum (f_k^2 + f^2)^(-beta/2), f_k = 0.002 cycles/sample, beta = 0-3; the same noise plus a 10-Hz AR(2) oscillation (pole modulus 0.97) with power fraction 0-0.6 at beta = 1.5, or beta = 0.5-2.5 at power fraction 0.2; and nonlinear processes paired with their phase-randomised rank-normalised surrogates; the synergy fraction S/(S+R) was computed only where S + R > 0.01 bits (paired Wilcoxon tests over realisations, Holm-corrected within process). Standard metrics: 1/e and integrated autocorrelation times, Lempel-Ziv complexity (LZ76, median binarisation), aperiodic exponent (specparam, fixed mode, 1-45 Hz, Welch spectrum with 4-s segments), relative band powers, and linear predictive information from an AR model with order chosen by BIC (maximum 40). Code: `tpid` package and `scripts/paper/toy_v2_*.py`; seeds are fixed in each script.",
+ "figures": [
+  [
+   "fig_T5_ar1_scaling",
+   "For AR(1) processes redundancy equals the far-lag and total information the near-lag mutual information -1/2 log2(1 - rho^2); simulated points lie on the identity line down to the estimator floor (T5)."
+  ],
+  [
+   "fig_T6_oscillator_lagpairs",
+   "In oscillatory processes synergy is fixed by the autocorrelation function: it recurs with period T/2 in each lag, peaks where both sources are individually weakly informative but not collinear, and vanishes at collinear pairs (T6)."
+  ],
+  [
+   "fig_T6_supp_sinusoid_estimators",
+   "For the phase-coherent noisy sinusoid the pairwise information at a quarter period is 0.42 bits, not zero; KSG tracks the exact values while Gaussian estimators miss the nonlinear part (T6, T7)."
+  ],
+  [
+   "fig_T4_acf_pacf_vs_tpid",
+   "The Gaussian redundancy map is the far-lag ACF in bits and the synergy map is the partial-autocorrelation structure in bits, shown for AR(1), an AR(2) oscillator and 1/f noise (T4)."
+  ],
+  [
+   "fig_suite_truth_vs_estimators",
+   "Each estimator recovers the known atoms only within its domain: plug-in for symbols, Gaussian copula for Gaussian processes, KSG for continuous processes; 4-bin plug-in is biased for all continuous processes (T7)."
+  ],
+  [
+   "fig_suite_synergy_maps",
+   "Estimated synergy lag-pair maps reproduce the ground-truth maps for the hierarchical process (plug-in), the XOR-gated variance process and the sinusoid (KSG) and the AR(2) oscillator (Gaussian copula)."
+  ],
+  [
+   "fig_T7_estimator_benchmark",
+   "Bias of synergy and total information versus sample size: binned estimators keep a discretisation bias at any N; Gaussian-copula and KSG converge but are biased downwards for short, strongly structured series (T7)."
+  ],
+  [
+   "fig_v1_bias_mechanism",
+   "With sources independent of the target, the v1 estimator (6 bins, plug-in) returns about 0.5 bits of 'synergy' at N = 256 and autocorrelation-dependent R and S at N = 7680; the Gaussian-copula floor is 12 to 428 times lower for S and 5 to 62 times lower for R."
+  ],
+  [
+   "fig_step4_ar1_and_matched_sets",
+   "In AR(1) processes every standard metric moves while synergy stays zero; in AR(2) processes matched on one standard metric the synergy fraction still varies."
+  ],
+  [
+   "fig_step4_spectral_families",
+   "The Gaussian synergy fraction responds both to oscillatory power at a fixed aperiodic exponent and to the exponent at fixed oscillatory power."
+  ],
+  [
+   "fig_step4_matched_spectrum",
+   "Against spectrum-matched surrogates, spectral metrics do not differ, Gaussian tPID differs only through estimator mismatch, LZc differs for the maps but not for the XOR-gated variance process, and KSG tPID differs for every nonlinear process."
+  ]
+ ]
+}

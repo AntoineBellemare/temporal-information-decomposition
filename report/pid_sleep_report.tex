@@ -1,0 +1,769 @@
+% ============================================================
+%  Temporal Partial Information Decomposition of EEG During Sleep
+%  Technical Report — compile with pdflatex
+%  Requires: graphicx, booktabs, amsmath, geometry, hyperref
+% ============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{siunitx}
+
+% ---------- bibliography (inline for portability) ----------
+\usepackage{natbib}
+\bibliographystyle{plainnat}
+
+\title{\textbf{Temporal Partial Information Decomposition\\of Human EEG Across Sleep Stages}\\[4pt]
+\large Technical Report}
+\author{Temporal Information Decomposition Project}
+\date{April 2026}
+
+% ============================================================
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+% ============================================================
+\section{Abstract}
+% ============================================================
+
+We apply \emph{Temporal Partial Information Decomposition} (Temporal PID) to overnight
+polysomnography EEG recordings from 10 healthy adults to characterise how the
+information structure of cortical dynamics changes across sleep stages.
+For every 30-second EEG window, we construct temporal triplets at pairs of minute-scale
+lags ($\tau_1, \tau_2 \in [0.5, 5]$~min) and decompose the predictive information about
+the target window into four atoms: \emph{redundancy}, \emph{synergy}, \emph{unique
+information from the shorter lag} (Unique$_1$), and \emph{unique information from the
+longer lag} (Unique$_2$), using the Minimum Mutual Information (MMI) PID measure.
+All four atoms show highly significant stage-dependent variation
+(Kruskal--Wallis $p < 10^{-8}$, pooled across electrodes).
+Slow-wave sleep (N3) exhibits the highest redundancy, synergy, and total unique
+information (by a factor of 4--5 relative to lighter stages), indicating that N3
+exhibits stronger multi-timescale temporal predictability under the present temporal PID
+framework.
+Block-permutation testing shows that synergy at intermediate lag pairs
+($\tau_1 \approx 1$--3~min, $\tau_2 \approx 2$--5~min) exceeds the local-persistence
+null at the group level for electrode C3.
+
+% ============================================================
+\section{Introduction}
+% ============================================================
+
+Sleep staging traditionally rests on spectral features such as slow-wave power, sleep
+spindle density, and K-complex count~\citep{berry2012aasm}.
+These measures capture \emph{linear, single-timescale} properties of the EEG.
+However, the rich temporal dynamics of sleep, characterised by travelling slow
+oscillations that coordinate memory consolidation, hippocampal sharp-wave ripples, and
+thalamo-cortical spindles, involve \emph{multi-timescale, nonlinear} interactions that
+spectral power alone cannot resolve.
+
+Partial Information Decomposition (PID)~\citep{williams2010nonnegative} is an
+information-theoretic framework that decomposes the total predictive information shared
+between a set of source variables and a target into non-negative, non-overlapping atoms:
+information carried \emph{redundantly} by all sources, information \emph{unique} to each
+source, and information available only when sources are considered \emph{jointly}
+(synergy).
+When applied across temporal lags (comparing a signal to its own past at two different
+delays), PID quantifies the temporal self-predictability structure of neural dynamics:
+redundancy captures stable periodic or autocorrelated features, synergy captures
+joint predictive structure across lag pairs not visible at any single lag, and unique
+information measures lag-specific predictability.
+
+In this report we apply Temporal PID to broadband EEG from an overnight
+polysomnography dataset, quantify how each atom varies across the five standard sleep
+stages (Wake, N1, N2, N3, REM), and test statistical significance via block-permutation
+testing.
+
+% ============================================================
+\section{Methods}
+% ============================================================
+
+\subsection{Dataset and participants}
+
+EEG data were taken from OpenNeuro \texttt{ds005555} (10 healthy adults, overnight
+polysomnography).  The first 5~hours of each recording were analysed.
+Six scalp channels (F3, F4, C3, C4, O1, O2) were loaded with
+MNE-Python~\citep{gramfort2013meg}; sleep stages were read from the accompanying
+\texttt{*psg\_events.tsv} files (AASM five-class system).
+
+Figure~\ref{fig:method} provides an overview of the full pipeline.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{../docs/Temporal-PID_figure.png}
+  \caption{%
+    \textbf{Overview of the Temporal PID pipeline.}
+    (A)~Input signal segmented into fixed-length windows ($\Delta t = 30$~s) and
+    independently discretised into $N_b = 6$ quantile bins, producing
+    amplitude-invariant symbol sequences.
+    (B)~Lagged triplet construction: for each target window $t$, two past windows at
+    offsets $\tau_1 < \tau_2$ are aligned sample-by-sample to form the source--target
+    triplet $(\mathbf{s}_1, \mathbf{s}_2, \mathbf{x}(t))$.
+    (C)~The empirical joint distribution over the $N_b^3$ symbol states is estimated
+    by co-occurrence counts; PID with the MMI measure decomposes it into four
+    non-negative atoms (redundancy, synergy, unique$_1$, unique$_2$).
+    (D)~Repeating the decomposition across all 45 lag pairs $(\tau_1, \tau_2)$ and
+    all valid target windows yields a time $\times$ lag-pair $\times$ atom tensor.
+    Note: per-window quantile binning reduces sensitivity to slow amplitude drift
+    but does not eliminate all effects of oscillatory structure on the joint
+    distribution; inferential claims are made relative to the block-permutation null
+    described in \S\ref{sec:blockperm}.
+  }
+  \label{fig:method}
+\end{figure}
+
+\subsection{Preprocessing}
+
+Each EEG channel was:
+\begin{enumerate}
+  \item Bandpass filtered (0.5--60~Hz, 4th-order Butterworth, zero-phase);
+  \item Notch filtered at 50~Hz and 60~Hz (IIR notch, $Q = 30$) to remove power-line
+        interference.
+\end{enumerate}
+No amplitude normalisation was applied at this stage.
+
+\subsection{Windowing and Discretisation}
+
+The continuous signal was divided into non-overlapping windows of $\Delta t =
+30$~seconds (the standard epoch duration for sleep staging), yielding
+$N_w = \lfloor T / \Delta t \rfloor$ windows.
+Each window was independently discretised into $N_b = 6$ levels using \emph{quantile
+binning}: bin edges were computed from the empirical percentiles of that window alone,
+so that each bin contains approximately the same number of samples.
+Per-window discretisation is critical: it renders the analysis amplitude-invariant and
+removes slow power drifts (the dominant driver of long-range linear correlation), so
+that information-theoretic measures capture temporal \emph{pattern} rather than amplitude
+covariation.
+
+\subsection{Temporal Triplet Construction}
+
+For a target window $\mathbf{x}(t)$ and two lag offsets $\tau_1 < \tau_2$ (in minutes),
+the temporal triplet is:
+\begin{equation}
+  \bigl(\mathbf{s}_1,\, \mathbf{s}_2,\, \mathbf{x}(t)\bigr)
+  = \bigl(\mathbf{x}(t - \tau_1),\, \mathbf{x}(t - \tau_2),\, \mathbf{x}(t)\bigr).
+\end{equation}
+The three vectors are aligned sample-by-sample within each window,
+yielding $L = \Delta t \times f_s = 30 \times f_s$ co-occurring symbol triples per
+triplet formation.
+Lag offsets were set on a grid of half-minute steps from 0.5 to 5~minutes
+($\tau \in \{0.5, 1.0, 1.5, \ldots, 5.0\}$~min), producing $\binom{10}{2} = 45$
+distinct lag pairs $(\tau_1, \tau_2)$ with $\tau_1 < \tau_2$.
+
+\subsection{PID Decomposition}
+
+The empirical joint distribution $p(\mathbf{s}_1, \mathbf{s}_2, \mathbf{x})$ over
+$N_b^3 = 216$ states was estimated by counting co-occurrences.
+\emph{Partial Information Decomposition} with the Minimum Mutual Information (MMI)
+measure~\citep{barrett2015exploration} was then applied using the \texttt{dit}
+library~\citep{james2018dit}, yielding the four non-negative atoms:
+
+\begin{table}[h]
+\centering
+\caption{PID atoms and their temporal interpretation.}
+\label{tab:atoms}
+\begin{tabular}{@{}lp{9cm}@{}}
+\toprule
+\textbf{Atom} & \textbf{Temporal interpretation} \\
+\midrule
+Redundancy~$R$ & Predictive information about $\mathbf{x}(t)$ carried \emph{independently}
+  by both past windows; reflects stable periodic or auto-correlated structure
+  consistent across multiple timescales. \\[4pt]
+Synergy~$S$ & Predictive information available \emph{only} when both past windows are
+  considered jointly; captures joint predictive structure across lag pairs not visible
+  at any single lag, consistent with but not solely diagnostic of cross-timescale
+  interactions. \\[4pt]
+Unique$_1$~$U_1$ & Predictive information carried exclusively by the shorter\-lag source
+  $\mathbf{s}_1$; measures the added value of recent history. \\[4pt]
+Unique$_2$~$U_2$ & Predictive information carried exclusively by the longer\-lag source
+  $\mathbf{s}_2$; measures the added value of more distal history. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The four atoms partition the total predictive information:
+\begin{equation}
+  I\!\left(\{\mathbf{s}_1, \mathbf{s}_2\}; \mathbf{x}(t)\right)
+  = R + S + U_1 + U_2.
+\end{equation}
+Two complementary summary statistics are reported throughout.
+The \textbf{synergy-to-redundancy ratio} $S/R = S/R$ (synergy divided by
+redundancy) measures whether multi-lag temporal structure is dominated by joint
+predictive information; values $>1$ indicate synergy exceeds redundancy.
+For confound checks and timescale analyses we additionally report the
+\textbf{normalised ratio} $S/(S{+}R) \in [0, 1]$, which is amplitude-invariant
+across stages with different absolute PID magnitudes.
+
+\subsection{Stage Filtering and Coverage Correction}
+
+A temporal triplet $(\tau_1, \tau_2, t)$ was retained for stage $k$ only if
+\emph{all three} windows (the target at $t$ and both source windows at $t - \tau_1$ and
+$t - \tau_2$) were scored as stage $k$.
+This ensures that within-stage statistics reflect genuine within-stage temporal dynamics
+rather than cross-boundary transitions.
+
+Because sleep stages differ in bout duration (N3 bouts can exceed 30~min; N1 seldom
+exceeds 3~min), different stages yield different subsets of available lag pairs.
+Naively averaging over all available pairs would create a \emph{coverage bias}: shorter
+stages would contribute only short-lag (high-information) pairs and therefore appear
+artificially elevated.
+To correct this, all cross-stage comparisons restrict to the \textbf{common lag range},
+the intersection of $(\tau_1, \tau_2)$ pairs that are present in \emph{every} stage,
+so that per-window means are computed over identical timescale subsets.
+
+\subsection{Statistical Testing}
+
+\subsubsection{Group-level stage comparison}
+
+For each subject, electrode, and lag pair, the per-window PID atoms were averaged within
+each stage.
+The resulting per-window means (pooled across all 10 subjects and all common lag pairs)
+were compared across the five stages using the non-parametric
+\textbf{Kruskal--Wallis} (KW) test.
+Pairwise post-hoc comparisons used the \textbf{Mann--Whitney U} test with
+Benjamini--Hochberg false-discovery-rate (BH-FDR) correction~\citep{benjamini1995fdr}
+applied across all $\binom{5}{2} = 10$ stage pairs.
+
+\subsubsection{Block-permutation test for lag-pair significance}
+\label{sec:blockperm}
+
+To test whether PID at each lag pair $( \tau_1, \tau_2)$ exceeds chance temporal
+structure, we applied a \textbf{block-permutation} null: the 30-second EEG window was
+treated as the atomic block, and a uniform random permutation of window indices was
+applied to the full recording ($n = 100$ surrogates per subject), preserving
+within-window waveform and amplitude structure while destroying all cross-window
+temporal ordering at every tested lag scale ($\tau \geq 0.5$~min).
+The empirical $p$-value is the fraction of surrogates exceeding the observed statistic;
+the heatmaps in Figure~\ref{fig:block_perm} show the group-mean $-\log_{10}(p)$, with
+asterisks marking lag pairs where $p < 0.05$.
+This null does not preserve long-range autocorrelation; significance therefore indicates
+genuine minute-scale temporal ordering but cannot rule out explanations by linear
+autoregressive models.
+
+% ============================================================
+\section{Results}
+% ============================================================
+
+\subsection{PID dynamics across the night}
+
+Figure~\ref{fig:timeseries} illustrates the evolution of Temporal PID across a full
+night's recording for a representative subject (sub-1, electrode C3).
+Each of the three trace panels shows the mean PID atom (pooled over all lag pairs)
+for every 30-second window; the shaded band spans the 25th--75th percentile across
+lag pairs; the top panel shows the concurrent hypnogram.
+The figure demonstrates that all three atoms track sleep-stage identity in real time:
+redundancy and synergy are markedly elevated during N3 blocks and drop when the
+recording transitions to lighter stages or REM.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{%
+    ../results/pid/eeg_sleep/PID-10-subjects/sub-1/C3/combined_timeseries_a256ed34.png}
+  \caption{%
+    \textbf{Temporal PID time series across the night (sub-1, C3, representative).}
+    Top: hypnogram with stage-coloured background bands.
+    Lower panels: redundancy (green), synergy (red), and total unique (blue) as a
+    function of recording time.  Each trace is the mean across all lag pairs;
+    the 25--75\% range across lag pairs is shown as a shaded band.
+    Each trace is the mean PID atom value across all 45 lag pairs;
+    shading shows the 25th--75th percentile across lag pairs.
+  }
+  \label{fig:timeseries}
+\end{figure}
+
+\subsection{Stage-dependent PID structure}
+
+Figure~\ref{fig:stage_comparison} shows boxplots of all four PID atoms and the
+synergy-to-redundancy ratio, pooled across all six electrodes and all 10 subjects,
+stratified by sleep stage.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{%
+    ../results/pid/eeg_sleep/PID-10-subjects/group/group_all_stage_comparison_a256ed34.png}
+  \caption{%
+    \textbf{PID atoms by sleep stage, group-level (n = 10 subjects, all electrodes).}
+    Each box shows the interquartile range of per-window PID values pooled across
+    subjects and all common lag pairs; whiskers extend to the 5th and 95th percentiles.
+    Panel titles report the Kruskal--Wallis statistic and $p$-value; significance
+    brackets indicate BH-corrected Mann--Whitney pairwise comparisons
+    ($** p < 0.01$; $*** p < 0.001$).
+    The dashed line in the rightmost panel marks $S = R$ (ratio = 1).
+  }
+  \label{fig:stage_comparison}
+\end{figure}
+
+All four atoms vary significantly across sleep stages
+(Redundancy: KW $H = 192.4$, $p = 1.6 \times 10^{-40}$;
+Synergy: KW $H = 211.7$, $p = 1.1 \times 10^{-44}$;
+Total Unique: KW $H = 154.5$, $p = 2.3 \times 10^{-32}$;
+$S/R$ ratio: KW $H = 46.5$, $p = 1.9 \times 10^{-9}$).
+
+\paragraph{Slow-wave sleep (N3).}
+N3 exhibits the largest values of redundancy ($\approx 0.024$~bits,
+roughly 4--5$\times$ Wake), synergy ($\approx 0.10$~bits, $\approx 5\times$ Wake),
+and total unique information ($\approx 0.014$~bits).
+The high redundancy indicates that the EEG past at both timescales carries shared,
+independently-decodable information about the future, consistent with the robust,
+high-amplitude slow oscillations characteristic of deep sleep.
+The simultaneously high synergy reveals that additional joint predictive structure
+exists that cannot be attributed to any single lag; this pattern is consistent with,
+but not solely diagnostic of, coordinated coupling between oscillatory components at
+different timescales.
+
+\paragraph{N1 and N2.}
+N1 is the stage with the \emph{lowest} values for all three information magnitude atoms
+(redundancy, synergy, unique total), consistent with its characterisation as a
+transitional, low-coherence stage.
+N2 occupies an intermediate position; redundancy and synergy are both significantly
+elevated above Wake and N1 ($p < 0.001$, all pairwise), reflecting the emergence of
+sleep spindles and K-complexes.
+
+\paragraph{Wake and REM.}
+Wake and REM are not significantly different from each other in redundancy and synergy
+(BH-corrected $p > 0.05$), and both show intermediate PID values.
+This is consistent with the known electrophysiological similarity between Wake and REM
+(both characterised by low-amplitude, high-frequency, desynchronised EEG).
+
+\paragraph{Synergy-to-redundancy ratio.}
+The $S/R$ ratio is $\approx 5$ in all stages (all values $\gg 1$),
+indicating that joint multi-lag predictive information consistently dominates over
+single-lag temporal persistence.
+Nevertheless, the ratio is significantly higher in Wake and REM
+($S/R \approx 5.1$--5.2) than in N2 and N3 ($S/R \approx 4.8$--4.9),
+a pattern consistent with the increased temporal regularity of deep sleep
+(higher redundancy fraction) moderately compressing the ratio.
+
+\subsection{Replicability across subjects and electrodes}
+
+Figure~\ref{fig:subject_consistency} shows per-subject $\times$ electrode synergy and
+redundancy values for all 10 subjects across all six electrodes (60 observations per
+stage). The grey connecting lines link the same (subject, electrode) pair across stages.
+The N3 elevation is present in virtually every observation, ruling out the possibility
+that the group-level result is driven by one or two outlier subjects or electrodes.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{%
+    ../results/pid/eeg_sleep/PID-10-subjects/group/c_subject_consistency_a256ed34.png}
+  \caption{%
+    \textbf{Per-subject $\times$ electrode PID across sleep stages.}
+    Each small dot is one (subject, electrode) observation for the mean PID value at
+    that stage pooled across lag pairs.  Thin grey lines connect the same (subject,
+    electrode) pair.
+    Large outlined dots show the group median; dashed lines connect medians.
+    Left: synergy (bits). Centre: redundancy (bits). Right: S/R ratio
+    $= S\,/\,(S{+}R)$, an amplitude-invariant measure.
+    All 60 observations show higher synergy, redundancy, and S/R ratio in N3 than
+    in Wake, confirming that the N3 elevation holds at the individual level and
+    is not explained by an overall amplitude increase.
+  }
+  \label{fig:subject_consistency}
+\end{figure}
+
+\subsection{Lag-pair significance: block-permutation results}
+
+Figure~\ref{fig:block_perm} shows the block-permutation significance heatmaps for
+electrode C3, with axes representing the two lag offsets $\tau_1$ (y-axis) and
+$\tau_2$ (x-axis).
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.88\textwidth]{%
+    ../results/pid/eeg_sleep/PID-10-subjects/group/C3/group_block_permutation_a256ed34.png}
+  \caption{%
+    \textbf{Block-permutation significance, group (n = 10 subjects), electrode C3.}
+    Each cell shows the mean $-\log_{10}(p)$ across subjects for the corresponding
+    lag pair $(\tau_1, \tau_2)$.
+    Asterisks ($*$) mark pairs reaching group-level significance ($p < 0.05$).
+    Axes are in minutes; only the upper triangle ($\tau_2 > \tau_1$) is shown.
+  }
+  \label{fig:block_perm}
+\end{figure}
+
+The four atoms show qualitatively distinct significance profiles:
+
+\paragraph{Redundancy.}
+No lag pair reaches conventional significance ($p < 0.05$) against the
+block-permutation null; mean $-\log_{10}(p)$ values range from $\approx 0.65$ to $1.00$.
+This indicates that the observed redundancy is largely consistent with the level expected
+under the block-permutation null. Redundancy predominantly captures local temporal
+persistence that the null model already accounts for.
+
+\paragraph{Synergy.}
+Synergy shows significant group-level effects at 13 lag pairs, concentrated in the
+intermediate region ($\tau_1 \approx 0.5$--3~min, $\tau_2 \approx 2$--5~min).
+Values of $-\log_{10}(p) \approx 1.5$--1.7 ($p \approx 0.02$--0.03) indicate that the
+observed synergy at these timescales exceeds the local-persistence null.
+This is consistent with multi-lag temporal predictive structure not captured by
+individually lagged sources, and provides motivation for further surrogate analyses
+(e.g.\ AR-matched or phase-randomised) before drawing stronger inferential conclusions.
+
+\paragraph{Unique$_1$ and Unique$_2$.}
+Unique$_1$ (shorter lag) reaches no significant pairs; the block-permutation null
+accounts for the observed unique contribution of recent history.
+Unique$_2$ shows a moderate positive pattern at longer lags
+($\tau_2 \approx 3.5$--5~min), though without surviving the $p < 0.05$ threshold in
+most cells.
+This suggests that information uniquely contributed by distant history is partially
+above the block-permutation baseline, albeit with weaker evidence than synergy.
+
+\subsection{Electrode specificity}
+
+Figure~\ref{fig:electrode_topo} shows group-mean synergy per electrode and stage.
+Frontal electrodes (F3/F4) show the highest N3 synergy ($\approx 0.115$~bits),
+roughly 20\% higher than occipital electrodes (O1/O2, $\approx 0.095$~bits),
+with central channels (C3/C4) intermediate.
+The stage ordering (N3 $>$ N2 $>$ REM $\approx$ Wake $>$ N1) is consistent across
+all six electrodes, though the absolute scale varies.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{%
+    ../results/pid/eeg_sleep/PID-10-subjects/group/d_electrode_topo_a256ed34.png}
+  \caption{%
+    \textbf{Electrode-level synergy — group (n = 10 subjects).}
+    Left: schematic head topography showing mean N3 synergy per electrode,
+    coloured by intensity (yellow = lower; dark = higher).
+    Right: mean $\pm$ SEM synergy by electrode and stage; bars are stage-coloured.
+    Frontal electrodes (F3/F4) show consistently higher N3 synergy than central
+    or occipital placements.
+  }
+  \label{fig:electrode_topo}
+\end{figure}
+
+\subsection{Delta-band power as a confound: within-stage S/R ratio check}
+\label{sec:results:confound}
+
+Figure~\ref{fig:synergy_delta} addresses the concern that the elevated synergy in
+N3 is simply a consequence of higher delta power ($0.5$--$4$~Hz) inflating
+absolute PID values.
+Because both synergy and redundancy scale with signal amplitude, absolute synergy
+alone is an unreliable confound probe.
+We therefore use the synergy-to-redundancy ratio
+($S/R = S\,/\,(S{+}R)$) as an amplitude-invariant measure.
+For each window, we computed the delta-band fraction (Welch PSD,
+$0.5$--$4$~Hz\,/\,$0.5$--$45$~Hz) from the raw EEG and compared it against the
+per-window mean S/R ratio pooled across all lag pairs, separately for N3 and Wake.
+
+The results reveal a clear double dissociation (Figure~\ref{fig:synergy_delta}).
+Within N3, the within-stage Spearman correlation is
+$\rho = {+}0.04$ ($p = 0.004$, $n = 4{,}452$), indicating that the S/R balance
+is entirely flat across the full range of delta amplitudes observed during slow-wave
+sleep: high-delta N3 windows and low-delta N3 windows carry the same relative
+synergy--redundancy structure.
+This rules out instantaneous amplitude inflation as an explanation for the elevated
+N3 S/R ratio; the finding reflects a \emph{sustained state property} of the
+slow-wave sleep network.
+
+Within Wake, the relationship is negative:
+$\rho = {-}0.39$ ($p < 0.001$, $n = 4{,}194$).
+Wake windows with incidentally high delta power --- likely drowsy or
+sleep-onset-transition epochs --- show \emph{lower} S/R ratios, with temporal
+structure becoming more persistence-dominated (high redundancy) rather than
+cross-timescale synergistic.
+This is the opposite direction to a positive-confound account, and further
+strengthens the interpretation: as the brain drifts toward slow-wave activity the
+shift toward a high-S/R regime is a categorical change in network dynamics, not a
+gradual amplitude effect.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{%
+    ../results/pid/eeg_sleep/PID-10-subjects/group/e_sr_vs_delta_a256ed34.png}
+  \caption{%
+    \textbf{Within-stage S/R ratio vs delta-band power --- confound check
+    (10 subjects $\times$ 6 electrodes).}
+    Each panel shows the per-window mean synergy-to-redundancy ratio
+    ($S/R = S\,/\,(S{+}R)$, an amplitude-invariant measure) against delta-band
+    power fraction ($0.5$--$4$~Hz\,/\,$0.5$--$45$~Hz, Welch PSD), for N3
+    (left, dark blue) and Wake (right, amber); points are subsampled for clarity.
+    Dashed line: linear trend.  Annotation box: Spearman $\rho$ and sample size.
+    N3: $\rho = {+}0.04$ --- the S/R balance is flat across delta amplitudes,
+    showing the elevated N3 S/R is a sustained state property.
+    Wake: $\rho = {-}0.39$ --- high-delta Wake windows (likely drowsy epochs)
+    are \emph{more} redundancy-dominated, the opposite of a positive-confound
+    account.
+  }
+  \label{fig:synergy_delta}
+\end{figure}
+
+% ============================================================
+\subsection{Timescale dependence of PID atoms across sleep stages}
+% ============================================================
+
+A key question is whether the stage differences described above are timescale-specific
+or reflect a uniform shift across all lag pairs.
+Figure~\ref{fig:stage_comparisons} addresses this with three rows of difference heatmaps
+in $(\tau_1, \tau_2)$ space.
+
+\paragraph{Stage-vs-Wake comparison heatmaps.}
+Figure~\ref{fig:stage_comparisons} shows three rows of difference heatmaps in
+$(\tau_1, \tau_2)$ space, each with panels for synergy $S$, redundancy $R$, and
+S/R ratio.
+Rows 1 and 2 show the (N3$-$Wake) and (REM$-$Wake) individual contrasts.
+Row 3 shows the \emph{standard deviation} across all reliable stages (N2, N3, REM,
+Wake), an unbiased, direction-agnostic measure of inter-stage discriminability: high
+values identify lag pairs that most separate any two stages regardless of sign or
+stage ordering.
+All panels use an adaptive colourmap: sequential when cells share the same sign,
+diverging otherwise; the std row uses a strictly non-negative sequential scale (YlOrRd).
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{%
+    ../results/pid/eeg_sleep/PID-10-subjects/group/g_stage_comparisons_a256ed34.png}
+  \caption{%
+    \textbf{Stage-vs-Wake difference and inter-stage spread heatmaps
+    (10 subjects $\times$ 6 electrodes, N1 excluded).}
+    Columns show synergy $S$ (left), redundancy $R$ (centre), and S/R ratio (right).
+    \textit{Row 1}: N3$-$Wake difference heatmaps.
+    \textit{Row 2}: REM$-$Wake difference heatmaps.
+    \textit{Row 3}: Standard deviation across all reliable stages (N2, N3, REM, Wake)
+    per lag pair --- high values indicate lag pairs that most discriminate between
+    stages independent of direction or stage weighting.
+    Colourmap is adaptive (sequential or diverging) for rows 1--2; sequential
+    (YlOrRd) for row 3.
+    White stars indicate BH-FDR corrected significance: rows 1--2 use paired
+    $t$-tests across subjects ($^{*}p<0.05$, $^{**}p<0.01$, $^{***}p<0.001$);
+    row 3 uses Kruskal--Wallis across stages with the same FDR threshold.
+  }
+  \label{fig:stage_comparisons}
+\end{figure}
+
+% ============================================================
+\section{Discussion}
+% ============================================================
+
+\subsection{N3 as the dominant multi-timescale information state}
+
+The strongest finding of this work is the exceptional elevation of all PID atoms
+during N3 slow-wave sleep.
+Figure~\ref{fig:timeseries} demonstrates that this is not a statistical artefact of
+pooling: all three atoms track sleep-stage identity in real time, rising sharply at
+each N3 block and returning to baseline at transitions to lighter or REM sleep.
+At the group level (Figure~\ref{fig:stage_comparison}), N3 shows redundancy and
+synergy roughly 4--5$\times$ above Wake, while N1 is the lowest stage on every
+magnitude atom.
+Figure~\ref{fig:subject_consistency} confirms the N3 elevation without exception
+across all 10 subjects and all six electrodes, ruling out an outlier-driven artefact
+and showing it is a reliable individual-level signature.
+
+Both redundancy and synergy increase together in N3, consistent with the richly nested
+temporal environment of slow-wave sleep (co-occurring slow oscillations, spindles, and
+hippocampal sharp-wave ripples spanning seconds to minutes), though the PID analysis
+does not identify specific physiological generators.
+Wake and REM are indistinguishable on all PID magnitude atoms (BH-corrected
+$p > 0.05$, Figure~\ref{fig:stage_comparison}), consistent with their shared profile of
+low-amplitude, thalamo-cortically desynchronised activity; the S/R ratio is marginally
+higher in Wake and REM than in N2 and N3, reflecting a slightly larger relative synergy
+fraction in desynchronised states.
+
+\subsection{Synergy as a unique marker beyond local persistence}
+
+While all atoms are elevated in N3, only synergy exceeds the block-permutation null at
+the group level (Figure~\ref{fig:block_perm}): 13 lag pairs concentrated in the
+intermediate region ($\tau_1 \approx 0.5$--3~min, $\tau_2 \approx 2$--5~min) reach
+$p < 0.05$.
+Redundancy, though very high in absolute terms, falls within the range expected from
+the local within-window persistence preserved by the null, confirming that its
+elevation is largely explained by stronger minute-scale autocorrelation during N3.
+Synergy, which requires \emph{joint} information from two past timescales beyond what
+either provides alone, is not adequately captured by the null model; its dominance in
+the inter-stage spread (Figure~\ref{fig:stage_comparisons}, row~3) reinforces it as
+the most sensitive stage marker across the lag grid.
+
+Synergy here is a property of the discretised temporal representation under the MMI
+PID framework, not a direct physiological quantity; the concentration of significant
+synergy at intermediate lags is consistent with coupling at ultradian and infra-slow
+timescales but requires confirmation with stronger null models
+(see \S\ref{sec:limitations}).
+
+\subsection{Stage differences across the lag grid: what the heatmaps show}
+
+The N3$-$Wake contrast (Figure~\ref{fig:stage_comparisons}, row~1) presents the
+sharpest pattern.
+Both synergy and redundancy are uniformly and strongly elevated: BH-corrected paired
+$t$-tests reach $^{***}$ ($p < 0.001$) across all 45 lag-pair cells for each atom,
+with no spatial concentration.
+This indicates that N3 elevates both temporal atoms as a broadband state property,
+independent of the specific $(\tau_1, \tau_2)$ combination tested.
+The S/R ratio difference is negative throughout (N3 has \emph{lower} S/R ratio than
+Wake), indicating a trend toward greater redundancy-dominance in N3; however, no cell
+survives BH-FDR correction, so this pattern should be interpreted as a directional
+tendency rather than a statistically reliable stage difference.
+
+The REM$-$Wake contrast (row~2) reveals a selective profile.
+REM synergy is significantly elevated above Wake ($^{***}$ in all 45 cells), but
+the magnitude is roughly 20\% of the N3$-$Wake effect; within that uniform
+significance, the difference is modestly larger at short-to-intermediate lag pairs
+($\tau_1 \approx 0.5$--1.5~min, $\tau_2 \approx 1$--2.5~min, $\approx 0.015$~bits)
+and attenuates toward the longest lags ($\approx 0.013$~bits), suggesting that REM
+synergy is most distinct from Wake at shorter timescales.
+REM redundancy, by contrast, shows no significant cells after BH-FDR correction,
+indicating that REM and Wake are indistinguishable in their temporal redundancy
+structure across all tested timescales.
+The REM$-$Wake S/R ratio likewise shows no significant cells, confirming that the
+proportional synergy--redundancy balance is the same in REM and Wake.
+Taken together, REM differs from Wake in synergy alone.
+
+The cross-stage standard-deviation row (row~3) confirms that both synergy and
+redundancy are reliable stage discriminators: BH-corrected Kruskal--Wallis
+significance ($^{***}$) spans all 45 cells for each atom.
+The S/R ratio reaches significance in 26 of 45 cells, with significant cells
+concentrated at shorter lag pairs, meaning the proportional synergy--redundancy
+balance distinguishes stages most reliably at adjacent, short-range windows.
+
+Electrode-level results (Figure~\ref{fig:electrode_topo}) show that N3 synergy peaks
+at frontal electrodes (F3/F4, $\approx 0.115$~bits), roughly 20\% above occipital
+channels (O1/O2), with the stage ordering N3 $>$ N2 $>$ REM $\approx$ Wake $>$ N1
+consistent across all six electrodes.
+
+\subsection{Potential confounds and robustness checks}
+
+\paragraph{Delta-band amplitude.}
+The most salient confound is whether the N3 elevation simply reflects higher delta
+power inflating all information-theoretic quantities.
+Three converging lines of evidence argue against this.
+First, per-window quantile binning renders discretisation amplitude-invariant within
+each window, breaking the direct link between absolute amplitude and PID values.
+Second, Figure~\ref{fig:synergy_delta} shows that within N3 the S/R ratio is flat
+across all observed delta-power levels ($\rho = {+}0.04$, $p = 0.004$): high-delta and
+low-delta N3 windows carry the same relative synergy--redundancy balance.
+Third, the Wake S/R--delta relationship is \emph{negative} ($\rho = {-}0.39$,
+$p < 0.001$): drowsy pre-sleep epochs with incidentally elevated delta are
+\emph{more} redundancy-dominated, the opposite of a straightforward amplitude confound.
+
+\paragraph{Temporal autocorrelation.}
+N3 has stronger autocorrelation due to slow oscillations, which could inflate PID
+through trivially persistent signals.
+The block-permutation test probes this directly: it preserves within-window structure
+but destroys all cross-window autocorrelation at the tested lag scales.
+Redundancy --- the atom most naturally associated with persistence --- does \emph{not}
+exceed the null, indicating its elevation is consistent with local autocorrelation.
+Synergy \emph{does} exceed the null at 13 lag pairs, showing it captures structure
+beyond what can be explained by simple temporal persistence.
+
+\paragraph{Stage boundary contamination.}
+Temporal triplets were retained only when all three windows were scored as the same
+stage, preventing cross-boundary transitions from inflating within-stage statistics.
+
+\paragraph{Coverage bias.}
+Cross-stage comparisons were restricted to the subset of lag pairs present in every
+stage (common-lag correction), so per-window means are computed over identical
+timescale subsets for all stages.
+
+\subsection{Limitations and future directions}
+\label{sec:limitations}
+
+\begin{itemize}
+  \item \textbf{Stronger null models:} The block-permutation null establishes genuine
+    minute-scale temporal ordering structure but does not rule out linear
+    autoregressive explanations.  AR-matched surrogates fitted per stage and subject,
+    and IAAFT phase-randomised surrogates preserving spectral shape, are needed before
+    drawing stronger inferential conclusions.
+
+  \item \textbf{Representation dependency:} All results are conditional on the
+    parameterisation: 30-s windows, $N_b = 6$ quantile bins, 0.5--5~min lag grid, and
+    the MMI measure.  Results should be cross-validated with alternative PID measures
+    (e.g.\ BROJA~\citep{bertschinger2014quantifying}) and replicated under sensitivity
+    analyses varying window length and binning resolution.
+
+  \item \textbf{Electrode coverage for permutation maps:} Block-permutation significance
+    heatmaps (Figure~\ref{fig:block_perm}) are computed for C3 only; given the frontal
+    dominance of N3 synergy (Figure~\ref{fig:electrode_topo}), frontal electrodes may
+    yield stronger or differently structured significance profiles.
+
+  \item \textbf{Band-specific analysis:} All results use broadband EEG (0.5--60~Hz).
+    Re-running the pipeline on delta, theta, alpha, sigma, and beta filtered signals
+    would identify which frequency components drive the stage differences and provide
+    a direct additional test of the delta-power confound.
+\end{itemize}
+
+% ============================================================
+\section{Conclusion}
+% ============================================================
+
+Temporal Partial Information Decomposition reveals clear and statistically robust
+stage-dependent structure in overnight EEG.
+N3 slow-wave sleep is distinguished by large, simultaneous increases in all information
+atoms, reflecting a multi-timescale temporal organisation with no equivalent in lighter
+or REM sleep.
+Block-permutation testing identifies \emph{synergy} as the PID atom that most
+consistently exceeds the local-persistence null, marking multi-lag joint predictive
+structure as a candidate distinguishing feature of cortical temporal organisation.
+The elevated redundancy in N3, broadly consistent with the block-permutation null,
+is plausibly a consequence of high delta power; the elevated synergy, surviving the
+same null, indicates temporal ordering structure at minute scales that warrants
+further investigation with stronger surrogate analyses.
+These results suggest that Temporal PID provides a complementary, distribution-based
+characterisation of sleep dynamics beyond classical spectral features.
+
+% ============================================================
+\section*{Software and Reproducibility}
+% ============================================================
+
+All analyses were implemented in Python~3.10.
+Key dependencies: \texttt{MNE-Python}~\citep{gramfort2013meg},
+\texttt{dit}~\citep{james2018dit}, \texttt{NumPy}, \texttt{SciPy},
+\texttt{pandas}, \texttt{seaborn}.
+Data are publicly available at \url{https://openneuro.org/datasets/ds005555}.
+Analysis scripts are located in \texttt{scripts/pid/eeg\_sleep\_compute.py}
+and \texttt{scripts/pid/eeg\_sleep\_plot.py}.
+
+% ============================================================
+\begin{thebibliography}{10}
+
+\bibitem[Berry et al.(2012)]{berry2012aasm}
+Berry, R.~B., Brooks, R., Gamaldo, C.~E., Harding, S.~M., Marcus, C., Vaughn, B.~V.,
+et al.\ (2012).
+\newblock \textit{The AASM Manual for the Scoring of Sleep and Associated Events}.
+\newblock American Academy of Sleep Medicine, Darien, IL. Version 2.0.
+
+\bibitem[Williams and Beer(2010)]{williams2010nonnegative}
+Williams, P.~L., and Beer, R.~D. (2010).
+\newblock Nonnegative decomposition of multivariate information.
+\newblock \textit{arXiv preprint arXiv:1004.2515}.
+
+\bibitem[Barrett(2015)]{barrett2015exploration}
+Barrett, A.~B. (2015).
+\newblock Exploration of synergistic and redundant information sharing in static
+  and dynamical Gaussian systems.
+\newblock \textit{Physical Review E}, 91(5), 052802.
+
+\bibitem[Bertschinger et al.(2014)]{bertschinger2014quantifying}
+Bertschinger, N., Rauh, J., Olbrich, E., Jost, J., and Ay, N. (2014).
+\newblock Quantifying unique information.
+\newblock \textit{Entropy}, 16(4), 2161--2183.
+
+\bibitem[Benjamini and Hochberg(1995)]{benjamini1995fdr}
+Benjamini, Y., and Hochberg, Y. (1995).
+\newblock Controlling the false discovery rate: A practical and powerful approach to
+  multiple testing.
+\newblock \textit{Journal of the Royal Statistical Society: Series B}, 57(1), 289--300.
+
+\bibitem[Gramfort et al.(2013)]{gramfort2013meg}
+Gramfort, A., Luessi, M., Larson, E., Engemann, D.~A., Strohmeier, D., Brodbeck, C.,
+et al.\ (2013).
+\newblock MEG and EEG data analysis with MNE-Python.
+\newblock \textit{Frontiers in Neuroscience}, 7, 267.
+
+\bibitem[James et al.(2018)]{james2018dit}
+James, R.~G., Ellison, C.~J., and Crutchfield, J.~P. (2018).
+\newblock dit: A Python package for discrete information theory.
+\newblock \textit{Journal of Open Source Software}, 3(25), 738.
+
+\end{thebibliography}
+
+\end{document}

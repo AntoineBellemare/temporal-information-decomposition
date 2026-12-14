@@ -1,0 +1,108 @@
+case,kind,pair,abs_diff,unit,n_samples,seed
+exact_ar1_0.9_tau5,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_ar1_0.9_tau5,swap_pair_v1,xty/ytx,0.15351316854202213,bits,,
+exact_ar1_0.9_tau5,swap_pair_v1,rtx/rty,0.06226003815365848,bits,,
+exact_ar1_0.9_tau5,swap_pair_v1,xts/yts,8.326672684688674e-17,bits,,
+exact_ar1_0.9_tau5,swap_pair_v1,stx/sty,4.163336342344337e-17,bits,,
+exact_ar1_0.9_tau5,swap_pair_v1,xtr/ytr,0.06226003815365848,bits,,
+exact_ar1_0.9_tau5,max_over_reversal_swap_pairs,all,4.163336342344337e-17,bits,,
+exact_sine_T20_tau5,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_sine_T20_tau5,swap_pair_v1,xty/ytx,0.0,bits,,
+exact_sine_T20_tau5,swap_pair_v1,rtx/rty,0.0,bits,,
+exact_sine_T20_tau5,swap_pair_v1,xts/yts,0.0,bits,,
+exact_sine_T20_tau5,swap_pair_v1,stx/sty,0.0,bits,,
+exact_sine_T20_tau5,swap_pair_v1,xtr/ytr,0.0,bits,,
+exact_sine_T20_tau5,max_over_reversal_swap_pairs,all,0.0,bits,,
+exact_ar2_osc_tau5,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_ar2_osc_tau5,swap_pair_v1,xty/ytx,0.006963286973067752,bits,,
+exact_ar2_osc_tau5,swap_pair_v1,rtx/rty,0.006963286973067752,bits,,
+exact_ar2_osc_tau5,swap_pair_v1,xts/yts,0.044820450370036236,bits,,
+exact_ar2_osc_tau5,swap_pair_v1,stx/sty,0.04482045037003618,bits,,
+exact_ar2_osc_tau5,swap_pair_v1,xtr/ytr,0.006963286973067752,bits,,
+exact_ar2_osc_tau5,max_over_reversal_swap_pairs,all,5.551115123125783e-17,bits,,
+exact_ar2_v1_tau5,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_ar2_v1_tau5,swap_pair_v1,xty/ytx,0.08167425323579376,bits,,
+exact_ar2_v1_tau5,swap_pair_v1,rtx/rty,0.01874090592472144,bits,,
+exact_ar2_v1_tau5,swap_pair_v1,xts/yts,0.0003695866012482646,bits,,
+exact_ar2_v1_tau5,swap_pair_v1,stx/sty,0.0003695866012482646,bits,,
+exact_ar2_v1_tau5,swap_pair_v1,xtr/ytr,0.01874090592472144,bits,,
+exact_ar2_v1_tau5,max_over_reversal_swap_pairs,all,0.0,bits,,
+exact_powerlaw_tau5,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_powerlaw_tau5,swap_pair_v1,xty/ytx,0.051616222845050075,bits,,
+exact_powerlaw_tau5,swap_pair_v1,rtx/rty,0.024253722246255133,bits,,
+exact_powerlaw_tau5,swap_pair_v1,xts/yts,0.002882878132403871,bits,,
+exact_powerlaw_tau5,swap_pair_v1,stx/sty,0.002882878132403871,bits,,
+exact_powerlaw_tau5,swap_pair_v1,xtr/ytr,0.024253722246255133,bits,,
+exact_powerlaw_tau5,max_over_reversal_swap_pairs,all,0.0,bits,,
+exact_iid_tau5,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_iid_tau5,swap_pair_v1,xty/ytx,0.0,bits,,
+exact_iid_tau5,swap_pair_v1,rtx/rty,0.0,bits,,
+exact_iid_tau5,swap_pair_v1,xts/yts,0.0,bits,,
+exact_iid_tau5,swap_pair_v1,stx/sty,0.0,bits,,
+exact_iid_tau5,swap_pair_v1,xtr/ytr,0.0,bits,,
+exact_iid_tau5,max_over_reversal_swap_pairs,all,0.0,bits,,
+phyid_v1_replication_iid_tau5,swap_pair_v1,xtx/yty,2.5784357601334575e-06,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_iid_tau5,swap_pair_v1,xty/ytx,3.2716293608470995e-05,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_iid_tau5,swap_pair_v1,rtx/rty,3.2716293608470995e-05,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_iid_tau5,swap_pair_v1,xts/yts,3.3257702638761326e-05,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_iid_tau5,swap_pair_v1,stx/sty,3.3265887588259504e-05,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_iid_tau5,swap_pair_v1,xtr/ytr,3.2716293608470995e-05,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_iid_tau5,max_over_reversal_swap_pairs,all,2.586620709631638e-06,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_ar1_0.9_tau5,swap_pair_v1,xtx/yty,0.0,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_ar1_0.9_tau5,swap_pair_v1,xty/ytx,0.10444517079846581,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_ar1_0.9_tau5,swap_pair_v1,rtx/rty,0.04697553233470604,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_ar1_0.9_tau5,swap_pair_v1,xts/yts,2.7963434848519595e-05,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_ar1_0.9_tau5,swap_pair_v1,stx/sty,2.919385670553241e-05,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_ar1_0.9_tau5,swap_pair_v1,xtr/ytr,0.04695229536343607,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_ar1_0.9_tau5,max_over_reversal_swap_pairs,all,2.3236971269970097e-05,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_sine_T20_tau5,swap_pair_v1,xtx/yty,0.00026709629321519657,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_sine_T20_tau5,swap_pair_v1,xty/ytx,3.0994667308555106e-07,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_sine_T20_tau5,swap_pair_v1,rtx/rty,3.099466730853288e-07,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_sine_T20_tau5,swap_pair_v1,xts/yts,6.953446273438857e-06,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_sine_T20_tau5,swap_pair_v1,stx/sty,6.221987307042376e-06,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_sine_T20_tau5,swap_pair_v1,xtr/ytr,3.0994667308555106e-07,nats (as returned by phyid),15000.0,42.0
+phyid_v1_replication_sine_T20_tau5,max_over_reversal_swap_pairs,all,0.00026709629321519657,nats (as returned by phyid),15000.0,42.0
+exact_discrete_binary_markov_reversible_tau1,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_discrete_binary_markov_reversible_tau1,swap_pair_v1,xty/ytx,0.08952939628166612,bits,,
+exact_discrete_binary_markov_reversible_tau1,swap_pair_v1,rtx/rty,0.1215520558573322,bits,,
+exact_discrete_binary_markov_reversible_tau1,swap_pair_v1,xts/yts,4.440892098500626e-16,bits,,
+exact_discrete_binary_markov_reversible_tau1,swap_pair_v1,stx/sty,8.881784197001252e-16,bits,,
+exact_discrete_binary_markov_reversible_tau1,swap_pair_v1,xtr/ytr,0.1215520558573322,bits,,
+exact_discrete_binary_markov_reversible_tau1,max_over_reversal_swap_pairs,all,4.440892098500626e-16,bits,,
+exact_discrete_binary_markov_reversible_tau1,stationarity_only,I_xta - I_ytb,0.0,bits,,
+exact_discrete_binary_markov_reversible_tau1,needs_reversibility,I_xyta - I_ytab,0.0,bits,,
+exact_discrete_binary_markov_reversible_tau1,needs_reversibility,I_xytb - I_xtab,4.440892098500626e-16,bits,,
+exact_discrete_binary_markov_reversible_tau1,total,I_xytab,0.5310044064107187,bits,,
+exact_discrete_binary_markov_reversible_tau2,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_discrete_binary_markov_reversible_tau2,swap_pair_v1,xty/ytx,0.12076558874887544,bits,,
+exact_discrete_binary_markov_reversible_tau2,swap_pair_v1,rtx/rty,0.07450139523615773,bits,,
+exact_discrete_binary_markov_reversible_tau2,swap_pair_v1,xts/yts,8.881784197001252e-16,bits,,
+exact_discrete_binary_markov_reversible_tau2,swap_pair_v1,stx/sty,8.881784197001252e-16,bits,,
+exact_discrete_binary_markov_reversible_tau2,swap_pair_v1,xtr/ytr,0.07450139523615773,bits,,
+exact_discrete_binary_markov_reversible_tau2,max_over_reversal_swap_pairs,all,0.0,bits,,
+exact_discrete_binary_markov_reversible_tau2,stationarity_only,I_xta - I_ytb,0.0,bits,,
+exact_discrete_binary_markov_reversible_tau2,needs_reversibility,I_xyta - I_ytab,0.0,bits,,
+exact_discrete_binary_markov_reversible_tau2,needs_reversibility,I_xytb - I_xtab,0.0,bits,,
+exact_discrete_binary_markov_reversible_tau2,total,I_xytab,0.31992295427171946,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,swap_pair_v1,xty/ytx,0.031414580646226486,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,swap_pair_v1,rtx/rty,0.04857092338215607,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,swap_pair_v1,xts/yts,0.015712787972434805,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,swap_pair_v1,stx/sty,0.0018314606620617457,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,swap_pair_v1,xtr/ytr,0.04857092338215607,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,max_over_reversal_swap_pairs,all,0.013881327310373726,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,stationarity_only,I_xta - I_ytb,0.0,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,needs_reversibility,I_xyta - I_ytab,6.661338147750939e-16,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,needs_reversibility,I_xytb - I_xtab,0.013881327310373726,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau1,total,I_xytab,0.34075496064826627,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,swap_pair_v1,xtx/yty,0.0,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,swap_pair_v1,xty/ytx,0.03574487231123791,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,swap_pair_v1,rtx/rty,0.0555378587527624,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,swap_pair_v1,xts/yts,0.01595200443452538,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,swap_pair_v1,stx/sty,0.008617295053523266,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,swap_pair_v1,xtr/ytr,0.0555378587527624,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,max_over_reversal_swap_pairs,all,0.0073347093810021136,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,stationarity_only,I_xta - I_ytb,0.0,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,needs_reversibility,I_xyta - I_ytab,4.440892098500626e-16,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,needs_reversibility,I_xytb - I_xtab,0.0073347093810016695,bits,,
+exact_discrete_binary_hidden_cycle_irreversible_tau2,total,I_xytab,0.21631144294766624,bits,,

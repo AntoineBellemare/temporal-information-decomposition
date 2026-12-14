@@ -1,0 +1,140 @@
+{
+ "2102.00218": {
+  "id": "http://arxiv.org/abs/2102.00218v5",
+  "title": "Estimating the Unique Information of Continuous Variables",
+  "authors": [
+   "Ari Pakman",
+   "Amin Nejatbakhsh",
+   "Dar Gilboa",
+   "Abdullah Makkeh",
+   "Luca Mazzucato",
+   "Michael Wibral",
+   "Elad Schneidman"
+  ],
+  "summary": "The integration and transfer of information from multiple sources to multiple targets is a core motive of neural systems. The emerging field of partial information decomposition (PID) provides a novel information-theoretic lens into these mechanisms by identifying synergistic, redundant, and unique contributions to the mutual information between one and several variables. While many works have studied aspects of PID for Gaussian and discrete distributions, the case of general continuous distributions is still uncharted territory. In this work we present a method for estimating the unique information in continuous distributions, for the case of one versus two variables. Our method solves the associated optimization problem over the space of distributions with fixed bivariate marginals by combining copula decompositions and techniques developed to optimize variational autoencoders. We obtain excellent agreement with known analytic results for Gaussians, and illustrate the power of our new approach in several brain-inspired neural models. Our method is capable of recovering the effective connectivity of a chaotic network of rate neurons, and uncovers a complex trade-off between redundancy, synergy and unique information in recurrent networks trained to solve a generalized XOR task.",
+  "published": "2021-01-30",
+  "jref": "NeurIPS 2021",
+  "doi": null
+ },
+ "2109.13186": {
+  "id": "http://arxiv.org/abs/2109.13186v1",
+  "title": "Towards an extended taxonomy of information dynamics via Integrated Information Decomposition",
+  "authors": [
+   "Pedro A. M. Mediano",
+   "Fernando E. Rosas",
+   "Andrea I Luppi",
+   "Robin L. Carhart-Harris",
+   "Daniel Bor",
+   "Anil K. Seth",
+   "Adam B. Barrett"
+  ],
+  "summary": "Complex systems, from the human brain to the global economy, are made of multiple elements that interact in such ways that the behaviour of the `whole' often seems to be more than what is readily explainable in terms of the `sum of the parts.' Our ability to understand and control these systems remains limited, one reason being that we still don't know how best to describe -- and quantify -- the higher-order dynamical interactions that characterise their complexity. To address this limitation, we combine principles from the theories of Information Decomposition and Integrated Information into what we call Integrated Information Decomposition, or $\u03a6$ID. $\u03a6$ID provides a comprehensive framework to reason about, evaluate, and understand the information dynamics of complex multivariate systems. $\u03a6$ID reveals the existence of previously unreported modes of collective information flow, providing tools to express well-known measures of information transfer and dynamical complexity as aggregates of these modes. Via computational and empirical examples, we demonstrate that $\u03a6$ID extends our explanatory power beyond traditional causal discovery methods -- with profound implications for the study of complex systems across disciplines.",
+  "published": "2021-09-27",
+  "jref": null,
+  "doi": null
+ },
+ "1509.04555": {
+  "id": "http://arxiv.org/abs/1509.04555v1",
+  "title": "Understanding interdependency through complex information sharing",
+  "authors": [
+   "Fernando Rosas",
+   "Vasilis Ntranos",
+   "Christopher J. Ellison",
+   "Sofie Pollin",
+   "Marian Verhelst"
+  ],
+  "summary": "The interactions between three or more random variables are often nontrivial, poorly understood, and yet, are paramount for future advances in fields such as network information theory, neuroscience, genetics and many others. In this work, we propose to analyze these interactions as different modes of information sharing. Towards this end, we introduce a novel axiomatic framework for decomposing the joint entropy, which characterizes the various ways in which random variables can share information. The key contribution of our framework is to distinguish between interdependencies where the information is shared redundantly, and synergistic interdependencies where the sharing structure exists in the whole but not between the parts. We show that our axioms determine unique formulas for all the terms of the proposed decomposition for a number of cases of interest. Moreover, we show how these results can be applied to several network information theory problems, providing a more intuitive understanding of their fundamental limits.",
+  "published": "2015-09-15",
+  "jref": null,
+  "doi": "10.3390/e18020038"
+ },
+ "2504.15779": {
+  "id": "http://arxiv.org/abs/2504.15779v1",
+  "title": "Shannon invariants: A scalable approach to information decomposition",
+  "authors": [
+   "Aaron J. Gutknecht",
+   "Fernando E. Rosas",
+   "David A. Ehrlich",
+   "Abdullah Makkeh",
+   "Pedro A. M. Mediano",
+   "Michael Wibral"
+  ],
+  "summary": "Distributed systems, such as biological and artificial neural networks, process information via complex interactions engaging multiple subsystems, resulting in high-order patterns with distinct properties across scales. Investigating how these systems process information remains challenging due to difficulties in defining appropriate multivariate metrics and ensuring their scalability to large systems. To address these challenges, we introduce a novel framework based on what we call \"Shannon invariants\" -- quantities that capture essential properties of high-order information processing in a way that depends only on the definition of entropy and can be efficiently calculated for large systems. Our theoretical results demonstrate how Shannon invariants can be used to resolve long-standing ambiguities regarding the interpretation of widely used multivariate information-theoretic measures. Moreover, our practical results reveal distinctive information-processing signatures of various deep learning architectures across layers, which lead to new insights into how these systems process information and how this evolves during training. Overall, our framework resolves fundamental limitations in analyzing high-order phenomena and offers broad opportunities for theoretical developments and empirical analyses.",
+  "published": "2025-04-22",
+  "jref": null,
+  "doi": null
+ },
+ "1004.2515": {
+  "id": "http://arxiv.org/abs/1004.2515v1",
+  "title": "Nonnegative Decomposition of Multivariate Information",
+  "authors": [
+   "Paul L. Williams",
+   "Randall D. Beer"
+  ],
+  "summary": "Of the various attempts to generalize information theory to multiple variables, the most widely utilized, interaction information, suffers from the problem that it is sometimes negative. Here we reconsider from first principles the general structure of the information that a set of sources provides about a given variable. We begin with a new definition of redundancy as the minimum information that any source provides about each possible outcome of the variable, averaged over all possible outcomes. We then show how this measure of redundancy induces a lattice over sets of sources that clarifies the general structure of multivariate information. Finally, we use this redundancy lattice to propose a definition of partial information atoms that exhaustively decompose the Shannon information in a multivariate system in terms of the redundancy between synergies of subsets of the sources. Unlike interaction information, the atoms of our partial information decomposition are never negative and always support a clear interpretation as informational quantities. Our analysis also demonstrates how the negativity of interaction information can be explained by its confounding of redundancy and synergy.",
+  "published": "2010-04-14",
+  "jref": null,
+  "doi": null
+ },
+ "2106.10211": {
+  "id": "http://arxiv.org/abs/2106.10211v1",
+  "title": "Integrated information as a common signature of dynamical and information-processing complexity",
+  "authors": [
+   "Pedro A. M. Mediano",
+   "Fernando E. Rosas",
+   "Juan Carlos Farah",
+   "Murray Shanahan",
+   "Daniel Bor",
+   "Adam B. Barrett"
+  ],
+  "summary": "The apparent dichotomy between information-processing and dynamical approaches to complexity science forces researchers to choose between two diverging sets of tools and explanations, creating conflict and often hindering scientific progress. Nonetheless, given the shared theoretical goals between both approaches, it is reasonable to conjecture the existence of underlying common signatures that capture interesting behaviour in both dynamical and information-processing systems. Here we argue that a pragmatic use of Integrated Information Theory (IIT), originally conceived in theoretical neuroscience, can provide a potential unifying framework to study complexity in general multivariate systems. Furthermore, by leveraging metrics put forward by the integrated information decomposition ($\u03a6$ID) framework, our results reveal that integrated information can effectively capture surprisingly heterogeneous signatures of complexity -- including metastability and criticality in networks of coupled oscillators as well as distributed computation and emergent stable particles in cellular automata -- without relying on idiosyncratic, ad-hoc criteria. These results show how an agnostic use of IIT can provide important steps towards bridging the gap between informational and dynamical approaches to complex systems.",
+  "published": "2021-06-18",
+  "jref": null,
+  "doi": "10.1063/5.0063384"
+ },
+ "2202.04179": {
+  "id": "http://arxiv.org/abs/2202.04179v1",
+  "title": "A Framework for the Time- and Frequency-Domain Assessment of High-Order Interactions in Brain and Physiological Networks",
+  "authors": [
+   "Luca Faes",
+   "Gorana Mijatovic",
+   "Yuri Antonacci",
+   "Riccardo Pernice",
+   "Chiara Bar\u00e0",
+   "Laura Sparacino",
+   "Marco Sammartino",
+   "Alberto Porta",
+   "Daniele Marinazzo",
+   "Sebastiano Stramaglia"
+  ],
+  "summary": "While the standard network description of complex systems is based on quantifying links between pairs of system units, higher-order interactions (HOIs) involving three or more units play a major role in governing the collective network behavior. This work introduces an approach to quantify pairwise and HOIs for multivariate rhythmic processes interacting across multiple time scales. We define the so-called O-information rate (OIR) as a new metric to assess HOIs for multivariate time series, and propose a framework to decompose it into measures quantifying Granger-causal and instantaneous influences, as well as to expand it in the frequency domain. The framework exploits the spectral representation of vector autoregressive and state-space models to assess synergistic and redundant interactions among groups of processes, both in specific bands and in the time domain after whole-band integration. Validation on simulated networks illustrates how the spectral OIR can highlight redundant and synergistic HOIs emerging at specific frequencies but not using time-domain measures. The application to physiological networks described by heart period, arterial pressure and respiration measured in healthy subjects during paced breathing, and to brain networks described by ECoG signals acquired in an animal experiment during anesthesia, document the capability of our approach to identify informational circuits relevant to well-defined cardiovascular oscillations and brain rhythms and related to specific physiological mechanisms of autonomic control and altered consciousness. The proposed framework allows a hierarchically-organized evaluation of time- and frequency-domain interactions in networks mapped by multivariate time series, and its high flexibility and scalability make it suitable to investigate networks beyond pairwise interactions in neuroscience, physiology and other fields.",
+  "published": "2022-02-08",
+  "jref": null,
+  "doi": null
+ },
+ "1411.2832": {
+  "id": "http://arxiv.org/abs/1411.2832v2",
+  "title": "Exploration of synergistic and redundant information sharing in static and dynamical Gaussian systems",
+  "authors": [
+   "Adam B. Barrett"
+  ],
+  "summary": "To fully characterize the information that two `source' variables carry about a third `target' variable, one must decompose the total information into redundant, unique and synergistic components, i.e. obtain a partial information decomposition (PID). However Shannon's theory of information does not provide formulae to fully determine these quantities. Several recent studies have begun addressing this. Some possible definitions for PID quantities have been proposed, and some analyses have been carried out on systems composed of discrete variables. Here we present the first in-depth analysis of PIDs on Gaussian systems, both static and dynamical. We show that, for a broad class of Gaussian systems, previously proposed PID formulae imply that: (i) redundancy reduces to the minimum information provided by either source variable, and hence is independent of correlation between sources; (ii) synergy is the extra information contributed by the weaker source when the stronger source is known, and can either increase or decrease with correlation between sources. We find that Gaussian systems frequently exhibit net synergy, i.e. the information carried jointly by both sources is greater than the sum of informations carried by each source individually. Drawing from several explicit examples, we discuss the implications of these findings for measures of information transfer and information-based measures of complexity, both generally and within a neuroscience setting. Importantly, by providing independent formulae for synergy and redundancy applicable to continuous time-series data, we open up a new approach to characterizing and quantifying information sharing amongst complex system variables.",
+  "published": "2014-11-11",
+  "jref": "Phys. Rev. E 91, 052802 (2015)",
+  "doi": "10.1103/PhysRevE.91.052802"
+ },
+ "1902.11239": {
+  "id": "http://arxiv.org/abs/1902.11239v1",
+  "title": "Quantifying High-order Interdependencies via Multivariate Extensions of the Mutual Information",
+  "authors": [
+   "Fernando Rosas",
+   "Pedro A. M. Mediano",
+   "Michael Gastpar",
+   "Henrik J. Jensen"
+  ],
+  "summary": "This article introduces a model-agnostic approach to study statistical synergy, a form of emergence in which patterns at large scales are not traceable from lower scales. Our framework leverages various multivariate extensions of Shannon's mutual information, and introduces the O-information as a metric capable of characterising synergy- and redundancy-dominated systems. We develop key analytical properties of the O-information, and study how it relates to other metrics of high-order interactions from the statistical mechanics and neuroscience literature. Finally, as a proof of concept, we use the proposed framework to explore the relevance of statistical synergy in Baroque music scores.",
+  "published": "2019-02-28",
+  "jref": "Phys. Rev. E 100, 032305 (2019)",
+  "doi": "10.1103/PhysRevE.100.032305"
+ }
+}

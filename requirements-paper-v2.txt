@@ -1,0 +1,16 @@
+# Package versions used for the temporal PID paper (v2). Python 3.11.17, Windows.
+# phyid is imported from a clone of https://github.com/Imperial-MIND-lab/integrated-info-decomp
+# placed at integrated-info-decomp/ in the repository root (see docs/paper_v2/REPRODUCE.md).
+numpy==2.4.6
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.11.2
+scikit-learn==1.9.1
+statsmodels==0.15.0
+mne==1.13.2
+specparam==2.0.0rc7
+antropy==0.2.3
+numba==0.68.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+pytest==9.2.0

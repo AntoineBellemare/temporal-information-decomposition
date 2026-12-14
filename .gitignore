@@ -45,9 +45,10 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Data (raw datasets, reproducible from OpenNeuro / source)
-data/
+# Data files (optional - uncomment if you don't want to track data)
+# data/*.csv
+# data/*.edf
 
-# Generated analysis artifacts (large; reproducible from scripts)
-results/
-paper/
+# Large result files (optional - uncomment to ignore)
+# results/**/*.csv
+# results/**/*.png

@@ -1,0 +1,2783 @@
+{
+"rosas2016understanding": {
+"id": "https://openalex.org/W2248909638",
+"doi": "https://doi.org/10.3390/e18020038",
+"title": "Understanding Interdependency Through Complex Information Sharing",
+"publication_year": 2016,
+"publication_date": "2016-01-26",
+"type": "article",
+"biblio": {
+"volume": "18",
+"issue": "2",
+"first_page": "38",
+"last_page": "38"
+},
+"is_retracted": false,
+"cited_by_count": 50,
+"authors": [
+"Fernando Rosas",
+"Vasilis Ntranos",
+"Christopher Ellison",
+"Sofie Pollin",
+"Marian Verhelst"
+],
+"venue": "Entropy",
+"abstract": "The interactions between three or more random variables are often nontrivial, poorly understood and, yet, are paramount for future advances in fields such as network information theory, neuroscience and genetics. In this work, we analyze these interactions as different modes of information sharing. Towards this end, and in contrast to most of the literature that focuses on analyzing the mutual information, we introduce an axiomatic framework for decomposing the joint entropy that characterizes the various ways in which random variables can share information. Our framework distinguishes between interdependencies where the information is shared redundantly and synergistic interdependencies where the sharing structure exists in the whole, but not between the parts. The key contribution of our approach is to focus on symmetric properties of this sharing, which do not depend on a specific point of view for differentiating roles between its components. We show that our axioms determine unique formulas for all of the terms of the proposed decomposition for systems of three variables in several cases of interest. Moreover, we show how these results can be applied to several network information theory problems, providing a more intuitive understanding of their fundamental limits."
+},
+"faes2022new": {
+"id": "https://openalex.org/W4312262959",
+"doi": "https://doi.org/10.1109/tsp.2022.3221892",
+"title": "A New Framework for the Time- and Frequency-Domain Assessment of High-Order Interactions in Networks of Random Processes",
+"publication_year": 2022,
+"publication_date": "2022-01-01",
+"type": "article",
+"biblio": {
+"volume": "70",
+"issue": null,
+"first_page": "5766",
+"last_page": "5777"
+},
+"is_retracted": false,
+"cited_by_count": 87,
+"authors": [
+"Luca Faes",
+"Gorana Mijatovic",
+"Yuri Antonacci",
+"Riccardo Pernice",
+"Chiara Bara",
+"Laura Sparacino",
+"Marco Sammartino",
+"Alberto Porta",
+"Daniele Marinazzo",
+"Sebastiano Stramaglia"
+],
+"venue": "IEEE Transactions on Signal Processing",
+"abstract": "While the standard network description of complex systems is based on quantifying the link between pairs of system units, higher-order interactions (HOIs) involving three or more units often play a major role in governing the collective network behavior. This work introduces a new approach to quantify pairwise and HOIs for multivariate rhythmic processes interacting across multiple time scales. We define the so-called O-information rate (OIR) as a new metric to assess HOIs for multivariate time series, and present a framework to decompose the OIR into measures quantifying Granger-causal and instantaneous influences, as well as to expand all measures in the frequency domain. The framework exploits the spectral representation of vector autoregressive and state space models to assess the synergistic and redundant interaction among groups of processes, both in specific bands of interest and in the time domain after whole-band integration. Validation of the framework on simulated networks illustrates how the spectral OIR can highlight redundant and synergistic HOIs emerging at specific frequencies, which cannot be detected using time-domain measures. The applications to physiological networks described by heart period, arterial pressure and respiration variability measured in healthy subjects during a protocol of paced breathing, and to brain networks described by electrocorticographic signals acquired in an animal experiment during anesthesia, document the capability of our approach to identify informational circuits relevant to well-defined cardiovascular oscillations and brain rhythms and related to specific physiological mechanisms involving autonomic control and altered consciousness. The proposed framework allows a hierarchically-organized evaluation of time- and frequency-domain interactions in dynamic networks mapped by multivariate time series, and its high flexibility and scalability make it suitable for the investigation of networks beyond pairwise interactions in neuroscience, physiology and many other fields."
+},
+"faes2017multiscale": {
+"id": "https://openalex.org/W2627883199",
+"doi": "https://doi.org/10.3390/e19080408",
+"title": "Multiscale Information Decomposition: Exact Computation for Multivariate Gaussian Processes",
+"publication_year": 2017,
+"publication_date": "2017-08-08",
+"type": "article",
+"biblio": {
+"volume": "19",
+"issue": "8",
+"first_page": "408",
+"last_page": "408"
+},
+"is_retracted": false,
+"cited_by_count": 99,
+"authors": [
+"Luca Faes",
+"Daniele Marinazzo",
+"Sebastiano Stramaglia"
+],
+"venue": "Entropy",
+"abstract": "Exploiting the theory of state space models, we derive the exact expressions of the information transfer, as well as redundant and synergistic transfer, for coupled Gaussian processes observed at multiple temporal scales. All of the terms, constituting the frameworks known as interaction information decomposition and partial information decomposition, can thus be analytically obtained for different time scales from the parameters of the VAR model that fits the processes. We report the application of the proposed methodology firstly to benchmark Gaussian systems, showing that this class of systems may generate patterns of information decomposition characterized by prevalently redundant or synergistic information transfer persisting across multiple time scales or even by the alternating prevalence of redundant and synergistic source interaction depending on the time scale. Then, we apply our method to an important topic in neuroscience, i.e., the detection of causal interactions in human epilepsy networks, for which we show the relevance of partial information decomposition to the detection of multiscale information transfer spreading from the seizure onset zone."
+},
+"mediano2022integrated": {
+"id": "https://openalex.org/W3174107462",
+"doi": "https://doi.org/10.1063/5.0063384",
+"title": "Integrated information as a common signature of dynamical and information-processing complexity",
+"publication_year": 2022,
+"publication_date": "2022-01-01",
+"type": "article",
+"biblio": {
+"volume": "32",
+"issue": "1",
+"first_page": "013115",
+"last_page": "013115"
+},
+"is_retracted": false,
+"cited_by_count": 67,
+"authors": [
+"Pedro A. M. Mediano",
+"Fernando E. Rosas",
+"Juan Carlos Farah",
+"Murray Shanahan",
+"Daniel Bor",
+"Adam B. Barrett"
+],
+"venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+"abstract": "The apparent dichotomy between information-processing and dynamical approaches to complexity science forces researchers to choose between two diverging sets of tools and explanations, creating conflict and often hindering scientific progress. Nonetheless, given the shared theoretical goals between both approaches, it is reasonable to conjecture the existence of underlying common signatures that capture interesting behavior in both dynamical and information-processing systems. Here, we argue that a pragmatic use of integrated information theory (IIT), originally conceived in theoretical neuroscience, can provide a potential unifying framework to study complexity in general multivariate systems. By leveraging metrics put forward by the integrated information decomposition framework, our results reveal that integrated information can effectively capture surprisingly heterogeneous signatures of complexity-including metastability and criticality in networks of coupled oscillators as well as distributed computation and emergent stable particles in cellular automata-without relying on idiosyncratic, ad hoc criteria. These results show how an agnostic use of IIT can provide important steps toward bridging the gap between informational and dynamical approaches to complex systems."
+},
+"kraskov2004estimating": {
+"id": "https://openalex.org/W2092939357",
+"doi": "https://doi.org/10.1103/physreve.69.066138",
+"title": "Estimating mutual information",
+"publication_year": 2004,
+"publication_date": "2004-06-23",
+"type": "article",
+"biblio": {
+"volume": "69",
+"issue": "6",
+"first_page": "066138",
+"last_page": "066138"
+},
+"is_retracted": false,
+"cited_by_count": 4419,
+"authors": [
+"Alexander Kraskov",
+"Harald St\u00f6gbauer",
+"Peter Grassberger"
+],
+"venue": "Physical Review E",
+"abstract": "We present two classes of improved estimators for mutual information M(X,Y), from samples of random points distributed according to some joint probability density mu(x,y). In contrast to conventional estimators based on binnings, they are based on entropy estimates from k -nearest neighbor distances. This means that they are data efficient (with k=1 we resolve structures down to the smallest possible scales), adaptive (the resolution is higher where data are more numerous), and have minimal bias. Indeed, the bias of the underlying entropy estimates is mainly due to nonuniformity of the density at the smallest resolved scale, giving typically systematic errors which scale as functions of k/N for N points. Numerically, we find that both families become exact for independent distributions, i.e. the estimator M(X,Y) vanishes (up to statistical fluctuations) if mu(x,y)=mu(x)mu(y). This holds for all tested marginal distributions and for all dimensions of x and y. In addition, we give estimators for redundancies between more than two random variables. We compare our algorithms in detail with existing algorithms. Finally, we demonstrate the usefulness of our estimators for assessing the actual independence of components obtained from independent component analysis (ICA), for improving ICA, and for estimating the reliability of blind source separation."
+},
+"liardi2025null": {
+"id": "https://openalex.org/W4415933597",
+"doi": "https://doi.org/10.1371/journal.pcbi.1013629",
+"title": "Null models for comparing information decomposition across complex systems",
+"publication_year": 2025,
+"publication_date": "2025-11-05",
+"type": "article",
+"biblio": {
+"volume": "21",
+"issue": "11",
+"first_page": "e1013629",
+"last_page": "e1013629"
+},
+"is_retracted": false,
+"cited_by_count": 10,
+"authors": [
+"Alberto Liardi",
+"Fernando E. Rosas",
+"Robin L. Carhart-Harris",
+"George Blackburne",
+"Daniel Bor",
+"Pedro A. M. Mediano"
+],
+"venue": "PLoS Computational Biology",
+"abstract": "A key feature of information theory is its universality, as it can be applied to study a broad variety of complex systems. However, many information-theoretic measures can vary significantly even across systems with similar properties, making normalisation techniques essential for allowing meaningful comparisons across datasets. Inspired by the framework of Partial Information Decomposition (PID), here we introduce Null Models for Information Theory (NuMIT), a null model-based non-linear normalisation procedure which improves upon standard entropy-based normalisation approaches and overcomes their limitations. We provide practical implementations of the technique for systems with different statistics, and showcase the method on synthetic models and on human neuroimaging data. Our results demonstrate that NuMIT provides a robust and reliable tool to characterise complex systems of interest, allowing cross-dataset comparisons and providing a meaningful significance test for PID analyses."
+},
+"rosas2020reconciling": {
+"id": "https://openalex.org/W3016754084",
+"doi": "https://doi.org/10.1371/journal.pcbi.1008289",
+"title": "Reconciling emergences: An information-theoretic approach to identify causal emergence in multivariate data",
+"publication_year": 2020,
+"publication_date": "2020-12-21",
+"type": "article",
+"biblio": {
+"volume": "16",
+"issue": "12",
+"first_page": "e1008289",
+"last_page": "e1008289"
+},
+"is_retracted": false,
+"cited_by_count": 163,
+"authors": [
+"Fernando E. Rosas",
+"Pedro A. M. Mediano",
+"Henrik J. Jensen",
+"Anil K. Seth",
+"Adam B. Barrett",
+"Robin L. Carhart-Harris",
+"Daniel Bor"
+],
+"venue": "PLoS Computational Biology",
+"abstract": "The broad concept of emergence is instrumental in various of the most challenging open scientific questions-yet, few quantitative theories of what constitutes emergent phenomena have been proposed. This article introduces a formal theory of causal emergence in multivariate systems, which studies the relationship between the dynamics of parts of a system and macroscopic features of interest. Our theory provides a quantitative definition of downward causation, and introduces a complementary modality of emergent behaviour-which we refer to as causal decoupling. Moreover, the theory allows practical criteria that can be efficiently calculated in large systems, making our framework applicable in a range of scenarios of practical interest. We illustrate our findings in a number of case studies, including Conway's Game of Life, Reynolds' flocking model, and neural activity as measured by electrocorticography."
+},
+"wollstadt2017breakdown": {
+"id": "https://openalex.org/W2606434348",
+"doi": "https://doi.org/10.1371/journal.pcbi.1005511",
+"title": "Breakdown of local information processing may underlie isoflurane anesthesia effects",
+"publication_year": 2017,
+"publication_date": "2017-06-01",
+"type": "article",
+"biblio": {
+"volume": "13",
+"issue": "6",
+"first_page": "e1005511",
+"last_page": "e1005511"
+},
+"is_retracted": false,
+"cited_by_count": 48,
+"authors": [
+"Patricia Wollstadt",
+"Kristin K. Sellers",
+"Lucas Rudelt",
+"Viola Priesemann",
+"Axel Hutt",
+"Flavio Fr\u00f6hlich",
+"Michael Wibral"
+],
+"venue": "PLoS Computational Biology",
+"abstract": "The disruption of coupling between brain areas has been suggested as the mechanism underlying loss of consciousness in anesthesia. This hypothesis has been tested previously by measuring the information transfer between brain areas, and by taking reduced information transfer as a proxy for decoupling. Yet, information transfer is a function of the amount of information available in the information source-such that transfer decreases even for unchanged coupling when less source information is available. Therefore, we reconsidered past interpretations of reduced information transfer as a sign of decoupling, and asked whether impaired local information processing leads to a loss of information transfer. An important prediction of this alternative hypothesis is that changes in locally available information (signal entropy) should be at least as pronounced as changes in information transfer. We tested this prediction by recording local field potentials in two ferrets after administration of isoflurane in concentrations of 0.0%, 0.5%, and 1.0%. We found strong decreases in the source entropy under isoflurane in area V1 and the prefrontal cortex (PFC)-as predicted by our alternative hypothesis. The decrease in source entropy was stronger in PFC compared to V1. Information transfer between V1 and PFC was reduced bidirectionally, but with a stronger decrease from PFC to V1. This links the stronger decrease in information transfer to the stronger decrease in source entropy-suggesting reduced source entropy reduces information transfer. This conclusion fits the observation that the synaptic targets of isoflurane are located in local cortical circuits rather than on the synapses formed by interareal axonal projections. Thus, changes in information transfer under isoflurane seem to be a consequence of changes in local processing more than of decoupling between brain areas. We suggest that source entropy changes must be considered whenever interpreting changes in information transfer as decoupling."
+},
+"faes2015estimating": {
+"id": "https://openalex.org/W2036681456",
+"doi": "https://doi.org/10.1103/physreve.91.032904",
+"title": "Estimating the decomposition of predictive information in multivariate systems",
+"publication_year": 2015,
+"publication_date": "2015-03-06",
+"type": "article",
+"biblio": {
+"volume": "91",
+"issue": "3",
+"first_page": "032904",
+"last_page": "032904"
+},
+"is_retracted": false,
+"cited_by_count": 111,
+"authors": [
+"Luca Faes",
+"Dimitris Kugiumtzis",
+"Giandomenico Nollo",
+"Fabrice Jurysta",
+"Daniele Marinazzo"
+],
+"venue": "Physical Review E",
+"abstract": "In the study of complex systems from observed multivariate time series, insight into the evolution of one system may be under investigation, which can be explained by the information storage of the system and the information transfer from other interacting systems. We present a framework for the model-free estimation of information storage and information transfer computed as the terms composing the predictive information about the target of a multivariate dynamical process. The approach tackles the curse of dimensionality employing a nonuniform embedding scheme that selects progressively, among the past components of the multivariate process, only those that contribute most, in terms of conditional mutual information, to the present target process. Moreover, it computes all information-theoretic quantities using a nearest-neighbor technique designed to compensate the bias due to the different dimensionality of individual entropy terms. The resulting estimators of prediction entropy, storage entropy, transfer entropy, and partial transfer entropy are tested on simulations of coupled linear stochastic and nonlinear deterministic dynamic processes, demonstrating the superiority of the proposed approach over the traditional estimators based on uniform embedding. The framework is then applied to multivariate physiologic time series, resulting in physiologically well-interpretable information decompositions of cardiovascular and cardiorespiratory interactions during head-up tilt and of joint brain-heart dynamics during sleep."
+},
+"barrett2015exploration": {
+"id": "https://openalex.org/W1899852503",
+"doi": "https://doi.org/10.1103/physreve.91.052802",
+"title": "Exploration of synergistic and redundant information sharing in static and dynamical Gaussian systems",
+"publication_year": 2015,
+"publication_date": "2015-05-08",
+"type": "article",
+"biblio": {
+"volume": "91",
+"issue": "5",
+"first_page": "052802",
+"last_page": "052802"
+},
+"is_retracted": false,
+"cited_by_count": 236,
+"authors": [
+"Adam B. Barrett"
+],
+"venue": "Physical Review E",
+"abstract": "To fully characterize the information that two source variables carry about a third target variable, one must decompose the total information into redundant, unique, and synergistic components, i.e., obtain a partial information decomposition (PID). However, Shannon's theory of information does not provide formulas to fully determine these quantities. Several recent studies have begun addressing this. Some possible definitions for PID quantities have been proposed and some analyses have been carried out on systems composed of discrete variables. Here we present an in-depth analysis of PIDs on Gaussian systems, both static and dynamical. We show that, for a broad class of Gaussian systems, previously proposed PID formulas imply that (i) redundancy reduces to the minimum information provided by either source variable and hence is independent of correlation between sources, and (ii) synergy is the extra information contributed by the weaker source when the stronger source is known and can either increase or decrease with correlation between sources. We find that Gaussian systems frequently exhibit net synergy, i.e., the information carried jointly by both sources is greater than the sum of information carried by each source individually. Drawing from several explicit examples, we discuss the implications of these findings for measures of information transfer and information-based measures of complexity, both generally and within a neuroscience setting. Importantly, by providing independent formulas for synergy and redundancy applicable to continuous time-series data, we provide an approach to characterizing and quantifying information sharing amongst complex system variables."
+},
+"mediano2025toward": {
+"id": "https://openalex.org/W4414384776",
+"doi": "https://doi.org/10.1073/pnas.2423297122",
+"title": "Toward a unified taxonomy of information dynamics via Integrated Information Decomposition",
+"publication_year": 2025,
+"publication_date": "2025-09-22",
+"type": "article",
+"biblio": {
+"volume": "122",
+"issue": "39",
+"first_page": "e2423297122",
+"last_page": "e2423297122"
+},
+"is_retracted": false,
+"cited_by_count": 92,
+"authors": [
+"Pedro A. M. Mediano",
+"Fernando E. Rosas",
+"Andrea I. Luppi",
+"Robin L. Carhart-Harris",
+"Daniel Bor",
+"Anil K. Seth",
+"Adam B. Barrett"
+],
+"venue": "Proceedings of the National Academy of Sciences",
+"abstract": "Our ability to understand and control complex systems of many interacting parts remains limited. A key challenge is that we still do not know how best to describe-and quantify-the many-to-many dynamical interactions that characterize their complexity. To address this limitation, we introduce the mathematical framework of Integrated Information Decomposition, or [Formula: see text]ID. [Formula: see text]ID provides a comprehensive framework to disentangle and characterize the information dynamics of complex multivariate systems. On the theoretical side, [Formula: see text]ID reveals the existence of previously unreported modes of collective information flow, providing tools to express well-known measures of information transfer, information storage, and dynamical complexity as aggregates of these modes, thereby overcoming some of their known theoretical shortcomings. On the empirical side, we validate our theoretical results with computational models and examples from over 1,000 biological, social, physical, and synthetic dynamical systems. Altogether, [Formula: see text]ID improves our understanding of the behavior of widely used measures for characterizing complex systems across disciplines and leads to new more refined analyses of dynamical complexity."
+},
+"rosas2019quantifying": {
+"id": "https://openalex.org/W2915889284",
+"doi": "https://doi.org/10.1103/physreve.100.032305",
+"title": "Quantifying high-order interdependencies via multivariate extensions of the mutual information",
+"publication_year": 2019,
+"publication_date": "2019-09-13",
+"type": "article",
+"biblio": {
+"volume": "100",
+"issue": "3",
+"first_page": "032305",
+"last_page": "032305"
+},
+"is_retracted": false,
+"cited_by_count": 243,
+"authors": [
+"Fernando E. Rosas",
+"Pedro A. M. Mediano",
+"Michael Gastpar",
+"Henrik J. Jensen"
+],
+"venue": "Physical review. E",
+"abstract": "This paper introduces a model-agnostic approach to study statistical synergy, a form of emergence in which patterns at large scales are not traceable from lower scales. Our framework leverages various multivariate extensions of Shannon's mutual information, and introduces the O-information as a metric that is capable of characterizing synergy- and redundancy-dominated systems. The O-information is a symmetric quantity, and can assess intrinsic properties of a system without dividing its parts into \"predictors\" and \"targets.\" We develop key analytical properties of the O-information, and study how it relates to other metrics of high-order interactions from the statistical mechanics and neuroscience literature. Finally, as a proof of concept, we present an exploration on the relevance of statistical synergy in Baroque music scores."
+},
+"ince2017statistical": {
+"id": "https://openalex.org/W2950718631",
+"doi": "https://doi.org/10.1002/hbm.23471",
+"title": "A statistical framework for neuroimaging data analysis based on mutual information estimated via a gaussian copula",
+"publication_year": 2016,
+"publication_date": "2016-11-17",
+"type": "article",
+"biblio": {
+"volume": "38",
+"issue": "3",
+"first_page": "1541",
+"last_page": "1573"
+},
+"is_retracted": false,
+"cited_by_count": 384,
+"authors": [
+"Robin A.A. Ince",
+"Bruno L. Giordano",
+"Christoph Kayser",
+"Guillaume A. Rousselet",
+"Joachim Gross",
+"Philippe G. Schyns"
+],
+"venue": "Human Brain Mapping",
+"abstract": "We begin by reviewing the statistical framework of information theory as applicable to neuroimaging data analysis. A major factor hindering wider adoption of this framework in neuroimaging is the difficulty of estimating information theoretic quantities in practice. We present a novel estimation technique that combines the statistical theory of copulas with the closed form solution for the entropy of Gaussian variables. This results in a general, computationally efficient, flexible, and robust multivariate statistical framework that provides effect sizes on a common meaningful scale, allows for unified treatment of discrete, continuous, unidimensional and multidimensional variables, and enables direct comparisons of representations from behavioral and brain responses across any recording modality. We validate the use of this estimate as a statistical test within a neuroimaging context, considering both discrete stimulus classes and continuous stimulus features. We also present examples of analyses facilitated by these developments, including application of multivariate analyses to MEG planar magnetic field gradients, and pairwise temporal interactions in evoked EEG responses. We show the benefit of considering the instantaneous temporal derivative together with the raw values of M/EEG signals as a multivariate response, how we can separately quantify modulations of amplitude and direction for vector quantities, and how we can measure the emergence of novel information over time in evoked responses. Open-source Matlab and Python code implementing the new methods accompanies this article. Hum Brain Mapp 38:1541-1573, 2017. \u00a9 2016 Wiley Periodicals, Inc."
+},
+"lizier2012local": {
+"id": "https://openalex.org/W2070115517",
+"doi": "https://doi.org/10.1016/j.ins.2012.04.016",
+"title": "Local measures of information storage in complex distributed computation",
+"publication_year": 2012,
+"publication_date": "2012-04-28",
+"type": "article",
+"biblio": {
+"volume": "208",
+"issue": null,
+"first_page": "39",
+"last_page": "54"
+},
+"is_retracted": false,
+"cited_by_count": 189,
+"authors": [
+"Joseph T. Lizier",
+"Mikhail Prokopenko",
+"Albert Y. Zomaya"
+],
+"venue": "Information Sciences",
+"abstract": ""
+},
+"wibral2014local": {
+"id": "https://openalex.org/W2123029908",
+"doi": "https://doi.org/10.3389/fninf.2014.00001",
+"title": "Local active information storage as a tool to understand distributed neural information processing",
+"publication_year": 2014,
+"publication_date": "2014-01-01",
+"type": "article",
+"biblio": {
+"volume": "8",
+"issue": null,
+"first_page": "1",
+"last_page": "1"
+},
+"is_retracted": false,
+"cited_by_count": 249,
+"authors": [
+"Michael Wibral",
+"Joseph T. Lizier",
+"Sebastian V\u00f6gler",
+"Viola Priesemann",
+"Ralf Galuske"
+],
+"venue": "Frontiers in Neuroinformatics",
+"abstract": "Every act of information processing can in principle be decomposed into the component operations of information storage, transfer, and modification. Yet, while this is easily done for today's digital computers, the application of these concepts to neural information processing was hampered by the lack of proper mathematical definitions of these operations on information. Recently, definitions were given for the dynamics of these information processing operations on a local scale in space and time in a distributed system, and the specific concept of local active information storage was successfully applied to the analysis and optimization of artificial neural systems. However, no attempt to measure the space-time dynamics of local active information storage in neural data has been made to date. Here we measure local active information storage on a local scale in time and space in voltage sensitive dye imaging data from area 18 of the cat. We show that storage reflects neural properties such as stimulus preferences and surprise upon unexpected stimulus change, and in area 18 reflects the abstract concept of an ongoing stimulus despite the locally random nature of this stimulus. We suggest that LAIS will be a useful quantity to test theories of cortical function, such as predictive coding."
+},
+"bialek2001predictability": {
+"id": "https://openalex.org/W2128957129",
+"doi": "https://doi.org/10.1162/089976601753195969",
+"title": "Predictability, Complexity, and Learning",
+"publication_year": 2001,
+"publication_date": "2001-11-01",
+"type": "article",
+"biblio": {
+"volume": "13",
+"issue": "11",
+"first_page": "2409",
+"last_page": "2463"
+},
+"is_retracted": false,
+"cited_by_count": 522,
+"authors": [
+"William Bialek",
+"Ilya Nemenman",
+"Naftali Tishby"
+],
+"venue": "Neural Computation",
+"abstract": "We define predictive information I(pred)(T) as the mutual information between the past and the future of a time series. Three qualitatively different behaviors are found in the limit of large observation times T:I(pred)(T) can remain finite, grow logarithmically, or grow as a fractional power law. If the time series allows us to learn a model with a finite number of parameters, then I(pred)(T) grows logarithmically with a coefficient that counts the dimensionality of the model space. In contrast, power-law growth is associated, for example, with the learning of infinite parameter (or nonparametric) models such as continuous functions with smoothness constraints. There are connections between the predictive information and measures of complexity that have been defined both in learning theory and the analysis of physical systems through statistical mechanics and dynamical systems theory. Furthermore, in the same way that entropy provides the unique measure of available information consistent with some simple and plausible conditions, we argue that the divergent part of I(pred)(T) provides the unique measure for the complexity of dynamics underlying a time series. Finally, we discuss how these ideas may be useful in problems in physics, statistics, and biology."
+},
+"crutchfield2003regularities": {
+"id": "https://openalex.org/W1532729789",
+"doi": "https://doi.org/10.1063/1.1530990",
+"title": "Regularities unseen, randomness observed: Levels of entropy convergence",
+"publication_year": 2003,
+"publication_date": "2003-02-28",
+"type": "article",
+"biblio": {
+"volume": "13",
+"issue": "1",
+"first_page": "25",
+"last_page": "54"
+},
+"is_retracted": false,
+"cited_by_count": 380,
+"authors": [
+"James P. Crutchfield",
+"David P. Feldman"
+],
+"venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+"abstract": "We study how the Shannon entropy of sequences produced by an information source converges to the source's entropy rate. We synthesize several phenomenological approaches to applying information theoretic measures of randomness and memory to stochastic and deterministic processes by using successive derivatives of the Shannon entropy growth curve. This leads, in turn, to natural measures of apparent memory stored in a source and the amounts of information that must be extracted from observations of a source in order for it to be optimally predicted and for an observer to synchronize to it. To measure the difficulty of synchronization, we define the transient information and prove that, for Markov processes, it is related to the total uncertainty experienced while synchronizing to a process. One consequence of ignoring a process's structural properties is that the missed regularities are converted to apparent randomness. We demonstrate that this problem arises particularly for settings where one has access only to short measurement sequences. Numerically and analytically, we determine the Shannon entropy growth curve, and related quantities, for a range of stochastic and deterministic processes. We conclude by looking at the relationships between a process's entropy convergence behavior and its underlying computational structure."
+},
+"grassberger1986toward": {
+"id": "https://openalex.org/W2036613247",
+"doi": "https://doi.org/10.1007/bf00668821",
+"title": "Toward a quantitative theory of self-generated complexity",
+"publication_year": 1986,
+"publication_date": "1986-09-01",
+"type": "article",
+"biblio": {
+"volume": "25",
+"issue": "9",
+"first_page": "907",
+"last_page": "938"
+},
+"is_retracted": false,
+"cited_by_count": 686,
+"authors": [
+"Peter Grassberger"
+],
+"venue": "International Journal of Theoretical Physics",
+"abstract": ""
+},
+"theiler1992testing": {
+"id": "https://openalex.org/W2098746383",
+"doi": "https://doi.org/10.1016/0167-2789(92)90102-s",
+"title": "Testing for nonlinearity in time series: the method of surrogate data",
+"publication_year": 1992,
+"publication_date": "1992-09-01",
+"type": "article",
+"biblio": {
+"volume": "58",
+"issue": "1-4",
+"first_page": "77",
+"last_page": "94"
+},
+"is_retracted": false,
+"cited_by_count": 3784,
+"authors": [
+"James Theiler",
+"Stephen Eubank",
+"Andr\u00e9 Longtin",
+"Bryan Galdrikian",
+"J. Doyne Farmer"
+],
+"venue": "Physica D Nonlinear Phenomena",
+"abstract": ""
+},
+"schreiber1996improved": {
+"id": "https://openalex.org/W2085009317",
+"doi": "https://doi.org/10.1103/physrevlett.77.635",
+"title": "Improved Surrogate Data for Nonlinearity Tests",
+"publication_year": 1996,
+"publication_date": "1996-07-22",
+"type": "article",
+"biblio": {
+"volume": "77",
+"issue": "4",
+"first_page": "635",
+"last_page": "638"
+},
+"is_retracted": false,
+"cited_by_count": 1532,
+"authors": [
+"Thomas Schreiber",
+"Andreas Schmitz"
+],
+"venue": "Physical Review Letters",
+"abstract": "Current tests for nonlinearity compare a time series to the null hypothesis of a Gaussian linear stochastic process. For this restricted null assumption, random surrogates can be constructed which are constrained by the linear properties of the data. We propose a more general null hypothesis allowing for nonlinear rescalings of a Gaussian linear process. We show that such rescalings cannot be accounted for by a simple amplitude adjustment of the surrogates which leads to spurious detection of nonlinearity. An iterative algorithm is proposed to make appropriate surrogates which have the same autocorrelations as the data and the same probability distribution."
+},
+"schreiber2000surrogate": {
+"id": "https://openalex.org/W2024383241",
+"doi": "https://doi.org/10.1016/s0167-2789(00)00043-9",
+"title": "Surrogate time series",
+"publication_year": 2000,
+"publication_date": "2000-08-01",
+"type": "article",
+"biblio": {
+"volume": "142",
+"issue": "3-4",
+"first_page": "346",
+"last_page": "382"
+},
+"is_retracted": false,
+"cited_by_count": 1791,
+"authors": [
+"Thomas Schreiber",
+"Andreas Schmitz"
+],
+"venue": "Physica D Nonlinear Phenomena",
+"abstract": ""
+},
+"panzeri1996analytical": {
+"id": "https://openalex.org/W1947089506",
+"doi": "https://doi.org/10.1080/0954898x.1996.11978656",
+"title": "Analytical estimates of limited sampling biases in different information measures",
+"publication_year": 1996,
+"publication_date": "1996-01-01",
+"type": "article",
+"biblio": {
+"volume": "7",
+"issue": "1",
+"first_page": "87",
+"last_page": "107"
+},
+"is_retracted": false,
+"cited_by_count": 385,
+"authors": [
+"Stefano Panzeri",
+"Alessandro Treves"
+],
+"venue": "Network Computation in Neural Systems",
+"abstract": "Measuring the information carried by neuronal activity is made difficult, particularly when recording from mammalian cells, by the limited amount of data usually available, which results in a systematic error. While empirical ad hoc procedures have been used to correct for such error, we have recently proposed a direct procedure consisting of the analytical calculation of the average error, its estimation (up to subleading terms) from the data, and its subtraction from raw information measures to yield unbiased measures. We calculate here the leading correction terms for both the average transmitted information and the conditional information and, since usually one must first regularize the data, we specify the expressions appropriate to different regularizations. Computer simulations indicate a broad range of validity of the analytical results, suggest the effectiveness of regularizing by simple binning and illustrate the advantage of this over the previously used 'bootstrap' procedure."
+},
+"treves1995upward": {
+"id": "https://openalex.org/W2151387592",
+"doi": "https://doi.org/10.1162/neco.1995.7.2.399",
+"title": "The Upward Bias in Measures of Information Derived from Limited Data Samples",
+"publication_year": 1995,
+"publication_date": "1995-03-01",
+"type": "article",
+"biblio": {
+"volume": "7",
+"issue": "2",
+"first_page": "399",
+"last_page": "407"
+},
+"is_retracted": false,
+"cited_by_count": 355,
+"authors": [
+"Alessandro Treves",
+"Stefano Panzeri"
+],
+"venue": "Neural Computation",
+"abstract": "Extracting information measures from limited experimental samples, such as those normally available when using data recorded in vivo from mammalian cortical neurons, is known to be plagued by a systematic error, which tends to bias the estimate upward. We calculate here the average of the bias, under certain conditions, as an asymptotic expansion in the inverse of the size of the data sample. The result agrees with numerical simulations, and is applicable, as an additive correction term, to measurements obtained under such conditions. Moreover, we discuss the implications for measurements obtained through other usual procedures."
+},
+"panzeri2007correcting": {
+"id": "https://openalex.org/W2091134111",
+"doi": "https://doi.org/10.1152/jn.00559.2007",
+"title": "Correcting for the Sampling Bias Problem in Spike Train Information Measures",
+"publication_year": 2007,
+"publication_date": "2007-07-05",
+"type": "review",
+"biblio": {
+"volume": "98",
+"issue": "3",
+"first_page": "1064",
+"last_page": "1072"
+},
+"is_retracted": false,
+"cited_by_count": 417,
+"authors": [
+"Stefano Panzeri",
+"Riccardo Senatore",
+"Marcelo A. Montemurro",
+"Rasmus S. Petersen"
+],
+"venue": "Journal of Neurophysiology",
+"abstract": "Information Theory enables the quantification of how much information a neuronal response carries about external stimuli and is hence a natural analytic framework for studying neural coding. The main difficulty in its practical application to spike train analysis is that estimates of neuronal information from experimental data are prone to a systematic error (called \"bias\"). This bias is an inevitable consequence of the limited number of stimulus-response samples that it is possible to record in a real experiment. In this paper, we first explain the origin and the implications of the bias problem in spike train analysis. We then review and evaluate some recent general-purpose methods to correct for sampling bias: the Panzeri-Treves, Quadratic Extrapolation, Best Universal Bound, Nemenman-Shafee-Bialek procedures, and a recently proposed shuffling bias reduction procedure. Finally, we make practical recommendations for the accurate computation of information from spike trains. Our main recommendation is to estimate information using the shuffling bias reduction procedure in combination with one of the other four general purpose bias reduction procedures mentioned in the preceding text. This provides information estimates with acceptable variance and which are unbiased even when the number of trials per stimulus is as small as the number of possible discrete neuronal responses."
+},
+"paninski2003estimation": {
+"id": "https://openalex.org/W2114771311",
+"doi": "https://doi.org/10.1162/089976603321780272",
+"title": "Estimation of Entropy and Mutual Information",
+"publication_year": 2003,
+"publication_date": "2003-05-21",
+"type": "article",
+"biblio": {
+"volume": "15",
+"issue": "6",
+"first_page": "1191",
+"last_page": "1253"
+},
+"is_retracted": false,
+"cited_by_count": 1484,
+"authors": [
+"Liam Paninski"
+],
+"venue": "Neural Computation",
+"abstract": "We present some new results on the nonparametric estimation of entropy and mutual information. First, we use an exact local expansion of the entropy function to prove almost sure consistency and central limit theorems for three of the most commonly used discretized information estimators. The setup is related to Grenander's method of sieves and places no assumptions on the underlying probability measure generating the data. Second, we prove a converse to these consistency theorems, demonstrating that a misapplication of the most common estimation techniques leads to an arbitrarily poor estimate of the true information, even given unlimited data. This \u201cinconsistency\u201d theorem leads to an analytical approximation of the bias, valid in surprisingly small sample regimes and more accurate than the usual [Formula: see text] formula of Miller and Madow over a large region of parameter space. The two most practical implications of these results are negative: (1) information estimates in a certain data regime are likely contaminated by bias, even if \u201cbias-corrected\u201d estimators are used, and (2) confidence intervals calculated by standard techniques drastically underestimate the error of the most common estimation methods. Finally, we note a very useful connection between the bias of entropy estimators and a certain polynomial approximation problem. By casting bias calculation problems in this approximation theory framework, we obtain the best possible generalization of known asymptotic bias results. More interesting, this framework leads to an estimator with some nice properties: the estimator comes equipped with rigorous bounds on the maximum error over all possible underlying probability distributions, and this maximum error turns out to be surprisingly small. We demonstrate the application of this new estimator on both real and simulated data."
+},
+"berry2017aasm": {
+"id": "https://openalex.org/W2611695796",
+"doi": "https://doi.org/10.5664/jcsm.6576",
+"title": "AASM Scoring Manual Updates for 2017 (Version 2.4)",
+"publication_year": 2017,
+"publication_date": "2017-05-12",
+"type": "editorial",
+"biblio": {
+"volume": "13",
+"issue": "5",
+"first_page": "665",
+"last_page": "666"
+},
+"is_retracted": false,
+"cited_by_count": 1668,
+"authors": [
+"Richard B. Berry",
+"Rita Brooks",
+"Charlene Gamaldo",
+"Susan M. Harding",
+"Robin M. Lloyd",
+"Stuart F. Quan",
+"Matthew T. Troester",
+"Bradley V. Vaughn"
+],
+"venue": "Journal of Clinical Sleep Medicine",
+"abstract": ""
+},
+"gramfort2013meg": {
+"id": "https://openalex.org/W2169918686",
+"doi": "https://doi.org/10.3389/fnins.2013.00267",
+"title": "MEG and EEG data analysis with MNE-Python",
+"publication_year": 2013,
+"publication_date": "2013-01-01",
+"type": "article",
+"biblio": {
+"volume": "7",
+"issue": null,
+"first_page": "267",
+"last_page": "267"
+},
+"is_retracted": false,
+"cited_by_count": 4201,
+"authors": [
+"Alexandre Gramfort"
+],
+"venue": "Frontiers in Neuroscience",
+"abstract": "Magnetoencephalography and electroencephalography (M/EEG) measure the weak electromagnetic signals generated by neuronal activity in the brain. Using these signals to characterize and locate neural activation in the brain is a challenge that requires expertise in physics, signal processing, statistics, and numerical methods. As part of the MNE software suite, MNE-Python is an open-source software package that addresses this challenge by providing state-of-the-art algorithms implemented in Python that cover multiple methods of data preprocessing, source localization, statistical analysis, and estimation of functional connectivity between distributed brain regions. All algorithms and utility functions are implemented in a consistent manner with well-documented interfaces, enabling users to create M/EEG data analysis pipelines by writing Python scripts. Moreover, MNE-Python is tightly integrated with the core Python libraries for scientific comptutation (NumPy, SciPy) and visualization (matplotlib and Mayavi), as well as the greater neuroimaging ecosystem in Python via the Nibabel package. The code is provided under the new BSD license allowing code reuse, even in commercial products. Although MNE-Python has only been under heavy development for a couple of years, it has rapidly evolved with expanded analysis capabilities and pedagogical tutorials because multiple labs have collaborated during code development to help share best practices. MNE-Python also gives easy access to preprocessed datasets, helping users to get started quickly and facilitating reproducibility of methods by other researchers. Full documentation, including dozens of examples, is available at http://martinos.org/mne."
+},
+"donoghue2020parameterizing": {
+"id": "https://openalex.org/W3110151578",
+"doi": "https://doi.org/10.1038/s41593-020-00744-x",
+"title": "Parameterizing neural power spectra into periodic and aperiodic components",
+"publication_year": 2020,
+"publication_date": "2020-11-23",
+"type": "article",
+"biblio": {
+"volume": "23",
+"issue": "12",
+"first_page": "1655",
+"last_page": "1665"
+},
+"is_retracted": false,
+"cited_by_count": 2417,
+"authors": [
+"Thomas Donoghue",
+"Matar Haller",
+"Erik J. Peterson",
+"Paroma Varma",
+"Priyadarshini Sebastian",
+"Richard Gao",
+"Torben Noto",
+"Antonio H. Lara",
+"Joni D. Wallis",
+"Robert T. Knight",
+"Avgusta Shestyuk",
+"Bradley Voytek"
+],
+"venue": "Nature Neuroscience",
+"abstract": ""
+},
+"bertschinger2014quantifying": {
+"id": "https://openalex.org/W2081988641",
+"doi": "https://doi.org/10.3390/e16042161",
+"title": "Quantifying Unique Information",
+"publication_year": 2014,
+"publication_date": "2014-04-15",
+"type": "article",
+"biblio": {
+"volume": "16",
+"issue": "4",
+"first_page": "2161",
+"last_page": "2183"
+},
+"is_retracted": false,
+"cited_by_count": 296,
+"authors": [
+"Nils Bertschinger",
+"Johannes Rauh",
+"Eckehard Olbrich",
+"J\u00fcrgen Jost",
+"Nihat Ay"
+],
+"venue": "Entropy",
+"abstract": "We propose new measures of shared information, unique information and synergistic information that can be used to decompose the mutual information of a pair of random variables (Y, Z) with a third random variable X. Our measures are motivated by an operational idea of unique information, which suggests that shared information and unique information should depend only on the marginal distributions of the pairs (X, Y) and (X,Z). Although this invariance property has not been studied before, it is satisfied by other proposed measures of shared information. The invariance property does not uniquely determine our new measures, but it implies that the functions that we define are bounds to any other measures satisfying the same invariance property. We study properties of our measures and compare them to other candidate measures."
+},
+"griffith2014quantifying": {
+"id": "https://openalex.org/W1866114900",
+"doi": "https://doi.org/10.1007/978-3-642-53734-9_6",
+"title": "Quantifying Synergistic Mutual Information",
+"publication_year": 2013,
+"publication_date": "2013-12-19",
+"type": "book-chapter",
+"biblio": {
+"volume": null,
+"issue": null,
+"first_page": "159",
+"last_page": "190"
+},
+"is_retracted": false,
+"cited_by_count": 205,
+"authors": [
+"Virgil Griffith",
+"Christof Koch"
+],
+"venue": "Emergence, complexity and computation",
+"abstract": ""
+},
+"mcgill1954multivariate": {
+"id": "https://openalex.org/W2887002214",
+"doi": "https://doi.org/10.1007/bf02289159",
+"title": "Multivariate Information Transmission",
+"publication_year": 1954,
+"publication_date": "1954-06-01",
+"type": "article",
+"biblio": {
+"volume": "19",
+"issue": "2",
+"first_page": "97",
+"last_page": "116"
+},
+"is_retracted": false,
+"cited_by_count": 713,
+"authors": [
+"William J. McGill"
+],
+"venue": "Psychometrika",
+"abstract": "A multivariate analysis based on transmitted information is presented. It is shown that sample transmitted information provides a simple method for measuring and testing association in multi-dimensional contingency tables. Relations with analysis of variance are pointed out, and statistical tests are described."
+},
+"cover2005elements": {
+"id": "https://openalex.org/W2478708596",
+"doi": "https://doi.org/10.1002/047174882x",
+"title": "Elements of Information Theory",
+"publication_year": 2005,
+"publication_date": "2005-04-07",
+"type": "book",
+"biblio": {
+"volume": null,
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 14202,
+"authors": [
+"Thomas M. Cover",
+"Joy A. Thomas"
+],
+"venue": "Wiley eBooks",
+"abstract": ""
+},
+"brockwell1991time": {
+"id": "https://openalex.org/W4292963524",
+"doi": "https://doi.org/10.1007/978-1-4419-0320-4",
+"title": "Time Series: Theory and Methods",
+"publication_year": 1991,
+"publication_date": "1991-01-01",
+"type": "book",
+"biblio": {
+"volume": null,
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 4229,
+"authors": [
+"Peter J. Brockwell",
+"Richard A. Davis"
+],
+"venue": "Springer series in statistics",
+"abstract": ""
+},
+"takens1981detecting": {
+"id": "https://openalex.org/W1549386224",
+"doi": "https://doi.org/10.1007/bfb0091924",
+"title": "Detecting strange attractors in turbulence",
+"publication_year": 1981,
+"publication_date": "1981-01-01",
+"type": "book-chapter",
+"biblio": {
+"volume": null,
+"issue": null,
+"first_page": "366",
+"last_page": "381"
+},
+"is_retracted": false,
+"cited_by_count": 10669,
+"authors": [
+"Floris Takens"
+],
+"venue": "Lecture notes in mathematics",
+"abstract": ""
+},
+"kay2018exact": {
+"id": "https://openalex.org/W2790456825",
+"doi": "https://doi.org/10.3390/e20040240",
+"title": "Exact Partial Information Decompositions for Gaussian Systems Based on Dependency Constraints",
+"publication_year": 2018,
+"publication_date": "2018-03-30",
+"type": "article",
+"biblio": {
+"volume": "20",
+"issue": "4",
+"first_page": "240",
+"last_page": "240"
+},
+"is_retracted": false,
+"cited_by_count": 18,
+"authors": [
+"Jim Kay",
+"Robin Ince"
+],
+"venue": "Entropy",
+"abstract": "The Partial Information Decomposition, introduced by Williams P. L. et al. (2010), provides a theoretical framework to characterize and quantify the structure of multivariate information sharing. A new method ( I dep ) has recently been proposed by James R. G. et al. (2017) for computing a two-predictor partial information decomposition over discrete spaces. A lattice of maximum entropy probability models is constructed based on marginal dependency constraints, and the unique information that a particular predictor has about the target is defined as the minimum increase in joint predictor-target mutual information when that particular predictor-target marginal dependency is constrained. Here, we apply the I dep approach to Gaussian systems, for which the marginally constrained maximum entropy models are Gaussian graphical models. Closed form solutions for the I dep PID are derived for both univariate and multivariate Gaussian systems. Numerical and graphical illustrations are provided, together with practical and theoretical comparisons of the I dep PID with the minimum mutual information partial information decomposition ( I mmi ), which was discussed by Barrett A. B. (2015). The results obtained using I dep appear to be more intuitive than those given with other methods, such as I mmi , in which the redundant and unique information components are constrained to depend only on the predictor-target marginal distributions. In particular, it is proved that the I mmi method generally produces larger estimates of redundancy and synergy than does the I dep method. In discussion of the practical examples, the PIDs are complemented by the use of tests of deviance for the comparison of Gaussian graphical models."
+},
+"lizier2018information": {
+"id": "https://openalex.org/W2801150515",
+"doi": "https://doi.org/10.3390/e20040307",
+"title": "Information Decomposition of Target Effects from Multi-Source Interactions: Perspectives on Previous, Current and Future Work",
+"publication_year": 2018,
+"publication_date": "2018-04-23",
+"type": "article",
+"biblio": {
+"volume": "20",
+"issue": "4",
+"first_page": "307",
+"last_page": "307"
+},
+"is_retracted": false,
+"cited_by_count": 160,
+"authors": [
+"Joseph Lizier",
+"Nils Bertschinger",
+"J\u00fcrgen Jost",
+"Michael Wibral"
+],
+"venue": "Entropy",
+"abstract": "The formulation of the Partial Information Decomposition (PID) framework by Williams and Beer in 2010 attracted a significant amount of attention to the problem of defining redundant (or shared), unique and synergistic (or complementary) components of mutual information that a set of source variables provides about a target. This attention resulted in a number of measures proposed to capture these concepts, theoretical investigations into such measures, and applications to empirical data (in particular to datasets from neuroscience). In this Special Issue on \"Information Decomposition of Target Effects from Multi-Source Interactions\" at Entropy, we have gathered current work on such information decomposition approaches from many of the leading research groups in the field. We begin our editorial by providing the reader with a review of previous information decomposition research, including an overview of the variety of measures proposed, how they have been interpreted and applied to empirical investigations. We then introduce the articles included in the special issue one by one, providing a similar categorisation of these articles into: i. proposals of new measures; ii. theoretical investigations into properties and interpretations of such approaches, and iii. applications of these measures in empirical studies. We finish by providing an outlook on the future of the field."
+},
+"gutknecht2021bits": {
+"id": "https://openalex.org/W3080812810",
+"doi": "https://doi.org/10.1098/rspa.2021.0110",
+"title": "Bits and pieces: understanding information decomposition from part-whole relationships and formal logic",
+"publication_year": 2021,
+"publication_date": "2021-07-01",
+"type": "article",
+"biblio": {
+"volume": "477",
+"issue": "2251",
+"first_page": "20210110",
+"last_page": "20210110"
+},
+"is_retracted": false,
+"cited_by_count": 86,
+"authors": [
+"A. J. Gutknecht",
+"M. Wibral",
+"A. Makkeh"
+],
+"venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
+"abstract": "Partial information decomposition (PID) seeks to decompose the multivariate mutual information that a set of source variables contains about a target variable into basic pieces, the so-called 'atoms of information'. Each atom describes a distinct way in which the sources may contain information about the target. For instance, some information may be contained uniquely in a particular source, some information may be shared by multiple sources and some information may only become accessible synergistically if multiple sources are combined. In this paper, we show that the entire theory of PID can be derived, firstly, from considerations of part-whole relationships between information atoms and mutual information terms, and secondly, based on a hierarchy of logical constraints describing how a given information atom can be accessed. In this way, the idea of a PID is developed on the basis of two of the most elementary relationships in nature: the part-whole relationship and the relation of logical implication. This unifying perspective provides insights into pressing questions in the field such as the possibility of constructing a PID based on concepts other than redundant information in the general n-sources case. Additionally, it admits of a particularly accessible exposition of PID theory."
+},
+"kolchinsky2022novel": {
+"id": "https://openalex.org/W4221048683",
+"doi": "https://doi.org/10.3390/e24030403",
+"title": "A Novel Approach to the Partial Information Decomposition",
+"publication_year": 2022,
+"publication_date": "2022-03-13",
+"type": "article",
+"biblio": {
+"volume": "24",
+"issue": "3",
+"first_page": "403",
+"last_page": "403"
+},
+"is_retracted": false,
+"cited_by_count": 74,
+"authors": [
+"Artemy Kolchinsky"
+],
+"venue": "Entropy",
+"abstract": "We consider the \"partial information decomposition\" (PID) problem, which aims to decompose the information that a set of source random variables provide about a target random variable into separate redundant, synergistic, union, and unique components. In the first part of this paper, we propose a general framework for constructing a multivariate PID. Our framework is defined in terms of a formal analogy with intersection and union from set theory, along with an ordering relation which specifies when one information source is more informative than another. Our definitions are algebraically and axiomatically motivated, and can be generalized to domains beyond Shannon information theory (such as algorithmic information theory and quantum information theory). In the second part of this paper, we use our general framework to define a PID in terms of the well-known Blackwell order, which has a fundamental operational interpretation. We demonstrate our approach on numerous examples and show that it overcomes many drawbacks associated with previous proposals."
+},
+"james2018dit": {
+"id": "https://openalex.org/W2805454227",
+"doi": "https://doi.org/10.21105/joss.00738",
+"title": "dit: a Python package for discrete information theory",
+"publication_year": 2018,
+"publication_date": "2018-05-31",
+"type": "software-paper",
+"biblio": {
+"volume": "3",
+"issue": "25",
+"first_page": "738",
+"last_page": "738"
+},
+"is_retracted": false,
+"cited_by_count": 73,
+"authors": [
+"Ryan G. James",
+"Christopher J. Ellison",
+"James P. Crutchfield"
+],
+"venue": "The Journal of Open Source Software",
+"abstract": "dit(\"Dit: A Python Package for Discrete Information Theory.Available at: Https://Github.com/Dit/Dit\"n.d.) is a Python package for the study of discrete information theory.Information theory is a mathematical framework for the study of quantifying, compressing, and communicating random variables (Cover and Thomas 2006) (MacKay 2003)(Yeung 2008).More recently, information theory has been utilized within the physical and social sciences to quantify how different components of a system interact.dit is primarily concerned with this aspect of the theory."
+},
+"combrisson2022frites": {
+"id": "https://openalex.org/W4308665208",
+"doi": "https://doi.org/10.21105/joss.03842",
+"title": "Frites: A Python package for functional connectivity analysis and group-level statistics of neurophysiological data",
+"publication_year": 2022,
+"publication_date": "2022-11-11",
+"type": "software-paper",
+"biblio": {
+"volume": "7",
+"issue": "79",
+"first_page": "3842",
+"last_page": "3842"
+},
+"is_retracted": false,
+"cited_by_count": 16,
+"authors": [
+"Etienne Combrisson",
+"Ruggero Basanisi",
+"Vinicius Lima Cordeiro",
+"Robin A. A Ince",
+"Andrea Brovelli"
+],
+"venue": "The Journal of Open Source Software",
+"abstract": "Combrisson et al., (2022). Frites: A Python package for functional connectivity analysis and group-level statistics of neurophysiological data. Journal of Open Source Software, 7(79), 3842, https://doi.org/10.21105/joss.03842"
+},
+"lizier2014jidt": {
+"id": "https://openalex.org/W2063032535",
+"doi": "https://doi.org/10.3389/frobt.2014.00011",
+"title": "JIDT: An Information-Theoretic Toolkit for Studying the Dynamics of Complex Systems",
+"publication_year": 2014,
+"publication_date": "2014-12-02",
+"type": "article",
+"biblio": {
+"volume": "1",
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 409,
+"authors": [
+"Joseph T. Lizier"
+],
+"venue": "Frontiers in Robotics and AI",
+"abstract": "Complex systems are increasingly being viewed as distributed information processing systems, particularly in the domains of computational neuroscience, bioinformatics and Artificial Life. This trend has resulted in a strong uptake in the use of (Shannon) information-theoretic measures to analyse the dynamics of complex systems in these fields. We introduce the Java Information Dynamics Toolkit (JIDT): a Google code project which provides a standalone, (GNU GPL v3 licensed) open-source code implementation for empirical estimation of information-theoretic measures from time-series data. While the toolkit provides classic information-theoretic measures (e.g. entropy, mutual information, conditional mutual information), it ultimately focusses on implementing higher-level measures for information dynamics. That is, JIDT focusses on quantifying information storage, transfer and modification, and the dynamics of these operations in space and time. For this purpose, it includes implementations of the transfer entropy and active information storage, their multivariate extensions and local or pointwise variants. JIDT provides implementations for both discrete and continuous-valued data for each measure, including various types of estimator for continuous data (e.g. Gaussian, box-kernel and Kraskov-Stoegbauer-Grassberger) which can be swapped at run-time due to Java's object-oriented polymorphism. Furthermore, while written in Java, the toolkit can be used directly in MATLAB, GNU Octave, Python and other environments. We present the principles behind the code design, and provide several examples to guide users."
+},
+"wollstadt2019idtxl": {
+"id": "https://openalex.org/W2952141781",
+"doi": "https://doi.org/10.21105/joss.01081",
+"title": "IDTxl: The Information Dynamics Toolkit xl: a Python package for the efficient analysis of multivariate information dynamics in networks",
+"publication_year": 2019,
+"publication_date": "2019-02-18",
+"type": "software-paper",
+"biblio": {
+"volume": "4",
+"issue": "34",
+"first_page": "1081",
+"last_page": "1081"
+},
+"is_retracted": false,
+"cited_by_count": 124,
+"authors": [
+"Patricia Wollstadt",
+"Joseph Lizier",
+"Raul Vicente",
+"Conor Finn",
+"Mario Martinez-Zarzuela",
+"Pedro Mediano",
+"Leonardo Novelli",
+"Michael Wibral"
+],
+"venue": "The Journal of Open Source Software",
+"abstract": "Wollstadt et al., (2019). IDTxl: The Information Dynamics Toolkit xl: a Python package for the efficient analysis of multivariate information dynamics in networks. Journal of Open Source Software, 4(34), 1081, https://doi.org/10.21105/joss.01081"
+},
+"ehrlich2024partial": {
+"id": "https://openalex.org/W4400415558",
+"doi": "https://doi.org/10.1103/physreve.110.014115",
+"title": "Partial information decomposition for continuous variables based on shared exclusions: Analytical formulation and estimation",
+"publication_year": 2024,
+"publication_date": "2024-07-08",
+"type": "article",
+"biblio": {
+"volume": "110",
+"issue": "1",
+"first_page": "014115",
+"last_page": "014115"
+},
+"is_retracted": false,
+"cited_by_count": 16,
+"authors": [
+"David A. Ehrlich",
+"Kyle Schick-Poland",
+"Abdullah Makkeh",
+"Felix Lanfermann",
+"Patricia Wollstadt",
+"Michael Wibral"
+],
+"venue": "Physical review. E",
+"abstract": "Describing statistical dependencies is foundational to empirical scientific research. For uncovering intricate and possibly nonlinear dependencies between a single target variable and several source variables within a system, a principled and versatile framework can be found in the theory of partial information decomposition (PID). Nevertheless, the majority of existing PID measures are restricted to categorical variables, while many systems of interest in science are continuous. In this paper, we present a novel analytic formulation for continuous redundancy-a generalization of mutual information-drawing inspiration from the concept of shared exclusions in probability space as in the discrete PID definition of I_{\u2229}^{sx}. Furthermore, we introduce a nearest-neighbor-based estimator for continuous PID and showcase its effectiveness by applying it to a simulated energy management system provided by the Honda Research Institute Europe GmbH. This work bridges the gap between the measure-theoretically postulated existence proofs for a continuous I_{\u2229}^{sx} and its practical application to real-world scientific problems."
+},
+"luppi2024information": {
+"id": "https://openalex.org/W4390729136",
+"doi": "https://doi.org/10.1016/j.tics.2023.11.005",
+"title": "Information decomposition and the informational architecture of the brain",
+"publication_year": 2024,
+"publication_date": "2024-01-09",
+"type": "review",
+"biblio": {
+"volume": "28",
+"issue": "4",
+"first_page": "352",
+"last_page": "368"
+},
+"is_retracted": false,
+"cited_by_count": 134,
+"authors": [
+"Andrea I. Luppi",
+"Fernando E. Rosas",
+"Pedro A.M. Mediano",
+"David K. Menon",
+"Emmanuel A. Stamatakis"
+],
+"venue": "Trends in Cognitive Sciences",
+"abstract": "To explain how the brain orchestrates information-processing for cognition, we must understand information itself. Importantly, information is not a monolithic entity. Information decomposition techniques provide a way to split information into its constituent elements: unique, redundant, and synergistic information. We review how disentangling synergistic and redundant interactions is redefining our understanding of integrative brain function and its neural organisation. To explain how the brain navigates the trade-offs between redundancy and synergy, we review converging evidence integrating the structural, molecular, and functional underpinnings of synergy and redundancy; their roles in cognition and computation; and how they might arise over evolution and development. Overall, disentangling synergistic and redundant information provides a guiding principle for understanding the informational architecture of the brain and cognition."
+},
+"mediano2022greater": {
+"id": "https://openalex.org/W3212572250",
+"doi": "https://doi.org/10.1098/rsta.2021.0246",
+"title": "Greater than the parts: a review of the information decomposition approach to causal emergence",
+"publication_year": 2022,
+"publication_date": "2022-05-23",
+"type": "review",
+"biblio": {
+"volume": "380",
+"issue": "2227",
+"first_page": "20210246",
+"last_page": "20210246"
+},
+"is_retracted": false,
+"cited_by_count": 85,
+"authors": [
+"Pedro A. M. Mediano",
+"Fernando E. Rosas",
+"Andrea I. Luppi",
+"Henrik J. Jensen",
+"Anil K. Seth",
+"Adam B. Barrett",
+"Robin L. Carhart-Harris",
+"Daniel Bor"
+],
+"venue": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
+"abstract": "Emergence is a profound subject that straddles many scientific disciplines, including the formation of galaxies and how consciousness arises from the collective activity of neurons. Despite the broad interest that exists on this concept, the study of emergence has suffered from a lack of formalisms that could be used to guide discussions and advance theories. Here, we summarize, elaborate on, and extend a recent formal theory of causal emergence based on information decomposition, which is quantifiable and amenable to empirical testing. This theory relates emergence with information about a system's temporal evolution that cannot be obtained from the parts of the system separately. This article provides an accessible but rigorous introduction to the framework, discussing the merits of the approach in various scenarios of interest. We also discuss several interpretation issues and potential misunderstandings, while highlighting the distinctive benefits of this formalism. This article is part of the theme issue 'Emergent phenomena in complex physical and socio-technical systems: from cells to societies'."
+},
+"bartlett1946theoretical": {
+"id": "https://openalex.org/W2796529750",
+"doi": "https://doi.org/10.2307/2983611",
+"title": "On the Theoretical Specification and Sampling Properties of Autocorrelated Time-Series",
+"publication_year": 1946,
+"publication_date": "1946-01-01",
+"type": "article",
+"biblio": {
+"volume": "8",
+"issue": "1",
+"first_page": "27",
+"last_page": "41"
+},
+"is_retracted": false,
+"cited_by_count": 918,
+"authors": [
+"M. S. Bartlett"
+],
+"venue": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+"abstract": ""
+},
+"afyouni2019effective": {
+"id": "https://openalex.org/W2951344142",
+"doi": "https://doi.org/10.1016/j.neuroimage.2019.05.011",
+"title": "Effective degrees of freedom of the Pearson's correlation coefficient under autocorrelation",
+"publication_year": 2019,
+"publication_date": "2019-05-31",
+"type": "article",
+"biblio": {
+"volume": "199",
+"issue": null,
+"first_page": "609",
+"last_page": "625"
+},
+"is_retracted": false,
+"cited_by_count": 178,
+"authors": [
+"Soroosh Afyouni",
+"Stephen M. Smith",
+"Thomas E. Nichols"
+],
+"venue": "NeuroImage",
+"abstract": "The dependence between pairs of time series is commonly quantified by Pearson's correlation. However, if the time series are themselves dependent (i.e. exhibit temporal autocorrelation), the effective degrees of freedom (EDF) are reduced, the standard error of the sample correlation coefficient is biased, and Fisher's transformation fails to stabilise the variance. Since fMRI time series are notoriously autocorrelated, the issue of biased standard errors - before or after Fisher's transformation - becomes vital in individual-level analysis of resting-state functional connectivity (rsFC) and must be addressed anytime a standardised Z-score is computed. We find that the severity of autocorrelation is highly dependent on spatial characteristics of brain regions, such as the size of regions of interest and the spatial location of those regions. We further show that the available EDF estimators make restrictive assumptions that are not supported by the data, resulting in biased rsFC inferences that lead to distorted topological descriptions of the connectome on the individual level. We propose a practical \"xDF\" method that accounts not only for distinct autocorrelation in each time series, but instantaneous and lagged cross-correlation. We find the xDF correction varies substantially over node pairs, indicating the limitations of global EDF corrections used previously. In addition to extensive synthetic and real data validations, we investigate the impact of this correction on rsFC measures in data from the Young Adult Human Connectome Project, showing that accounting for autocorrelation dramatically changes fundamental graph theoretical measures relative to no correction."
+},
+"esparza2026automatic": {
+"id": "https://openalex.org/W7131783840",
+"doi": "https://doi.org/10.1016/j.compbiomed.2026.111560",
+"title": "Automatic sleep scoring for real-time monitoring and stimulation in individuals with and without sleep apnea",
+"publication_year": 2026,
+"publication_date": "2026-02-27",
+"type": "article",
+"biblio": {
+"volume": "205",
+"issue": null,
+"first_page": "111560",
+"last_page": "111560"
+},
+"is_retracted": false,
+"cited_by_count": 6,
+"authors": [
+"Mart\u00edn Esparza-Iaizzo",
+"Mar\u00eda Sierra-Torralba",
+"Jens G Klinzing",
+"Javier Minguez",
+"Luis Montesano",
+"Eduardo L\u00f3pez-Larraz"
+],
+"venue": "Computers in Biology and Medicine",
+"abstract": "Digital therapeutics, enabled by advanced machine learning algorithms and medical wearable devices, offer a promising approach to streamline diagnostics and improve access to healthcare. Within this framework, automatic sleep scoring can provide accurate and efficient sleep analysis from electrophysiological signals recorded with wearable sensors, such as electroencephalography (EEG). However, the optimal configuration and temporal dynamics of automatic sleep scoring systems remain unclear, especially concerning their performance across different population samples. This study systematically investigates the impact of: (1) electrode setup, (2) temporal scope, and (3) population characteristics on the performance of automatic sleep scoring algorithms. Utilizing a convolutional neural network (CNN), we analyzed various electrode configurations and temporal dynamics using datasets comprising both healthy participants and individuals with sleep apnea. Our findings reveal that sleep scoring based on a single frontal EEG channel demonstrates reliable congruency with human expert scorers, with minimal improvement observed with additional sensors. Moreover, we demonstrate that real-time sleep scoring can be achieved with comparable accuracy to offline methods, which rely on past and future information to classify a window of interest. Remarkably, a notable reduction in decoding accuracy is observed for individuals with sleep apnea compared to healthy participants, highlighting the challenges inherent in accurately assessing sleep stages in clinical populations. Digital solutions for automatic sleep scoring hold promise for facilitating timely diagnoses and personalized treatment plans, with applications extending beyond sleep analysis to include closed-loop neurostimulation interventions. Our findings provide valuable insights into the complexities of automatic sleep scoring and offer considerations for the development of effective and efficient sleep assessment tools in both clinical and research settings."
+},
+"murray2014hierarchy": {
+"id": "https://openalex.org/W2066835186",
+"doi": "https://doi.org/10.1038/nn.3862",
+"title": "A hierarchy of intrinsic timescales across primate cortex",
+"publication_year": 2014,
+"publication_date": "2014-11-10",
+"type": "article",
+"biblio": {
+"volume": "17",
+"issue": "12",
+"first_page": "1661",
+"last_page": "1663"
+},
+"is_retracted": false,
+"cited_by_count": 1038,
+"authors": [
+"John D Murray",
+"Alberto Bernacchia",
+"David J Freedman",
+"Ranulfo Romo",
+"Jonathan D Wallis",
+"Xinying Cai",
+"Camillo Padoa-Schioppa",
+"Tatiana Pasternak",
+"Hyojung Seo",
+"Daeyeol Lee",
+"Xiao-Jing Wang"
+],
+"venue": "Nature Neuroscience",
+"abstract": ""
+},
+"watanabe2019atypical": {
+"id": "https://openalex.org/W2912309067",
+"doi": "https://doi.org/10.7554/elife.42256",
+"title": "Atypical intrinsic neural timescale in autism",
+"publication_year": 2019,
+"publication_date": "2019-02-04",
+"type": "article",
+"biblio": {
+"volume": "8",
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 157,
+"authors": [
+"Takamitsu Watanabe",
+"Geraint Rees",
+"Naoki Masuda"
+],
+"venue": "eLife",
+"abstract": "How long neural information is stored in a local brain area reflects functions of that region and is often estimated by the magnitude of the autocorrelation of intrinsic neural signals in the area. Here, we investigated such intrinsic neural timescales in high-functioning adults with autism and examined whether local brain dynamics reflected their atypical behaviours. By analysing resting-state fMRI data, we identified shorter neural timescales in the sensory/visual cortices and a longer timescale in the right caudate in autism. The shorter intrinsic timescales in the sensory/visual areas were correlated with the severity of autism, whereas the longer timescale in the caudate was associated with cognitive rigidity. These observations were confirmed from neurodevelopmental perspectives and replicated in two independent cross-sectional datasets. Moreover, the intrinsic timescale was correlated with local grey matter volume. This study shows that functional and structural atypicality in local brain areas is linked to higher-order cognitive symptoms in autism."
+},
+"gao2020neuronal": {
+"id": "https://openalex.org/W3107189325",
+"doi": "https://doi.org/10.7554/elife.61277",
+"title": "Neuronal timescales are functionally dynamic and shaped by cortical microarchitecture",
+"publication_year": 2020,
+"publication_date": "2020-11-23",
+"type": "article",
+"biblio": {
+"volume": "9",
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 311,
+"authors": [
+"Richard Gao",
+"Ruud L. van den Brink",
+"Thomas Pfeffer",
+"Bradley Voytek"
+],
+"venue": "eLife",
+"abstract": "Complex cognitive functions such as working memory and decision-making require information maintenance over seconds to years, from transient sensory stimuli to long-term contextual cues. While theoretical accounts predict the emergence of a corresponding hierarchy of neuronal timescales, direct electrophysiological evidence across the human cortex is lacking. Here, we infer neuronal timescales from invasive intracranial recordings. Timescales increase along the principal sensorimotor-to-association axis across the entire human cortex, and scale with single-unit timescales within macaques. Cortex-wide transcriptomic analysis shows direct alignment between timescales and expression of excitation- and inhibition-related genes, as well as genes specific to voltage-gated transmembrane ion transporters. Finally, neuronal timescales are functionally dynamic: prefrontal cortex timescales expand during working memory maintenance and predict individual performance, while cortex-wide timescales compress with aging. Thus, neuronal timescales follow cytoarchitectonic gradients across the human cortex and are relevant for cognition in both short and long terms, bridging microcircuit physiology with macroscale dynamics and behavior."
+},
+"zeraati2022flexible": {
+"id": "https://openalex.org/W4220908680",
+"doi": "https://doi.org/10.1038/s43588-022-00214-3",
+"title": "A flexible Bayesian framework for unbiased estimation of timescales",
+"publication_year": 2022,
+"publication_date": "2022-03-24",
+"type": "article",
+"biblio": {
+"volume": "2",
+"issue": "3",
+"first_page": "193",
+"last_page": "204"
+},
+"is_retracted": false,
+"cited_by_count": 43,
+"authors": [
+"Roxana Zeraati",
+"Tatiana A. Engel",
+"Anna Levina"
+],
+"venue": "Nature Computational Science",
+"abstract": "Timescales characterize the pace of change for many dynamic processes in nature. Timescales are usually estimated by fitting the exponential decay of data autocorrelation in the time or frequency domain. Here we show that this standard procedure often fails to recover the correct timescales due to a statistical bias arising from the finite sample size. We develop an alternative approach which estimates timescales by fitting the sample autocorrelation or power spectrum with a generative model based on a mixture of Ornstein-Uhlenbeck (OU) processes using adaptive approximate Bayesian computations (aABC). Our method accounts for finite sample size and noise in data and returns a posterior distribution of timescales that quantifies the estimation uncertainty and can be used for model selection. We demonstrate the accuracy of our method on synthetic data and illustrate its application to recordings from primate cortex. We provide a customizable Python package implementing our framework with different generative models suitable for diverse applications."
+},
+"raut2020hierarchical": {
+"id": "https://openalex.org/W3048423161",
+"doi": "https://doi.org/10.1073/pnas.2003383117",
+"title": "Hierarchical dynamics as a macroscopic organizing principle of the human brain",
+"publication_year": 2020,
+"publication_date": "2020-08-12",
+"type": "article",
+"biblio": {
+"volume": "117",
+"issue": "34",
+"first_page": "20890",
+"last_page": "20897"
+},
+"is_retracted": false,
+"cited_by_count": 307,
+"authors": [
+"Ryan V. Raut",
+"Abraham Z. Snyder",
+"Marcus E. Raichle"
+],
+"venue": "Proceedings of the National Academy of Sciences",
+"abstract": "Multimodal evidence suggests that brain regions accumulate information over timescales that vary according to anatomical hierarchy. Thus, these experimentally defined \"temporal receptive windows\" are longest in cortical regions that are distant from sensory input. Interestingly, spontaneous activity in these regions also plays out over relatively slow timescales (i.e., exhibits slower temporal autocorrelation decay). These findings raise the possibility that hierarchical timescales represent an intrinsic organizing principle of brain function. Here, using resting-state functional MRI, we show that the timescale of ongoing dynamics follows hierarchical spatial gradients throughout human cerebral cortex. These intrinsic timescale gradients give rise to systematic frequency differences among large-scale cortical networks and predict individual-specific features of functional connectivity. Whole-brain coverage permitted us to further investigate the large-scale organization of subcortical dynamics. We show that cortical timescale gradients are topographically mirrored in striatum, thalamus, and cerebellum. Finally, timescales in the hippocampus followed a posterior-to-anterior gradient, corresponding to the longitudinal axis of increasing representational scale. Thus, hierarchical dynamics emerge as a global organizing principle of mammalian brains."
+},
+"zilio2021intrinsic": {
+"id": "https://openalex.org/W3099900825",
+"doi": "https://doi.org/10.1016/j.neuroimage.2020.117579",
+"title": "Are intrinsic neural timescales related to sensory processing? Evidence from abnormal behavioral states",
+"publication_year": 2020,
+"publication_date": "2020-11-20",
+"type": "article",
+"biblio": {
+"volume": "226",
+"issue": null,
+"first_page": "117579",
+"last_page": "117579"
+},
+"is_retracted": false,
+"cited_by_count": 114,
+"authors": [
+"Federico Zilio",
+"Javier Gomez-Pilar",
+"Shumei Cao",
+"Jun Zhang",
+"Di Zang",
+"Zengxin Qi",
+"Jiaxing Tan",
+"Tanigawa Hiromi",
+"Xuehai Wu",
+"Stuart Fogel",
+"Zirui Huang",
+"Matthias R. Hohmann",
+"Tatiana Fomina",
+"Matthis Synofzik",
+"Moritz Grosse-Wentrup",
+"Adrian M. Owen",
+"Georg Northoff"
+],
+"venue": "NeuroImage",
+"abstract": "Abstract The brain exhibits a complex temporal structure which translates into a hierarchy of distinct neural timescales. An open question is how these intrinsic timescales are related to sensory or motor information processing and whether these dynamics have common patterns in different behavioural states. We address these questions by investigating the brain\u2019s intrinsic timescales in healthy controls, motor (amyotrophic lateral sclerosis, locked-in syndrome), sensory (anaesthesia, unresponsive wakefulness syndrome), and progressive reduction of sensory processing (from awake states over N1, N2, N3). We employed a combination of measures from EEG resting-state data: auto-correlation window (ACW), power spectral density (PSD), and power-law exponent (PLE). Prolonged neural timescales accompanied by a shift towards slower frequencies were observed in the conditions with sensory deficits, but not in conditions with motor deficits. Our results establish that the spontaneous activity\u2019s intrinsic neural timescale is related to specifically sensory rather than motor information processing in the healthy brain. Highlights EEG resting-state shows a hierarchy of intrinsic neural timescales. Sensory deficits as in disorders of consciousness lead to prolonged intrinsic neuraltimescales. Clinical conditions with motor deficits do not show changes in intrinsic neural timescales.20 Graphical Abstract"
+},
+"wolff2022intrinsic": {
+"id": "https://openalex.org/W4206411254",
+"doi": "https://doi.org/10.1016/j.tics.2021.11.007",
+"title": "Intrinsic neural timescales: temporal integration and segregation",
+"publication_year": 2022,
+"publication_date": "2022-01-03",
+"type": "review",
+"biblio": {
+"volume": "26",
+"issue": "2",
+"first_page": "159",
+"last_page": "173"
+},
+"is_retracted": false,
+"cited_by_count": 249,
+"authors": [
+"Annemarie Wolff",
+"Nareg Berberian",
+"Mehrshad Golesorkhi",
+"Javier Gomez-Pilar",
+"Federico Zilio",
+"Georg Northoff"
+],
+"venue": "Trends in Cognitive Sciences",
+"abstract": ""
+},
+"shinn2023functional": {
+"id": "https://openalex.org/W4366824339",
+"doi": "https://doi.org/10.1038/s41593-023-01299-3",
+"title": "Functional brain networks reflect spatial and temporal autocorrelation",
+"publication_year": 2023,
+"publication_date": "2023-04-24",
+"type": "article",
+"biblio": {
+"volume": "26",
+"issue": "5",
+"first_page": "867",
+"last_page": "878"
+},
+"is_retracted": false,
+"cited_by_count": 113,
+"authors": [
+"Maxwell Shinn",
+"Amber Hu",
+"Laurel Turner",
+"Stephanie Noble",
+"Katrin H. Preller",
+"Jie Lisa Ji",
+"Flora Moujaes",
+"Sophie Achard",
+"Dustin Scheinost",
+"R. Todd Constable",
+"John H. Krystal",
+"Franz X. Vollenweider",
+"Daeyeol Lee",
+"Alan Anticevic",
+"Edward T. Bullmore",
+"John D. Murray"
+],
+"venue": "Nature Neuroscience",
+"abstract": ""
+},
+"rudelt2021embedding": {
+"id": "https://openalex.org/W3165653078",
+"doi": "https://doi.org/10.1371/journal.pcbi.1008927",
+"title": "Embedding optimization reveals long-lasting history dependence in neural spiking activity",
+"publication_year": 2021,
+"publication_date": "2021-06-01",
+"type": "article",
+"biblio": {
+"volume": "17",
+"issue": "6",
+"first_page": "e1008927",
+"last_page": "e1008927"
+},
+"is_retracted": false,
+"cited_by_count": 10,
+"authors": [
+"Lucas Rudelt",
+"Daniel Gonz\u00e1lez Marx",
+"Michael Wibral",
+"Viola Priesemann"
+],
+"venue": "PLoS Computational Biology",
+"abstract": "Abstract Information processing can leave distinct footprints on the statistics of neural spiking. For example, efficient coding minimizes the statistical dependencies on the spiking history, while temporal integration of information may require the maintenance of information over different timescales. To investigate these footprints, we developed a novel approach to quantify history dependence within the spiking of a single neuron, using the mutual information between the entire past and current spiking. This measure captures how much past information is necessary to predict current spiking. In contrast, classical time-lagged measures of temporal dependence like the autocorrelation capture how long\u2014potentially redundant\u2014past information can still be read out. Strikingly, we find for model neurons that our method disentangles the strength and timescale of history dependence, whereas the two are mixed in classical approaches. When applying the method to experimental data, which are necessarily of limited size, a reliable estimation of mutual information is only possible for a coarse temporal binning of past spiking, a so called past embedding. To still account for the vastly different spiking statistics and potentially long history dependence of living neurons, we developed an embedding-optimization approach that does not only vary the number and size, but also an exponential stretching of past bins. For extra-cellular spike recordings, we found that the strength and timescale of history dependence indeed can vary independently across experimental preparations. While hippocampus indicated strong and long history dependence, in visual cortex it was weak and short, while in vitro the history dependence was strong but short. This work enables an information theoretic characterization of history dependence in recorded spike trains, which captures a footprint of information processing that is beyond time-lagged measures of temporal dependence. To facilitate the application of the method, we provide practical guidelines and a toolbox. Author summary Even with exciting advances in recording techniques of neural spiking activity, experiments only provide a comparably short glimpse into the activity of only a tiny subset of all neurons. How can we learn from these experiments about the organization of information processing in the brain? To that end, we exploit that different properties of information processing leave distinct footprints on the firing statistics of individual spiking neurons. In our work, we focus on a particular statistical footprint: How much does a single neuron\u2019s spiking depend on its own preceding activity, which we call history dependence. By quantifying history dependence in neural spike recordings, one can, in turn, infer some of the properties of information processing. Because recording lengths are limited in practice, a direct estimation of history dependence from experiments is challenging. The embedding optimization approach that we present in this paper aims at extracting a maximum of history dependence within the limits set by a reliable estimation. The approach is highly adaptive and thereby enables a meaningful comparison of history dependence between neurons with vastly different spiking statistics, which we exemplify on a diversity of spike recordings. In conjunction with recent, highly parallel spike recording techniques, the approach could yield valuable insights on how hierarchical processing is organized in the brain."
+},
+"lempel1976complexity": {
+"id": "https://openalex.org/W2077770566",
+"doi": "https://doi.org/10.1109/tit.1976.1055501",
+"title": "On the Complexity of Finite Sequences",
+"publication_year": 1976,
+"publication_date": "1976-01-01",
+"type": "article",
+"biblio": {
+"volume": "22",
+"issue": "1",
+"first_page": "75",
+"last_page": "81"
+},
+"is_retracted": false,
+"cited_by_count": 2791,
+"authors": [
+"A. Lempel",
+"J. Ziv"
+],
+"venue": "IEEE Transactions on Information Theory",
+"abstract": "A new approach to the problem of evaluating the complexity (\"randomness\") of finite sequences is presented. The proposed complexity measure is related to the number of steps in a self-delimiting production process by which a given sequence is presumed to be generated. It is further related to the number of distinct substrings and the rate of their occurrence along the sequence. The derived properties of the proposed measure are discussed and motivated in conjunction with other well-established complexity criteria."
+},
+"ziv1978compression": {
+"id": "https://openalex.org/W2122962290",
+"doi": "https://doi.org/10.1109/tit.1978.1055934",
+"title": "Compression of individual sequences via variable-rate coding",
+"publication_year": 1978,
+"publication_date": "1978-09-01",
+"type": "article",
+"biblio": {
+"volume": "24",
+"issue": "5",
+"first_page": "530",
+"last_page": "536"
+},
+"is_retracted": false,
+"cited_by_count": 3457,
+"authors": [
+"J. Ziv",
+"A. Lempel"
+],
+"venue": "IEEE Transactions on Information Theory",
+"abstract": "Compressibility of individual sequences by the class of generalized finite-state information-lossless encoders is investigated. These encoders can operate in a variable-rate mode as well as a fixed-rate one, and they allow for any finite-state scheme of variable-length-to-variable-length coding. For every individual infinite sequencexa quantity\\rho(x)is defined, called the compressibility ofx, which is shown to be the asymptotically attainable lower bound on the compression ratio that can be achieved forxby any finite-state encoder. This is demonstrated by means of a constructive coding theorem and its converse that, apart from their asymptotic significance, also provide useful performance criteria for finite and practical data-compression tasks. The proposed concept of compressibility is also shown to play a role analogous to that of entropy in classical information theory where one deals with probabilistic ensembles of sequences rather than with individual sequences. While the definition of\\rho(x)allows a different machine for each different sequence to be compressed, the constructive coding theorem leads to a universal algorithm that is asymptotically optimal for all sequences."
+},
+"kaspar1987easily": {
+"id": "https://openalex.org/W2000832731",
+"doi": "https://doi.org/10.1103/physreva.36.842",
+"title": "Easily calculable measure for the complexity of spatiotemporal patterns",
+"publication_year": 1987,
+"publication_date": "1987-07-01",
+"type": "article",
+"biblio": {
+"volume": "36",
+"issue": "2",
+"first_page": "842",
+"last_page": "848"
+},
+"is_retracted": false,
+"cited_by_count": 511,
+"authors": [
+"F. Kaspar",
+"H. G. Schuster"
+],
+"venue": "Physical Review A",
+"abstract": "We demonstrate by means of several examples that an easily calculable measure of algorithmic complexity c which has been introduced by Lempel and Ziv [IEEE Trans. Inf. Theory IT-22, 25 (1976)] is extremely useful for characterizing spatiotemporal patterns in high-dimensionality nonlinear systems. It is shown that, for time series, c can be a finer measure for order than the Liapunov exponent. We find that, for simple cellular automata, pattern formation can be clearly separated from a mere reduction of the source entropy and different types of automata can be distinguished. For a chain of coupled logistic maps, c signals pattern formation which cannot be seen in the spatial correlation function alone."
+},
+"amigo2004estimating": {
+"id": "https://openalex.org/W2116393125",
+"doi": "https://doi.org/10.1162/089976604322860677",
+"title": "Estimating the Entropy Rate of Spike Trains via Lempel-Ziv Complexity",
+"publication_year": 2004,
+"publication_date": "2004-03-02",
+"type": "article",
+"biblio": {
+"volume": "16",
+"issue": "4",
+"first_page": "717",
+"last_page": "736"
+},
+"is_retracted": false,
+"cited_by_count": 166,
+"authors": [
+"Jos\u00e9 M. Amig\u00f3",
+"Janusz Szczepa\u0144ski",
+"Elek Wajnryb",
+"Maria V. Sanchez-Vives"
+],
+"venue": "Neural Computation",
+"abstract": "Normalized Lempel-Ziv complexity, which measures the generation rate of new patterns along a digital sequence, is closely related to such important source properties as entropy and compression ratio, but, in contrast to these, it is a property of individual sequences. In this article, we propose to exploit this concept to estimate (or, at least, to bound from below) the entropy of neural discharges (spike trains). The main advantages of this method include fast convergence of the estimator (as supported by numerical simulation) and the fact that there is no need to know the probability law of the process generating the signal. Furthermore, we present numerical and experimental comparisons of the new method against the standard method based on word frequencies, providing evidence that this new approach is an alternative entropy estimator for binned spike trains."
+},
+"aboy2006interpretation": {
+"id": "https://openalex.org/W2123054080",
+"doi": "https://doi.org/10.1109/tbme.2006.883696",
+"title": "Interpretation of the Lempel-Ziv Complexity Measure in the Context of Biomedical Signal Analysis",
+"publication_year": 2006,
+"publication_date": "2006-10-18",
+"type": "article",
+"biblio": {
+"volume": "53",
+"issue": "11",
+"first_page": "2282",
+"last_page": "2288"
+},
+"is_retracted": false,
+"cited_by_count": 413,
+"authors": [
+"M. Aboy",
+"R. Hornero",
+"D. Abasolo",
+"D. Alvarez"
+],
+"venue": "IEEE Transactions on Biomedical Engineering",
+"abstract": "Lempel-Ziv complexity (LZ) and derived LZ algorithms have been extensively used to solve information theoretic problems such as coding and lossless data compression. In recent years, LZ has been widely used in biomedical applications to estimate the complexity of discrete-time signals. Despite its popularity as a complexity measure for biosignal analysis, the question of LZ interpretability and its relationship to other signal parameters and to other metrics has not been previously addressed. We have carried out an investigation aimed at gaining a better understanding of the LZ complexity itself, especially regarding its interpretability as a biomedical signal analysis technique. Our results indicate that LZ is particularly useful as a scalar metric to estimate the bandwidth of random processes and the harmonic variability in quasi-periodic signals."
+},
+"schartner2015complexity": {
+"id": "https://openalex.org/W1957794009",
+"doi": "https://doi.org/10.1371/journal.pone.0133532",
+"title": "Complexity of Multi-Dimensional Spontaneous EEG Decreases during Propofol Induced General Anaesthesia",
+"publication_year": 2015,
+"publication_date": "2015-08-07",
+"type": "article",
+"biblio": {
+"volume": "10",
+"issue": "8",
+"first_page": "e0133532",
+"last_page": "e0133532"
+},
+"is_retracted": false,
+"cited_by_count": 298,
+"authors": [
+"Michael Schartner",
+"Anil Seth",
+"Quentin Noirhomme",
+"Melanie Boly",
+"Marie-Aurelie Bruno",
+"Steven Laureys",
+"Adam Barrett"
+],
+"venue": "PLoS ONE",
+"abstract": "Emerging neural theories of consciousness suggest a correlation between a specific type of neural dynamical complexity and the level of consciousness: When awake and aware, causal interactions between brain regions are both integrated (all regions are to a certain extent connected) and differentiated (there is inhomogeneity and variety in the interactions). In support of this, recent work by Casali et al (2013) has shown that Lempel-Ziv complexity correlates strongly with conscious level, when computed on the EEG response to transcranial magnetic stimulation. Here we investigated complexity of spontaneous high-density EEG data during propofol-induced general anaesthesia. We consider three distinct measures: (i) Lempel-Ziv complexity, which is derived from how compressible the data are; (ii) amplitude coalition entropy, which measures the variability in the constitution of the set of active channels; and (iii) the novel synchrony coalition entropy (SCE), which measures the variability in the constitution of the set of synchronous channels. After some simulations on Kuramoto oscillator models which demonstrate that these measures capture distinct 'flavours' of complexity, we show that there is a robustly measurable decrease in the complexity of spontaneous EEG during general anaesthesia."
+},
+"schartner2017global": {
+"id": "https://openalex.org/W2581533121",
+"doi": "https://doi.org/10.1093/nc/niw022",
+"title": "Global and local complexity of intracranial EEG decreases during NREM sleep",
+"publication_year": 2017,
+"publication_date": "2017-01-27",
+"type": "article",
+"biblio": {
+"volume": "2017",
+"issue": "1",
+"first_page": "niw022",
+"last_page": "niw022"
+},
+"is_retracted": false,
+"cited_by_count": 136,
+"authors": [
+"Michael M. Schartner",
+"Andrea Pigorini",
+"Steve A. Gibbs",
+"Gabriele Arnulfo",
+"Simone Sarasso",
+"Lionel Barnett",
+"Lino Nobili",
+"Marcello Massimini",
+"Anil K. Seth",
+"Adam B. Barrett"
+],
+"venue": "Neuroscience of Consciousness",
+"abstract": "Key to understanding the neuronal basis of consciousness is the characterization of the neural signatures of changes in level of consciousness during sleep. Here we analysed three measures of dynamical complexity on spontaneous depth electrode recordings from 10 epilepsy patients during wakeful rest (WR) and different stages of sleep: (i) Lempel-Ziv complexity, which is derived from how compressible the data are; (ii) amplitude coalition entropy, which measures the variability over time of the set of channels active above a threshold; (iii) synchrony coalition entropy, which measures the variability over time of the set of synchronous channels. When computed across sets of channels that are broadly distributed across multiple brain regions, all three measures decreased substantially in all participants during early-night non-rapid eye movement (NREM) sleep. This decrease was partially reversed during late-night NREM sleep, while the measures scored similar to WR during rapid eye movement (REM) sleep. This global pattern was in almost all cases mirrored at the local level by groups of channels located in a single region. In testing for differences between regions, we found elevated signal complexity in the frontal lobe. These differences could not be attributed solely to changes in spectral power between conditions. Our results provide further evidence that the level of consciousness correlates with neural dynamical complexity."
+},
+"casali2013theoretically": {
+"id": "https://openalex.org/W2102204212",
+"doi": "https://doi.org/10.1126/scitranslmed.3006294",
+"title": "A Theoretically Based Index of Consciousness Independent of Sensory Processing and Behavior",
+"publication_year": 2013,
+"publication_date": "2013-08-14",
+"type": "article",
+"biblio": {
+"volume": "5",
+"issue": "198",
+"first_page": "198ra105",
+"last_page": "198ra105"
+},
+"is_retracted": false,
+"cited_by_count": 1293,
+"authors": [
+"Adenauer G. Casali",
+"Olivia Gosseries",
+"Mario Rosanova",
+"M\u00e9lanie Boly",
+"Simone Sarasso",
+"Karina R. Casali",
+"Silvia Casarotto",
+"Marie-Aur\u00e9lie Bruno",
+"Steven Laureys",
+"Giulio Tononi",
+"Marcello Massimini"
+],
+"venue": "Science Translational Medicine",
+"abstract": "One challenging aspect of the clinical assessment of brain-injured, unresponsive patients is the lack of an objective measure of consciousness that is independent of the subject's ability to interact with the external environment. Theoretical considerations suggest that consciousness depends on the brain's ability to support complex activity patterns that are, at once, distributed among interacting cortical areas (integrated) and differentiated in space and time (information-rich). We introduce and test a theory-driven index of the level of consciousness called the perturbational complexity index (PCI). PCI is calculated by (i) perturbing the cortex with transcranial magnetic stimulation (TMS) to engage distributed interactions in the brain (integration) and (ii) compressing the spatiotemporal pattern of these electrocortical responses to measure their algorithmic complexity (information). We test PCI on a large data set of TMS-evoked potentials recorded in healthy subjects during wakefulness, dreaming, nonrapid eye movement sleep, and different levels of sedation induced by anesthetic agents (midazolam, xenon, and propofol), as well as in patients who had emerged from coma (vegetative state, minimally conscious state, and locked-in syndrome). PCI reliably discriminated the level of consciousness in single individuals during wakefulness, sleep, and anesthesia, as well as in patients who had emerged from coma and recovered a minimal level of consciousness. PCI can potentially be used for objective determination of the level of consciousness at the bedside."
+},
+"mediano2021decomposing": {
+"id": "https://openalex.org/W3087085652",
+"doi": "https://doi.org/10.1103/physrevlett.127.124101",
+"title": "Decomposing Spectral and Phasic Differences in Nonlinear Features between Datasets",
+"publication_year": 2021,
+"publication_date": "2021-09-17",
+"type": "article",
+"biblio": {
+"volume": "127",
+"issue": "12",
+"first_page": "124101",
+"last_page": "124101"
+},
+"is_retracted": false,
+"cited_by_count": 21,
+"authors": [
+"Pedro A.\u2009M. Mediano",
+"Fernando E. Rosas",
+"Adam B. Barrett",
+"Daniel Bor"
+],
+"venue": "Physical Review Letters",
+"abstract": "When employing nonlinear methods to characterize complex systems, it is important to determine to what extent they are capturing genuine nonlinear phenomena that could not be assessed by simpler spectral methods. Specifically, we are concerned with the problem of quantifying spectral and phasic effects on an observed difference in a nonlinear feature between two systems (or two states of the same system). Here we derive, from a sequence of null models, a decomposition of the difference in an observable into spectral, phasic, and spectrum-phase interaction components. Our approach makes no assumptions about the structure of the data and adds nuance to a wide range of time series analyses."
+},
+"mediano2023spectrally": {
+"id": "https://openalex.org/W4386646755",
+"doi": "https://doi.org/10.7554/elife.88683",
+"title": "Spectrally and temporally resolved estimation of neural signal diversity",
+"publication_year": 2023,
+"publication_date": "2023-09-12",
+"type": "preprint",
+"biblio": {
+"volume": null,
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 11,
+"authors": [
+"Pedro A.M. Mediano",
+"Fernando E. Rosas",
+"Andrea I. Luppi",
+"Valdas Noreika",
+"Anil K. Seth",
+"Robin L. Carhart-Harris",
+"Lionel Barnett",
+"Daniel Bor"
+],
+"venue": null,
+"abstract": "Abstract Quantifying the complexity of neural activity has provided fundamental insights into cognition, consciousness, and clinical conditions. However, the most widely used approach to estimate the complexity of neural dynamics, Lempel-Ziv complexity (LZ), has fundamental limitations that substantially restrict its domain of applicability. In this article we leverage the information-theoretic foundations of LZ to overcome these limitations by introducing a complexity estimator based on state-space models \u2014which we dub Complexity via State-space Entropy Rate (CSER). While having a performance equivalent to LZ in discriminating states of consciousness, CSER boasts two crucial advantages: 1) CSER offers a principled decomposition into spectral components, which allows us to rigorously investigate the relationship between complexity and spectral power; and 2) CSER provides a temporal resolution two orders of magnitude better than LZ, which allows complexity analyses of e.g. event-locked neural signals. As a proof of principle, we use MEG, EEG and ECoG datasets of humans and monkeys to show that CSER identifies the gamma band as the main driver of complexity changes across states of consciousness; and reveals early entropy increases that precede the standard ERP in an auditory mismatch negativity paradigm by approximately 20ms. Overall, by overcoming the main limitations of LZ and substantially extending its range of applicability, CSER opens the door to novel investigations on the fine-grained spectral and temporal structure of the signal complexity associated with cognitive processes and conscious states."
+},
+"medel2023complexity": {
+"id": "https://openalex.org/W4389480652",
+"doi": "https://doi.org/10.1038/s41598-023-47316-0",
+"title": "Complexity and 1/f slope jointly reflect brain states",
+"publication_year": 2023,
+"publication_date": "2023-12-07",
+"type": "article",
+"biblio": {
+"volume": "13",
+"issue": "1",
+"first_page": "21700",
+"last_page": "21700"
+},
+"is_retracted": false,
+"cited_by_count": 91,
+"authors": [
+"Vicente Medel",
+"Mart\u00edn Irani",
+"Nicol\u00e1s Crossley",
+"Tom\u00e1s Ossand\u00f3n",
+"Gonzalo Boncompte"
+],
+"venue": "Scientific Reports",
+"abstract": "Characterization of brain states is essential for understanding its functioning in the absence of external stimuli. Brain states differ on their balance between excitation and inhibition, and on the diversity of their activity patterns. These can be respectively indexed by 1/f slope and Lempel-Ziv complexity (LZc). However, whether and how these two brain state properties relate remain elusive. Here we analyzed the relation between 1/f slope and LZc with two in-silico approaches and in both rat EEG and monkey ECoG data. We contrasted resting state with propofol anesthesia, which directly modulates the excitation-inhibition balance. We found convergent results among simulated and empirical data, showing a strong, inverse and non trivial monotonic relation between 1/f slope and complexity, consistent at both ECoG and EEG scales. We hypothesize that differentially entropic regimes could underlie the link between the excitation-inhibition balance and the vastness of the repertoire of brain systems."
+},
+"hohn2024spectral": {
+"id": "https://openalex.org/W4392696374",
+"doi": "https://doi.org/10.1523/eneuro.0259-23.2024",
+"title": "Spectral Slope and Lempel\u2013Ziv Complexity as Robust Markers of Brain States during Sleep and Wakefulness",
+"publication_year": 2024,
+"publication_date": "2024-03-01",
+"type": "article",
+"biblio": {
+"volume": "11",
+"issue": "3",
+"first_page": "ENEURO.0259",
+"last_page": "23.2024"
+},
+"is_retracted": false,
+"cited_by_count": 76,
+"authors": [
+"Christopher H\u00f6hn",
+"Michael A. Hahn",
+"Janna D. Lendner",
+"Kerstin Hoedlmoser"
+],
+"venue": "eNeuro",
+"abstract": "Nonoscillatory measures of brain activity such as the spectral slope and Lempel-Ziv complexity are affected by many neurological disorders and modulated by sleep. A multitude of frequency ranges, particularly a broadband (encompassing the full spectrum) and a narrowband approach, have been used especially for estimating the spectral slope. However, the effects of choosing different frequency ranges have not yet been explored in detail. Here, we evaluated the impact of sleep stage and task engagement (resting, attention, and memory) on slope and complexity in a narrowband (30-45 Hz) and broadband (1-45 Hz) frequency range in 28 healthy male human subjects (21.54 \u00b1 1.90 years) using a within-subject design over 2 weeks with three recording nights and days per subject. We strived to determine how different brain states and frequency ranges affect slope and complexity and how the two measures perform in comparison. In the broadband range, the slope steepened, and complexity decreased continuously from wakefulness to N3 sleep. REM sleep, however, was best discriminated by the narrowband slope. Importantly, slope and complexity also differed between tasks during wakefulness. While narrowband complexity decreased with task engagement, the slope flattened in both frequency ranges. Interestingly, only the narrowband slope was positively correlated with task performance. Our results show that slope and complexity are sensitive indices of brain state variations during wakefulness and sleep. However, the spectral slope yields more information and could be used for a greater variety of research questions than Lempel-Ziv complexity, especially when a narrowband frequency range is used."
+},
+"he2014scale": {
+"id": "https://openalex.org/W2128144507",
+"doi": "https://doi.org/10.1016/j.tics.2014.04.003",
+"title": "Scale-free brain activity: past, present, and future",
+"publication_year": 2014,
+"publication_date": "2014-04-28",
+"type": "review",
+"biblio": {
+"volume": "18",
+"issue": "9",
+"first_page": "480",
+"last_page": "487"
+},
+"is_retracted": false,
+"cited_by_count": 827,
+"authors": [
+"Biyu J. He"
+],
+"venue": "Trends in Cognitive Sciences",
+"abstract": ""
+},
+"gao2017inferring": {
+"id": "https://openalex.org/W2949606941",
+"doi": "https://doi.org/10.1016/j.neuroimage.2017.06.078",
+"title": "Inferring synaptic excitation/inhibition balance from field potentials",
+"publication_year": 2017,
+"publication_date": "2017-07-01",
+"type": "article",
+"biblio": {
+"volume": "158",
+"issue": null,
+"first_page": "70",
+"last_page": "78"
+},
+"is_retracted": false,
+"cited_by_count": 1069,
+"authors": [
+"Richard Gao",
+"Erik J. Peterson",
+"Bradley Voytek"
+],
+"venue": "NeuroImage",
+"abstract": ""
+},
+"lendner2020electrophysiological": {
+"id": "https://openalex.org/W3045808667",
+"doi": "https://doi.org/10.7554/elife.55092",
+"title": "An electrophysiological marker of arousal level in humans",
+"publication_year": 2020,
+"publication_date": "2020-07-28",
+"type": "article",
+"biblio": {
+"volume": "9",
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 425,
+"authors": [
+"Janna D. Lendner",
+"Randolph F. Helfrich",
+"Bryce A. Mander",
+"Luis Romundstad",
+"Jack J. Lin",
+"Matthew P. Walker",
+"Pal G. Larsson",
+"Robert T. Knight"
+],
+"venue": "eLife",
+"abstract": "Abstract Deep non-rapid eye movement sleep (NREM) \u2013 also called slow wave sleep (SWS) \u2013 and general anesthesia are prominent states of reduced arousal linked to the occurrence of slow oscillations in the electroencephalogram (EEG). Rapid eye movement (REM) sleep, however, is also associated with a diminished arousal level, but is characterized by a desynchronized, \u2018wake-like\u2019 EEG. This observation challenges the notion of oscillations as the main physiological mediator of reduced arousal. Using intracranial and surface EEG recordings in four independent data sets, we establish the 1/f spectral slope as an electrophysiological marker that accurately delineates wakefulness from anesthesia, SWS and REM sleep. The spectral slope reflects the non-oscillatory, scale-free measure of neural activity and has been proposed to index the local balance between excitation and inhibition. Taken together, these findings reconcile the long-standing paradox of reduced arousal in both REM and NREM sleep and provide a common unifying physiological principle \u2014 a shift in local Excitation/ Inhibition balance \u2014 to explain states of reduced arousal such as sleep and anesthesia in humans. Significance Statement The clinical assessment of arousal levels in humans depends on subjective measures such as responsiveness to verbal commands. While non-rapid eye movement (NREM) sleep and general anesthesia share some electrophysiological markers, rapid eye movement sleep (REM) is characterized by a \u2018wake-like\u2019 electroencephalogram. Here, we demonstrate that non-oscillatory, scale-free electrical brain activity \u2014 recorded from both scalp electroencephalogram and intracranial recordings in humans \u2014 reliably tracks arousal levels during both NREM and REM sleep as well as under general anesthesia with propofol. Our findings suggest that non-oscillatory brain activity can be used effectively to monitor vigilance states."
+},
+"colombo2019spectral": {
+"id": "https://openalex.org/W2909200296",
+"doi": "https://doi.org/10.1016/j.neuroimage.2019.01.024",
+"title": "The spectral exponent of the resting EEG indexes the presence of consciousness during unresponsiveness induced by propofol, xenon, and ketamine",
+"publication_year": 2019,
+"publication_date": "2019-01-11",
+"type": "article",
+"biblio": {
+"volume": "189",
+"issue": null,
+"first_page": "631",
+"last_page": "644"
+},
+"is_retracted": false,
+"cited_by_count": 348,
+"authors": [
+"Michele Angelo Colombo",
+"Martino Napolitani",
+"Melanie Boly",
+"Olivia Gosseries",
+"Silvia Casarotto",
+"Mario Rosanova",
+"Jean-Francois Brichant",
+"Pierre Boveroux",
+"Steffen Rex",
+"Steven Laureys",
+"Marcello Massimini",
+"Arturo Chieregato",
+"Simone Sarasso"
+],
+"venue": "NeuroImage",
+"abstract": "Despite the absence of responsiveness during anesthesia, conscious experience may persist. However, reliable, easily acquirable and interpretable neurophysiological markers of the presence of consciousness in unresponsive states are still missing. A promising marker is based on the decay-rate of the power spectral density (PSD) of the resting EEG. We acquired resting electroencephalogram (EEG) in three groups of healthy participants (n = 5 each), before and during anesthesia induced by either xenon, propofol or ketamine. Dosage of each anesthetic agent was tailored to yield unresponsiveness (Ramsay score = 6). Delayed subjective reports assessed whether conscious experience was present ('Conscious report') or absent/inaccessible to recall ('No Report'). We estimated the decay of the PSD of the resting EEG-after removing oscillatory peaks-via the spectral exponent \u03b2, for a broad band (1-40 Hz) and narrower sub-bands (1-20 Hz, 20-40 Hz). Within-subject anesthetic changes in \u03b2 were assessed. Furthermore, based on \u03b2, 'Conscious report' states were discriminated against 'no report' states. Finally, we evaluated the correlation of the resting spectral exponent with a recently proposed index of consciousness, the Perturbational Complexity Index (PCI), derived from a previous TMS-EEG study. The spectral exponent of the resting EEG discriminated states in which consciousness was present (wakefulness, ketamine) from states where consciousness was reduced or abolished (xenon, propofol). Loss of consciousness substantially decreased the (negative) broad-band spectral exponent in each subject undergoing xenon or propofol anesthesia-indexing an overall steeper PSD decay. Conversely, ketamine displayed an overall PSD decay similar to that of wakefulness-consistent with the preservation of consciousness-yet it showed a flattening of the decay in the high-frequencies (20-40 Hz)-consistent with its specific mechanism of action. The spectral exponent was highly correlated to PCI, corroborating its interpretation as a marker of the presence of consciousness. A steeper PSD of the resting EEG reliably indexed unconsciousness in anesthesia, beyond sheer unresponsiveness."
+},
+"miskovic2019changes": {
+"id": "https://openalex.org/W2893791175",
+"doi": "https://doi.org/10.1002/hbm.24393",
+"title": "Changes in EEG multiscale entropy and power\u2010law frequency scaling during the human sleep cycle",
+"publication_year": 2018,
+"publication_date": "2018-09-26",
+"type": "article",
+"biblio": {
+"volume": "40",
+"issue": "2",
+"first_page": "538",
+"last_page": "551"
+},
+"is_retracted": false,
+"cited_by_count": 185,
+"authors": [
+"Vladimir Miskovic",
+"Kevin J. MacDonald",
+"L. Jack Rhodes",
+"Kimberly A. Cote"
+],
+"venue": "Human Brain Mapping",
+"abstract": "We explored changes in multiscale brain signal complexity and power-law scaling exponents of electroencephalogram (EEG) frequency spectra across several distinct global states of consciousness induced in the natural physiological context of the human sleep cycle. We specifically aimed to link EEG complexity to a statistically unified representation of the neural power spectrum. Further, by utilizing surrogate-based tests of nonlinearity we also examined whether any of the sleep stage-dependent changes in entropy were separable from the linear stochastic effects contained in the power spectrum. Our results indicate that changes of brain signal entropy throughout the sleep cycle are strongly time-scale dependent. Slow wave sleep was characterized by reduced entropy at short time scales and increased entropy at long time scales. Temporal signal complexity (at short time scales) and the slope of EEG power spectra appear, to a large extent, to capture a common phenomenon of neuronal noise, putatively reflecting cortical balance between excitation and inhibition. Nonlinear dynamical properties of brain signals accounted for a smaller portion of entropy changes, especially in stage 2 sleep."
+},
+"kozhemiako2022sources": {
+"id": "https://openalex.org/W4296344449",
+"doi": "https://doi.org/10.1523/eneuro.0094-22.2022",
+"title": "Sources of Variation in the Spectral Slope of the Sleep EEG",
+"publication_year": 2022,
+"publication_date": "2022-09-01",
+"type": "article",
+"biblio": {
+"volume": "9",
+"issue": "5",
+"first_page": "ENEURO.0094",
+"last_page": "22.2022"
+},
+"is_retracted": false,
+"cited_by_count": 47,
+"authors": [
+"N Kozhemiako",
+"D Mylonas",
+"JQ Pan",
+"MJ Prerau",
+"S Redline",
+"SM Purcell"
+],
+"venue": "eNeuro",
+"abstract": "Abstract Building on previous work linking changes in the electroencephalogram (EEG) spectral slope to arousal level, Lendner et al. (2021) reported that wake, non rapid eye movement (NREM) sleep and rapid eye movement (REM) sleep exhibit progressively steeper 30-45 Hz slopes, interpreted in terms of increasing cortical inhibition. Here we sought to replicate Lendner et al.\u2019s scalp EEG findings (based on 20 individuals) in a larger sample of 11,630 individuals from multiple cohorts in the National Sleep Research Resource (NSRR). In a final analytic sample of N = 10,255 distinct recordings, there was unambiguous statistical support for the hypothesis that, within individuals, the mean spectral slope grows steeper going from wake to NREM to REM sleep. We found that the choice of mastoid referencing scheme modulated the extent to which electromyogenic or electrocardiographic artifacts were likely to bias 30-45 Hz slope estimates, as well as other sources of technical, device-specific bias. Nonetheless, within individuals, slope estimates were relatively stable over time. Both cross-sectionally and longitudinal, slopes tended to become shallower with increasing age, particularly for REM sleep; males tended to show flatter slopes than females across all states. Although conceptually distinct, spectral slope did not predict sleep state substantially better than other summaries of the high frequency EEG power spectrum (>20 Hz, in this context) including beta band power, however. Finally, to more fully describe sources of variation in the spectral slope and its relationship to other sleep parameters, we quantified state-dependent differences in the variances (both within and between individuals) of spectral slope, power and interhemispheric coherence, as well as their covariances. In contrast to the common conception of the REM EEG as relatively wake-like (i.e. \u2018paradoxical\u2019 sleep), REM and wake were the most divergent states for multiple metrics, with NREM exhibiting intermediate profiles. Under a simplified modelling framework, changes in spectral slope could not, by themselves, fully account for the observed differences between states, if assuming a strict power law model. Although the spectral slope is an appealing, theoretically inspired parameterization of the sleep EEG, here we underscore some practical considerations that should be borne in mind when applying it in diverse datasets. Future work will be needed to fully characterize state-dependent changes in the aperiodic portions of the EEG power spectra, which appear to be consistent with, albeit not fully explained by, changes in the spectral slope."
+},
+"borbely1981sleep": {
+"id": "https://openalex.org/W2082699503",
+"doi": "https://doi.org/10.1016/0013-4694(81)90225-x",
+"title": "Sleep deprivation: Effect on sleep stages and EEG power density in man",
+"publication_year": 1981,
+"publication_date": "1981-05-01",
+"type": "article",
+"biblio": {
+"volume": "51",
+"issue": "5",
+"first_page": "483",
+"last_page": "493"
+},
+"is_retracted": false,
+"cited_by_count": 1028,
+"authors": [
+"Alexander A Borb\u00e9ly",
+"Fritz Baumann",
+"Daniel Brandeis",
+"Inge Strauch",
+"Dietrich Lehmann"
+],
+"venue": "Electroencephalography and Clinical Neurophysiology",
+"abstract": ""
+},
+"steriade1993thalamocortical": {
+"id": "https://openalex.org/W2165892338",
+"doi": "https://doi.org/10.1126/science.8235588",
+"title": "Thalamocortical Oscillations in the Sleeping and Aroused Brain",
+"publication_year": 1993,
+"publication_date": "1993-10-29",
+"type": "review",
+"biblio": {
+"volume": "262",
+"issue": "5134",
+"first_page": "679",
+"last_page": "685"
+},
+"is_retracted": false,
+"cited_by_count": 3620,
+"authors": [
+"Mircea Steriade",
+"David A. McCormick",
+"Terrence J. Sejnowski"
+],
+"venue": "Science",
+"abstract": "Sleep is characterized by synchronized events in billions of synaptically coupled neurons in thalamocortical systems. The activation of a series of neuromodulatory transmitter systems during awakening blocks low-frequency oscillations, induces fast rhythms, and allows the brain to recover full responsiveness. Analysis of cortical and thalamic networks at many levels, from molecules to single neurons to large neuronal assemblies, with a variety of techniques, ranging from intracellular recordings in vivo and in vitro to computer simulations, is beginning to yield insights into the mechanisms of the generation, modulation, and function of brain oscillations."
+},
+"achermann1997low": {
+"id": "https://openalex.org/W2001150734",
+"doi": "https://doi.org/10.1016/s0306-4522(97)00186-3",
+"title": "Low-frequency (<1Hz) oscillations in the human sleep electroencephalogram",
+"publication_year": 1997,
+"publication_date": "1997-08-01",
+"type": "article",
+"biblio": {
+"volume": "81",
+"issue": "1",
+"first_page": "213",
+"last_page": "222"
+},
+"is_retracted": false,
+"cited_by_count": 591,
+"authors": [
+"P Achermann",
+"A.A Borb\u00e9ly"
+],
+"venue": "Neuroscience",
+"abstract": ""
+},
+"prerau2017sleep": {
+"id": "https://openalex.org/W2559819140",
+"doi": "https://doi.org/10.1152/physiol.00062.2015",
+"title": "Sleep Neurophysiological Dynamics Through the Lens of Multitaper Spectral Analysis",
+"publication_year": 2016,
+"publication_date": "2016-12-07",
+"type": "review",
+"biblio": {
+"volume": "32",
+"issue": "1",
+"first_page": "60",
+"last_page": "92"
+},
+"is_retracted": false,
+"cited_by_count": 321,
+"authors": [
+"Michael J. Prerau",
+"Ritchie E. Brown",
+"Matt T. Bianchi",
+"Jeffrey M. Ellenbogen",
+"Patrick L. Purdon"
+],
+"venue": "Physiology",
+"abstract": "During sleep, cortical and subcortical structures within the brain engage in highly structured oscillatory dynamics that can be observed in the electroencephalogram (EEG). The ability to accurately describe changes in sleep state from these oscillations has thus been a major goal of sleep medicine. While numerous studies over the past 50 years have shown sleep to be a continuous, multifocal, dynamic process, long-standing clinical practice categorizes sleep EEG into discrete stages through visual inspection of 30-s epochs. By representing sleep as a coarsely discretized progression of stages, vital neurophysiological information on the dynamic interplay between sleep and arousal is lost. However, by using principled time-frequency spectral analysis methods, the rich dynamics of the sleep EEG are immediately visible-elegantly depicted and quantified at time scales ranging from a full night down to individual microevents. In this paper, we review the neurophysiology of sleep through this lens of dynamic spectral analysis. We begin by reviewing spectral estimation techniques traditionally used in sleep EEG analysis and introduce multitaper spectral analysis, a method that makes EEG spectral estimates clearer and more accurate than traditional approaches. Through the lens of the multitaper spectrogram, we review the oscillations and mechanisms underlying the traditional sleep stages. In doing so, we will demonstrate how multitaper spectral analysis makes the oscillatory structure of traditional sleep states instantaneously visible, closely paralleling the traditional hypnogram, but with a richness of information that suggests novel insights into the neural mechanisms of sleep, as well as novel clinical and research applications."
+},
+"vallat2021open": {
+"id": "https://openalex.org/W3206812283",
+"doi": "https://doi.org/10.7554/elife.70092",
+"title": "An open-source, high-performance tool for automated sleep staging",
+"publication_year": 2021,
+"publication_date": "2021-10-14",
+"type": "article",
+"biblio": {
+"volume": "10",
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 390,
+"authors": [
+"Raphael Vallat",
+"Matthew P. Walker"
+],
+"venue": "eLife",
+"abstract": "The clinical and societal measurement of human sleep has increased exponentially in recent years. However, unlike other fields of medical analysis that have become highly automated, basic and clinical sleep research still relies on human visual scoring. Such human-based evaluations are time-consuming, tedious, and can be prone to subjective bias. Here, we describe a novel algorithm trained and validated on +30,000 hr of polysomnographic sleep recordings across heterogeneous populations around the world. This tool offers high sleep-staging accuracy that matches human scoring accuracy and interscorer agreement no matter the population kind. The software is designed to be especially easy to use, computationally low-demanding, open source, and free. Our hope is that this software facilitates the broad adoption of an industry-standard automated sleep staging software package."
+},
+"fernandez2020sleep": {
+"id": "https://openalex.org/W2994264552",
+"doi": "https://doi.org/10.1152/physrev.00042.2018",
+"title": "Sleep Spindles: Mechanisms and Functions",
+"publication_year": 2019,
+"publication_date": "2019-12-05",
+"type": "review",
+"biblio": {
+"volume": "100",
+"issue": "2",
+"first_page": "805",
+"last_page": "868"
+},
+"is_retracted": false,
+"cited_by_count": 759,
+"authors": [
+"Laura M. J. Fernandez",
+"Anita L\u00fcthi"
+],
+"venue": "Physiological Reviews",
+"abstract": "Sleep spindles are burstlike signals in the electroencephalogram (EEG) of the sleeping mammalian brain and electrical surface correlates of neuronal oscillations in thalamus. As one of the most inheritable sleep EEG signatures, sleep spindles probably reflect the strength and malleability of thalamocortical circuits that underlie individual cognitive profiles. We review the characteristics, organization, regulation, and origins of sleep spindles and their implication in non-rapid-eye-movement sleep (NREMS) and its functions, focusing on human and rodent. Spatially, sleep spindle-related neuronal activity appears on scales ranging from small thalamic circuits to functional cortical areas, and generates a cortical state favoring intracortical plasticity while limiting cortical output. Temporally, sleep spindles are discrete events, part of a continuous power band, and elements grouped on an infraslow time scale over which NREMS alternates between continuity and fragility. We synthesize diverse and seemingly unlinked functions of sleep spindles for sleep architecture, sensory processing, synaptic plasticity, memory formation, and cognitive abilities into a unifying sleep spindle concept, according to which sleep spindles 1) generate neural conditions of large-scale functional connectivity and plasticity that outlast their appearance as discrete EEG events, 2) appear preferentially in thalamic circuits engaged in learning and attention-based experience during wakefulness, and 3) enable a selective reactivation and routing of wake-instated neuronal traces between brain areas such as hippocampus and cortex. Their fine spatiotemporal organization reflects NREMS as a physiological state coordinated over brain and body and may indicate, if not anticipate and ultimately differentiate, pathologies in sleep and neurodevelopmental, -degenerative, and -psychiatric conditions."
+},
+"danker2009interrater": {
+"id": "https://openalex.org/W1963756232",
+"doi": "https://doi.org/10.1111/j.1365-2869.2008.00700.x",
+"title": "Interrater reliability for sleep scoring according to the Rechtschaffen & Kales and the new AASM standard",
+"publication_year": 2009,
+"publication_date": "2009-02-24",
+"type": "article",
+"biblio": {
+"volume": "18",
+"issue": "1",
+"first_page": "74",
+"last_page": "84"
+},
+"is_retracted": false,
+"cited_by_count": 439,
+"authors": [
+"HEIDI DANKER\u2010HOPFE",
+"PETER ANDERER",
+"JOSEF ZEITLHOFER",
+"MARION BOECK",
+"HANS DORN",
+"GEORG GRUBER",
+"ESTHER HELLER",
+"ERNA LORETZ",
+"DORIS MOSER",
+"SILVIA PARAPATICS",
+"BERND SALETU",
+"ANDREA SCHMIDT",
+"GEORG DORFFNER"
+],
+"venue": "Journal of Sleep Research",
+"abstract": "Interrater variability of sleep stage scorings has an essential impact not only on the reading of polysomnographic sleep studies (PSGs) for clinical trials but also on the evaluation of patients' sleep. With the introduction of a new standard for sleep stage scorings (AASM standard) there is a need for studies on interrater reliability (IRR). The SIESTA database resulting from an EU-funded project provides a large number of studies (n = 72; 56 healthy controls and 16 subjects with different sleep disorders, mean age +/- SD: 57.7 +/- 18.7, 34 females) for which scorings according to both standards (AASM and R&K) were done. Differences in IRR were analysed at two levels: (1) based on quantitative sleep parameter by means of intraclass correlations; and (2) based on an epoch-by-epoch comparison by means of Cohen's kappa and Fleiss' kappa. The overall agreement was for the AASM standard 82.0% (Cohen's kappa = 0.76) and for the R&K standard 80.6% (Cohen's kappa = 0.68). Agreements increased from R&K to AASM for all sleep stages, except N2. The results of this study underline that the modification of the scoring rules improve IRR as a result of the integration of occipital, central and frontal leads on the one hand, but decline IRR on the other hand specifically for N2, due to the new rule that cortical arousals with or without concurrent increase in submental electromyogram are critical events for the end of N2."
+},
+"king2013information": {
+"id": "https://openalex.org/W1972724226",
+"doi": "https://doi.org/10.1016/j.cub.2013.07.075",
+"title": "Information Sharing in the Brain Indexes Consciousness in Noncommunicative Patients",
+"publication_year": 2013,
+"publication_date": "2013-09-26",
+"type": "article",
+"biblio": {
+"volume": "23",
+"issue": "19",
+"first_page": "1914",
+"last_page": "1919"
+},
+"is_retracted": false,
+"cited_by_count": 395,
+"authors": [
+"Jean-R\u00e9mi King",
+"Jacobo\u00a0D. Sitt",
+"Fr\u00e9d\u00e9ric Faugeras",
+"Benjamin Rohaut",
+"Imen El\u00a0Karoui",
+"Laurent Cohen",
+"Lionel Naccache",
+"Stanislas Dehaene"
+],
+"venue": "Current Biology",
+"abstract": ""
+},
+"imperatori2021cross": {
+"id": "https://openalex.org/W3109045342",
+"doi": "https://doi.org/10.1093/sleep/zsaa247",
+"title": "Cross-participant prediction of vigilance stages through the combined use of wPLI and wSMI EEG functional connectivity metrics",
+"publication_year": 2020,
+"publication_date": "2020-11-21",
+"type": "article",
+"biblio": {
+"volume": "44",
+"issue": "5",
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 39,
+"authors": [
+"Laura Sophie Imperatori",
+"Jacinthe Cataldi",
+"Monica Betta",
+"Emiliano Ricciardi",
+"Robin A A Ince",
+"Francesca Siclari",
+"Giulio Bernardi"
+],
+"venue": "SLEEP",
+"abstract": "Functional connectivity (FC) metrics describe brain inter-regional interactions and may complement information provided by common power-based analyses. Here, we investigated whether the FC-metrics weighted Phase Lag Index (wPLI) and weighted Symbolic Mutual Information (wSMI) may unveil functional differences across four stages of vigilance-wakefulness (W), NREM-N2, NREM-N3, and REM sleep-with respect to each other and to power-based features. Moreover, we explored their possible contribution in identifying differences between stages characterized by distinct levels of consciousness (REM+W vs. N2+N3) or sensory disconnection (REM vs. W). Overnight sleep and resting-state wakefulness recordings from 24 healthy participants (27 \u00b1 6 years, 13F) were analyzed to extract power and FC-based features in six classical frequency bands. Cross-validated linear discriminant analyses (LDA) were applied to investigate the ability of extracted features to discriminate (1) the four vigilance stages, (2) W+REM vs. N2+N3, and (3) W vs. REM. For the four-way vigilance stages classification, combining features based on power and both connectivity metrics significantly increased accuracy relative to considering only power, wPLI, or wSMI features. Delta-power and connectivity (0.5-4 Hz) represented the most relevant features for all the tested classifications, in line with a possible involvement of slow waves in consciousness and sensory disconnection. Sigma-FC, but not sigma-power (12-16 Hz), was found to strongly contribute to the differentiation between states characterized by higher (W+REM) and lower (N2+N3) probabilities of conscious experiences. Finally, alpha-FC resulted as the most relevant FC-feature for distinguishing among wakefulness and REM sleep and may thus reflect the level of disconnection from the external environment."
+},
+"olofsen2008permutation": {
+"id": "https://openalex.org/W2096209718",
+"doi": "https://doi.org/10.1093/bja/aen290",
+"title": "Permutation entropy of the electroencephalogram: a measure of anaesthetic drug effect",
+"publication_year": 2008,
+"publication_date": "2008-10-13",
+"type": "article",
+"biblio": {
+"volume": "101",
+"issue": "6",
+"first_page": "810",
+"last_page": "821"
+},
+"is_retracted": false,
+"cited_by_count": 364,
+"authors": [
+"E. Olofsen",
+"J.W. Sleigh",
+"A. Dahan"
+],
+"venue": "British Journal of Anaesthesia",
+"abstract": ""
+},
+"bandt2017new": {
+"id": "https://openalex.org/W2609490976",
+"doi": "https://doi.org/10.3390/e19050197",
+"title": "A New Kind of Permutation Entropy Used to Classify Sleep Stages from Invisible EEG Microstructure",
+"publication_year": 2017,
+"publication_date": "2017-04-28",
+"type": "article",
+"biblio": {
+"volume": "19",
+"issue": "5",
+"first_page": "197",
+"last_page": "197"
+},
+"is_retracted": false,
+"cited_by_count": 112,
+"authors": [
+"Christoph Bandt"
+],
+"venue": "Entropy",
+"abstract": "Permutation entropy and order patterns in an EEG signal have been applied by several authors to study sleep, anesthesia, and epileptic absences. Here, we discuss a new version of permutation entropy, which is interpreted as distance to white noise. It has a scale similar to the well-known \u03c7 2 distributions and can be supported by a statistical model. Critical values for significance are provided. Distance to white noise is used as a parameter which measures depth of sleep, where the vigilant awake state of the human EEG is interpreted as \u201calmost white noise\u201d. Classification of sleep stages from EEG data usually relies on delta waves and graphic elements, which can be seen on a macroscale of several seconds. The distance to white noise can anticipate such emerging waves before they become apparent, evaluating invisible tendencies of variations within 40 milliseconds. Data segments of 30 s of high-resolution EEG provide a reliable classification. Application to the diagnosis of sleep disorders is indicated."
+},
+"luppi2024synergistic": {
+"id": "https://openalex.org/W4385256028",
+"doi": "https://doi.org/10.7554/elife.88173.4",
+"title": "A synergistic workspace for human consciousness revealed by Integrated Information Decomposition",
+"publication_year": 2023,
+"publication_date": "2023-07-25",
+"type": "article",
+"biblio": {
+"volume": "12",
+"issue": null,
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 120,
+"authors": [
+"Andrea I. Luppi",
+"Pedro A.M. Mediano",
+"Fernando E. Rosas",
+"Judith Allanson",
+"John D. Pickard",
+"Robin L. Carhart-Harris",
+"Guy B. Williams",
+"Michael M Craig",
+"Paola Finoia",
+"Adrian M. Owen",
+"Lorina Naci",
+"David K. Menon",
+"Daniel Bor",
+"Emmanuel A. Stamatakis"
+],
+"venue": "eLife",
+"abstract": "Abstract A central goal of neuroscience is to understand how the brain orchestrates information from multiple input streams into a unified conscious experience. Here, we address two fundamental questions: how is the human information-processing architecture functionally organised, and how does its organisation support consciousness? We combine network science and a rigorous information-theoretic notion of synergy to delineate a \u201csynergistic global workspace\u201d, comprising gateway regions that gather synergistic information from specialised modules across the brain. This information is then integrated within the workspace and widely distributed via broadcaster regions. Through functional MRI analysis, we show that gateway regions of the synergistic workspace correspond to the brain\u2019s default mode network, whereas broadcasters coincide with the executive control network. Demonstrating the empirical relevance of our proposed architecture for neural information processing, we show that loss of consciousness due to general anaesthesia or disorders of consciousness corresponds to a diminished ability of the synergistic workspace to integrate information, which is restored upon recovery. Thus, loss of consciousness coincides with a breakdown of information integration within the synergistic workspace of the human brain. This work contributes to conceptual and empirical reconciliation between two prominent scientific theories of consciousness, the Global Neuronal Workspace and Integrated Information Theory. Taken together, this work provides a new perspective on the role of prominent resting-state networks within the human information-processing architecture, while also advancing our understanding of how the human brain supports consciousness through the synergistic integration of information."
+},
+"faes2014information": {
+"id": "https://openalex.org/W2093399582",
+"doi": "https://doi.org/10.1088/1367-2630/16/10/105005",
+"title": "Information dynamics of brain\u2013heart physiological networks during sleep",
+"publication_year": 2014,
+"publication_date": "2014-10-06",
+"type": "article",
+"biblio": {
+"volume": "16",
+"issue": "10",
+"first_page": "105005",
+"last_page": "105005"
+},
+"is_retracted": false,
+"cited_by_count": 116,
+"authors": [
+"L Faes",
+"G Nollo",
+"F Jurysta",
+"D Marinazzo"
+],
+"venue": "New Journal of Physics",
+"abstract": "This study proposes an integrated approach, framed in the emerging fields of network physiology and information dynamics, for the quantitative analysis of brain\u2013heart interaction networks during sleep. With this approach, the time series of cardiac vagal autonomic activity and brain wave activities measured respectively as the normalized high frequency component of heart rate variability and the EEG power in the \u03b4 , \u03b8 , \u03b1 , \u03c3 , and \u03b2 bands, are considered as realizations of the stochastic processes describing the dynamics of the heart system and of different brain sub-systems. Entropy-based measures are exploited to quantify the predictive information carried by each (sub)system, and to dissect this information into a part actively stored in the system and a part transferred to it from the other connected systems. The application of this approach to polysomnographic recordings of ten healthy subjects led us to identify a structured network of sleep brain\u2013brain and brain\u2013heart interactions, with the node described by the \u03b2 EEG power acting as a hub which conveys the largest amount of information flowing between the heart and brain nodes. This network was found to be sustained mostly by the transitions across different sleep stages, as the information transfer was weaker during specific stages than during the whole night, and vanished progressively when moving from light sleep to deep sleep and to REM sleep."
+},
+"pinzuti2023information": {
+"id": "https://openalex.org/W4318169418",
+"doi": "https://doi.org/10.1371/journal.pcbi.1010380",
+"title": "Information theoretic evidence for layer- and frequency-specific changes in cortical information processing under anesthesia",
+"publication_year": 2023,
+"publication_date": "2023-01-26",
+"type": "article",
+"biblio": {
+"volume": "19",
+"issue": "1",
+"first_page": "e1010380",
+"last_page": "e1010380"
+},
+"is_retracted": false,
+"cited_by_count": 9,
+"authors": [
+"Edoardo Pinzuti",
+"Patricia Wollstadt",
+"Oliver T\u00fcscher",
+"Michael Wibral"
+],
+"venue": "PLoS Computational Biology",
+"abstract": "Abstract Nature relies on highly distributed computation for the processing of information in nervous systems across the entire animal kingdom. Such distributed computation can be more easily understood if decomposed into the three elementary components of information processing, i.e. storage, transfer and modification, and rigorous information theoretic measures for these components exist. However, the distributed computation is often also linked to neural dynamics exhibiting distinct rhythms. Thus, it would be beneficial to associate the above components of information processing with distinct rhythmic processes where possible. Here we focus on the storage of information in neural dynamics and introduce a novel spectrally-resolved measure of active information storage (AIS). Drawing on intracortical recordings of neural activity under anesthesia before and after loss of consciousness (LOC) we show that anesthesia-related modulation of AIS is highly specific to different frequency bands and that these frequency-specific effects differ across cortical layers and brain regions. We found that in the high/low gamma band the effects of anesthesia result in AIS modulation only in the supergranular layers, while in the alpha/beta band the strongest decrease in AIS can be seen at infragranular layers. Finally, we show that the increase of spectral power at multiple frequencies, in particular at alpha and delta bands in frontal areas, that is often observed during LOC (\u2018anteriorization\u2019) also impacts local information processing \u2013 but in a frequency specific way: Increases in isoflurane concentration induced a decrease in AIS in the alpha frequencies, while they increased AIS in the delta frequency range < 2Hz. Thus, the analysis of spectrally-resolved AIS provides valuable additional insights into changes in cortical information processing under anaesthesia. Author Summary While describing information processing in digital computers is somewhat straightforward and accessible (e.g. how much information is stored in a hard disk or which modification of information a CPU is executing), quantifying the widely distributed information processing in a biological neural system is much more challenging. In neural systems separating the components of distributed information processing - information transfer, storage and modification - helps with this task, but requires accurate mathematical definitions of these components of information processing. These definitions of distributed information processing quantities have become available only very recently. Of the three component processes mentioned above information storage, in particular, has been used with great success to analyze information processing in swarms, and to evolve, and optimize artificial information processing systems. The analysis of information storage has also already proven to be useful for the analysis of biological neural systems. Since in such systems, information processing seems to be often carried out by rhythmic neural activity with different frequencies, a measure of the frequency-specific components of the active information storage is needed. Here introduce such a measure and study how isoflurane anesthesia affects the local information processing in the ferret prefrontal and primary visual areas around loss of consciousness. We found that the modulation of active information storage by isoflurane is specific to frequency, layers and area, and that the analysis of frequency-specific active information storage provides insights not captured by more traditional descriptions of neural activity."
+},
+"lizier2013towards": {
+"id": "https://openalex.org/W2062752449",
+"doi": "https://doi.org/10.1109/alife.2013.6602430",
+"title": "Towards a synergy-based approach to measuring information modification",
+"publication_year": 2013,
+"publication_date": "2013-04-01",
+"type": "conference-paper",
+"biblio": {
+"volume": null,
+"issue": null,
+"first_page": "43",
+"last_page": "51"
+},
+"is_retracted": false,
+"cited_by_count": 70,
+"authors": [
+"Joseph T. Lizier",
+"Benjamin Flecker",
+"Paul L. Williams"
+],
+"venue": "IEEE Symposium on Artificial Life (ALIFE)",
+"abstract": "Distributed computation in artificial life and complex systems is often described in terms of component operations on information: information storage, transfer and modification. Information modification remains poorly described however, with the popularly-understood examples of glider and particle collisions in cellular automata being only quantitatively identified to date using a heuristic (separable information) rather than a proper information-theoretic measure. We outline how a recently-introduced axiomatic framework for measuring information redundancy and synergy, called partial information decomposition, can be applied to a perspective of distributed computation in order to quantify component operations on information. Using this framework, we propose a new measure of information modification that captures the intuitive understanding of information modification events as those involving interactions between two or more information sources. We also consider how the local dynamics of information modification in space and time could be measured, and suggest a new axiom that redundancy measures would need to meet in order to make such local measurements. Finally, we evaluate the potential for existing redundancy measures to meet this localizability axiom."
+},
+"wibral2017quantifying": {
+"id": "https://openalex.org/W2755840641",
+"doi": "https://doi.org/10.3390/e19090494",
+"title": "Quantifying Information Modification in Developing Neural Networks via Partial Information Decomposition",
+"publication_year": 2017,
+"publication_date": "2017-09-14",
+"type": "article",
+"biblio": {
+"volume": "19",
+"issue": "9",
+"first_page": "494",
+"last_page": "494"
+},
+"is_retracted": false,
+"cited_by_count": 79,
+"authors": [
+"Michael Wibral",
+"Conor Finn",
+"Patricia Wollstadt",
+"Joseph Lizier",
+"Viola Priesemann"
+],
+"venue": "Entropy",
+"abstract": "Information processing performed by any system can be conceptually decomposed into the transfer, storage and modification of information\u2014an idea dating all the way back to the work of Alan Turing. However, formal information theoretic definitions until very recently were only available for information transfer and storage, not for modification. This has changed with the extension of Shannon information theory via the decomposition of the mutual information between inputs to and the output of a process into unique, shared and synergistic contributions from the inputs, called a partial information decomposition (PID). The synergistic contribution in particular has been identified as the basis for a definition of information modification. We here review the requirements for a functional definition of information modification in neuroscience, and apply a recently proposed measure of information modification to investigate the developmental trajectory of information modification in a culture of neurons vitro, using partial information decomposition. We found that modification rose with maturation, but ultimately collapsed when redundant information among neurons took over. This indicates that this particular developing neural system initially developed intricate processing capabilities, but ultimately displayed information processing that was highly similar across neurons, possibly due to a lack of external inputs. We close by pointing out the enormous promise PID and the analysis of information modification hold for the understanding of neural systems."
+},
+"flecker2011partial": {
+"id": "https://openalex.org/W1964891720",
+"doi": "https://doi.org/10.1063/1.3638449",
+"title": "Partial information decomposition as a spatiotemporal filter",
+"publication_year": 2011,
+"publication_date": "2011-09-01",
+"type": "article",
+"biblio": {
+"volume": "21",
+"issue": "3",
+"first_page": "037104",
+"last_page": "037104"
+},
+"is_retracted": false,
+"cited_by_count": 30,
+"authors": [
+"Benjamin Flecker",
+"Wesley Alford",
+"John M. Beggs",
+"Paul L. Williams",
+"Randall D. Beer"
+],
+"venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+"abstract": "Understanding the mechanisms of distributed computation in cellular automata requires techniques for characterizing the emergent structures that underlie information processing in such systems. Recently, techniques from information theory have been brought to bear on this problem. Building on this work, we utilize the new technique of partial information decomposition to show that previous information-theoretic measures can confound distinct sources of information. We then propose a new set of filters and demonstrate that they more cleanly separate out the background domains, particles, and collisions that are typically associated with information storage, transfer, and modification in cellular automata."
+},
+"faes2016information": {
+"id": "https://openalex.org/W2567528096",
+"doi": "https://doi.org/10.3390/e19010005",
+"title": "Information Decomposition in Multivariate Systems: Definitions, Implementation and Application to Cardiovascular Networks",
+"publication_year": 2016,
+"publication_date": "2016-12-24",
+"type": "article",
+"biblio": {
+"volume": "19",
+"issue": "1",
+"first_page": "5",
+"last_page": "5"
+},
+"is_retracted": false,
+"cited_by_count": 103,
+"authors": [
+"Luca Faes",
+"Alberto Porta",
+"Giandomenico Nollo",
+"Michal Javorka"
+],
+"venue": "Entropy",
+"abstract": "The continuously growing framework of information dynamics encompasses a set of tools, rooted in information theory and statistical physics, which allow to quantify different aspects of the statistical structure of multivariate processes reflecting the temporal dynamics of complex networks. Building on the most recent developments in this field, this work designs a complete approach to dissect the information carried by the target of a network of multiple interacting systems into the new information produced by the system, the information stored in the system, and the information transferred to it from the other systems; information storage and transfer are then further decomposed into amounts eliciting the specific contribution of assigned source systems to the target dynamics, and amounts reflecting information modification through the balance between redundant and synergetic interaction between systems. These decompositions are formulated quantifying information either as the variance or as the entropy of the investigated processes, and their exact computation for the case of linear Gaussian processes is presented. The theoretical properties of the resulting measures are first investigated in simulations of vector autoregressive processes. Then, the measures are applied to assess information dynamics in cardiovascular networks from the variability series of heart period, systolic arterial pressure and respiratory activity measured in healthy subjects during supine rest, orthostatic stress, and mental stress. Our results document the importance of combining the assessment of information storage, transfer and modification to investigate common and complementary aspects of network dynamics; suggest the higher specificity to alterations in the network properties of the measures derived from the decompositions; and indicate that measures of information transfer and information modification are better assessed, respectively, through entropy-based and variance-based implementations of the framework."
+},
+"faes2025partial": {
+"id": "https://openalex.org/W4415678732",
+"doi": "https://doi.org/10.1103/nrwj-n8lj",
+"title": "Partial Information Rate Decomposition",
+"publication_year": 2025,
+"publication_date": "2025-10-07",
+"type": "article",
+"biblio": {
+"volume": "135",
+"issue": "18",
+"first_page": "187401",
+"last_page": "187401"
+},
+"is_retracted": false,
+"cited_by_count": 15,
+"authors": [
+"Luca Faes",
+"Laura Sparacino",
+"Gorana Mijatovic",
+"Yuri Antonacci",
+"Leonardo Ricci",
+"Daniele Marinazzo",
+"Sebastiano Stramaglia"
+],
+"venue": "Physical Review Letters",
+"abstract": "Partial information decomposition (PID) is a principled and flexible method to unveil complex high-order interactions in multiunit network systems. Though being defined exclusively for random variables, PID is ubiquitously applied to multivariate time series taken as realizations of random processes with temporal statistical structure. Here, to overcome the incomplete and sometimes misleading depiction of high-order effects by PID schemes applied to dynamic networks, we introduce the framework of \"partial information rate decomposition (PIRD).\" PIRD is first formalized applying lattice theory to decompose the information shared dynamically between a target random process and a set of source processes, and then implemented for Gaussian processes through a spectral expansion of information rates. The PIRD framework is validated in simulated network systems and demonstrated in the practical analysis of time series from large-scale climate oscillations."
+},
+"sparacino2025decomposing": {
+"id": "https://openalex.org/W4415678728",
+"doi": "https://doi.org/10.1103/mn8p-kf6t",
+"title": "Decomposing multivariate information rates in networks of random processes",
+"publication_year": 2025,
+"publication_date": "2025-10-01",
+"type": "article",
+"biblio": {
+"volume": "112",
+"issue": "4",
+"first_page": "044313",
+"last_page": "044313"
+},
+"is_retracted": false,
+"cited_by_count": 8,
+"authors": [
+"Laura Sparacino",
+"Gorana Mijatovic",
+"Yuri Antonacci",
+"Leonardo Ricci",
+"Daniele Marinazzo",
+"Sebastiano Stramaglia",
+"Luca Faes"
+],
+"venue": "Physical review. E",
+"abstract": "The partial information decomposition (PID) framework has emerged as a powerful tool for analyzing high-order interdependencies in complex network systems. However, its application to dynamic processes remains challenging due to the implicit assumption of memorylessness, which often falls in real-world scenarios. In this work, we introduce the framework of partial information rate decomposition (PIRD) that extends PID to random processes with temporal correlations. By leveraging mutual information rate instead of mutual information (MI), our approach decomposes the dynamic information shared by multivariate random processes into unique, redundant, and synergistic contributions obtained aggregating information rate atoms in a principled manner. To concretely implement this idea, we define a pointwise redundancy rate function based on the minimum MI principle applied locally in the frequency-domain representation of the processes. The framework is validated in benchmark simulations of Gaussian systems, demonstrating its advantages over traditional PID in capturing temporal correlations and showing how the spectral representation may reveal scale-specific higher-order interactions that are obscured in the time domain. Furthermore, we apply PIRD to a physiological network comprising cerebrovascular and cardiovascular variables, revealing frequency-dependent redundant information exchange during a protocol of postural stress. Our results highlight the necessity of accounting for the full temporal statistical structure and spectral content of vector random processes to meaningfully perform information decomposition in network systems with dynamic behavior such as those typically encountered in neuroscience and physiology."
+},
+"faes2025predictive": {
+"id": "https://openalex.org/W4410428262",
+"doi": "https://doi.org/10.1109/tbme.2025.3570937",
+"title": "Predictive Information Decomposition as a Tool to Quantify Emergent Dynamical Behaviors in Physiological Networks",
+"publication_year": 2025,
+"publication_date": "2025-05-16",
+"type": "article",
+"biblio": {
+"volume": "72",
+"issue": "12",
+"first_page": "3515",
+"last_page": "3524"
+},
+"is_retracted": false,
+"cited_by_count": 7,
+"authors": [
+"Luca Faes",
+"Gorana Mijatovic",
+"Laura Sparacino",
+"Alberto Porta"
+],
+"venue": "IEEE Transactions on Biomedical Engineering",
+"abstract": "OBJECTIVE: This work introduces a framework for multivariate time series analysis aimed at detecting and quantifying collective emerging behaviors in the dynamics of physiological networks. METHODS: Given a network system mapped by a vector random process, we compute the predictive information (PI) between the present and past network states and dissect it into amounts quantifying the unique, redundant and synergistic information shared by the present of the network and the past of each unit. Emergence is then quantified as the prevalence of the synergistic over the redundant contribution. The framework is implemented in practice using vector autoregressive (VAR) models. RESULTS: Validation in simulated VAR processes documents that emerging behaviors arise in networks where multiple causal interactions coexist with internal dynamics. The application to cardiovascular and respiratory networks mapping the beat-to-beat variability of heart rate, arterial pressure and respiration measured at rest and during postural stress reveals the presence of statistically significant net synergy, as well as its modulation with sympathetic nervous system activation. CONCLUSION: Causal emergence can be efficiently assessed decomposing the PI of network systems via VAR models applied to multivariate time series. This approach evidences the synergy/redundancy balance as a hallmark of integrated short-term autonomic control in cardiovascular and respiratory networks. SIGNIFICANCE: Measures of causal emergence provide a practical tool to quantify the mechanisms of causal influence that determine the dynamic state of cardiovascular and neural network systems across distinct physiopathological conditions."
+},
+"james2011anatomy": {
+"id": "https://openalex.org/W1747716446",
+"doi": "https://doi.org/10.1063/1.3637494",
+"title": "Anatomy of a bit: Information in a time series observation",
+"publication_year": 2011,
+"publication_date": "2011-09-01",
+"type": "article",
+"biblio": {
+"volume": "21",
+"issue": "3",
+"first_page": "037109",
+"last_page": "037109"
+},
+"is_retracted": false,
+"cited_by_count": 137,
+"authors": [
+"Ryan G. James",
+"Christopher J. Ellison",
+"James P. Crutchfield"
+],
+"venue": "Chaos An Interdisciplinary Journal of Nonlinear Science",
+"abstract": "Appealing to several multivariate information measures--some familiar, some new here--we analyze the information embedded in discrete-valued stochastic time series. We dissect the uncertainty of a single observation to demonstrate how the measures' asymptotic behavior sheds structural and semantic light on the generating process's internal information dynamics. The measures scale with the length of time window, which captures both intensive (rates of growth) and subextensive components. We provide interpretations for the components, developing explicit relationships between them. We also identify the informational component shared between the past and the future that is not contained in a single observation. The existence of this component directly motivates the notion of a process's effective (internal) states and indicates why one must build models."
+},
+"fraser1986independent": {
+"id": "https://openalex.org/W2040704490",
+"doi": "https://doi.org/10.1103/physreva.33.1134",
+"title": "Independent coordinates for strange attractors from mutual information",
+"publication_year": 1986,
+"publication_date": "1986-02-01",
+"type": "article",
+"biblio": {
+"volume": "33",
+"issue": "2",
+"first_page": "1134",
+"last_page": "1140"
+},
+"is_retracted": false,
+"cited_by_count": 4665,
+"authors": [
+"Andrew M. Fraser",
+"Harry L. Swinney"
+],
+"venue": "Physical Review A",
+"abstract": "The mutual information I is examined for a model dynamical system and for chaotic data from an experiment on the Belousov-Zhabotinskii reaction. An N logN algorithm for calculating I is presented. As proposed by Shaw, a minimum in I is found to be a good criterion for the choice of time delay in phase-portrait reconstruction from time-series data. This criterion is shown to be far superior to choosing a zero of the autocorrelation function."
+},
+"fraser1989information": {
+"id": "https://openalex.org/W1971046812",
+"doi": "https://doi.org/10.1109/18.32121",
+"title": "Information and entropy in strange attractors",
+"publication_year": 1989,
+"publication_date": "1989-03-01",
+"type": "article",
+"biblio": {
+"volume": "35",
+"issue": "2",
+"first_page": "245",
+"last_page": "262"
+},
+"is_retracted": false,
+"cited_by_count": 329,
+"authors": [
+"A.M. Fraser"
+],
+"venue": "IEEE Transactions on Information Theory",
+"abstract": "A technique for analyzing time-series data from experiments is presented that provides estimates of four basic characteristics of a system: (1) the measure-theoretic entropy; (2) the accuracy of the measurements; (3) the number of measurements necessary to specify a system state; and (4) the best delay time T to use in order to construct phase space portraits by the method of delays. These characteristics are obtained by separating the entropy of measurements into a part due to noise and parts due to deterministic effects. For the technique to work, the noise associated with each measurement must be independent of the noise associated with all other measurements. An algorithm for implementing the analysis is presented with three examples.>"
+},
+"palus1995testing": {
+"id": "https://openalex.org/W3099919611",
+"doi": "https://doi.org/10.1016/0167-2789(95)90079-9",
+"title": "Testing for nonlinearity using redundancies: quantitative and qualitative aspects",
+"publication_year": 1995,
+"publication_date": "1995-01-01",
+"type": "article",
+"biblio": {
+"volume": "80",
+"issue": "1-2",
+"first_page": "186",
+"last_page": "205"
+},
+"is_retracted": false,
+"cited_by_count": 161,
+"authors": [
+"M Palus"
+],
+"venue": "Physica D Nonlinear Phenomena",
+"abstract": ""
+},
+"palus1996nonlinearity": {
+"id": "https://openalex.org/W2023739715",
+"doi": "https://doi.org/10.1007/s004220050304",
+"title": "Nonlinearity in normal human EEG: cycles, temporal asymmetry, nonstationarity and randomness, not chaos",
+"publication_year": 1996,
+"publication_date": "1996-12-05",
+"type": "article",
+"biblio": {
+"volume": "75",
+"issue": "5",
+"first_page": "389",
+"last_page": "396"
+},
+"is_retracted": false,
+"cited_by_count": 203,
+"authors": [
+"Milan Palu\u0161"
+],
+"venue": "Biological Cybernetics",
+"abstract": ""
+},
+"prichard1995generalized": {
+"id": "https://openalex.org/W2070174935",
+"doi": "https://doi.org/10.1016/0167-2789(95)00041-2",
+"title": "Generalized redundancies for time series analysis",
+"publication_year": 1995,
+"publication_date": "1995-07-01",
+"type": "article",
+"biblio": {
+"volume": "84",
+"issue": "3-4",
+"first_page": "476",
+"last_page": "493"
+},
+"is_retracted": false,
+"cited_by_count": 138,
+"authors": [
+"Dean Prichard",
+"James Theiler"
+],
+"venue": "Physica D Nonlinear Phenomena",
+"abstract": ""
+},
+"pompe1993measuring": {
+"id": "https://openalex.org/W1991439089",
+"doi": "https://doi.org/10.1007/bf01054341",
+"title": "Measuring statistical dependences in a time series",
+"publication_year": 1993,
+"publication_date": "1993-11-01",
+"type": "article",
+"biblio": {
+"volume": "73",
+"issue": "3-4",
+"first_page": "587",
+"last_page": "610"
+},
+"is_retracted": false,
+"cited_by_count": 98,
+"authors": [
+"Bernd Pompe"
+],
+"venue": "Journal of Statistical Physics",
+"abstract": ""
+},
+"granger1994using": {
+"id": "https://openalex.org/W2131843647",
+"doi": "https://doi.org/10.1111/j.1467-9892.1994.tb00200.x",
+"title": "USING THE MUTUAL INFORMATION COEFFICIENT TO IDENTIFY LAGS IN NONLINEAR MODELS",
+"publication_year": 1994,
+"publication_date": "1994-07-01",
+"type": "article",
+"biblio": {
+"volume": "15",
+"issue": "4",
+"first_page": "371",
+"last_page": "384"
+},
+"is_retracted": false,
+"cited_by_count": 224,
+"authors": [
+"Clive Granger",
+"Jin\u2010Lung Lin"
+],
+"venue": "Journal of Time Series Analysis",
+"abstract": "Abstract. Two alternative methods are considered for identifying what lags to use in a nonlinear model relating a pair of series. One is based on a mutual information function, the other is Kendall's r. They both have the property that if each variable is instantaneously transformed, such that ranks are preserved, then the functions are unchanged. Simulations find properties of the functions and allow application to generated nonlinear series. In simple cases, the methods appear to find frequently the correct lags."
+},
+"vonwegner2017information": {
+"id": "https://openalex.org/W2733223237",
+"doi": "https://doi.org/10.1016/j.neuroimage.2017.06.062",
+"title": "Information-theoretical analysis of resting state EEG microstate sequences - non-Markovianity, non-stationarity and periodicities",
+"publication_year": 2017,
+"publication_date": "2017-06-30",
+"type": "article",
+"biblio": {
+"volume": "158",
+"issue": null,
+"first_page": "99",
+"last_page": "111"
+},
+"is_retracted": false,
+"cited_by_count": 92,
+"authors": [
+"F. von Wegner",
+"E. Tagliazucchi",
+"H. Laufs"
+],
+"venue": "NeuroImage",
+"abstract": ""
+},
+"vonwegner2018partial": {
+"id": "https://openalex.org/W2897182065",
+"doi": "https://doi.org/10.3389/fphys.2018.01382",
+"title": "Partial Autoinformation to Characterize Symbolic Sequences",
+"publication_year": 2018,
+"publication_date": "2018-10-11",
+"type": "article",
+"biblio": {
+"volume": "9",
+"issue": null,
+"first_page": "1382",
+"last_page": "1382"
+},
+"is_retracted": false,
+"cited_by_count": 13,
+"authors": [
+"Frederic von Wegner"
+],
+"venue": "Frontiers in Physiology",
+"abstract": "An information-theoretic approach to numerically determine the Markov order of discrete stochastic processes defined over a finite state space is introduced. To measure statistical dependencies between different time points of symbolic time series, two information-theoretic measures are proposed. The first measure is time-lagged mutual information between the random variables $X_{n}$ and $X_{n+k}$, representing the values of the process at time points $n$ and $n+k$, respectively. The measure will be termed autoinformation, in analogy to the autocorrelation function for metric time series, but using Shannon entropy rather than linear correlation. This measure is complemented by the conditional mutual information between $X_{n}$ and $X_{n+k}$, removing the influence of the intermediate values $X_{n+k-1},\\ldots,X_{n+1}$. The second measure is termed partial autoinformation, in analogy to the partial autocorrelation function in metric time series analysis. Mathematical relations with known quantities such as the entropy rate and active information storage are established. Both measures are applied to a number of examples, ranging from theoretical Markov and non-Markov processes with known stochastic properties, to models from statistical physics, and finally, to a discrete transform of an EEG data set. The combination of autoinformation and partial autoinformation yields important insights into the temporal structure of the data in all test cases. For first- and higher-order Markov processes, partial autoinformation correctly identifies the order parameter, but also suggests extended, non-Markovian effects in the examples that lack the Markov property. For three hidden Markov models, the underlying Markov order is found. The combination of both quantities may be used as an early step in the analysis of experimental, non-metric time series and can be employed to discover higher-order Markov dependencies, non-Markovianity and periodicities in symbolic time series."
+},
+"vlachos2010nonuniform": {
+"id": "https://openalex.org/W1753888473",
+"doi": "https://doi.org/10.1103/physreve.82.016207",
+"title": "Nonuniform state-space reconstruction and coupling detection",
+"publication_year": 2010,
+"publication_date": "2010-07-09",
+"type": "article",
+"biblio": {
+"volume": "82",
+"issue": "1",
+"first_page": "016207",
+"last_page": "016207"
+},
+"is_retracted": false,
+"cited_by_count": 200,
+"authors": [
+"Ioannis Vlachos",
+"Dimitris Kugiumtzis"
+],
+"venue": "Physical Review E",
+"abstract": "We investigate the state space reconstruction from multiple time series derived from continuous and discrete systems and propose a method for building embedding vectors progressively using information measure criteria regarding past, current, and future states. The embedding scheme can be adapted for different purposes, such as mixed modeling, cross-prediction and Granger causality. In particular, we apply this method in order to detect and evaluate information transfer in coupled systems. As a practical application, we investigate in records of scalp epileptic EEG the information flow across brain areas."
+},
+"brenner2000synergy": {
+"id": "https://openalex.org/W2118521279",
+"doi": "https://doi.org/10.1162/089976600300015259",
+"title": "Synergy in a Neural Code",
+"publication_year": 2000,
+"publication_date": "2000-07-01",
+"type": "article",
+"biblio": {
+"volume": "12",
+"issue": "7",
+"first_page": "1531",
+"last_page": "1552"
+},
+"is_retracted": false,
+"cited_by_count": 347,
+"authors": [
+"Naama Brenner",
+"Steven P. Strong",
+"Roland Koberle",
+"William Bialek",
+"Rob R. de Ruyter van Steveninck"
+],
+"venue": "Neural Computation",
+"abstract": "We show that the information carried by compound events in neural spike trains-patterns of spikes across time or across a population of cells-can be measured, independent of assumptions about what these patterns might represent. By comparing the information carried by a compound pattern with the information carried independently by its parts, we directly measure the synergy among these parts. We illustrate the use of these methods by applying them to experiments on the motion-sensitive neuron H1 of the fly's visual system, where we confirm that two spikes close together in time carry far more than twice the information carried by a single spike. We analyze the sources of this synergy and provide evidence that pairs of spikes close together in time may be especially important patterns in the code of H1."
+},
+"varley2023decomposing": {
+"id": "https://openalex.org/W4360608958",
+"doi": "https://doi.org/10.1371/journal.pone.0282950",
+"title": "Decomposing past and future: Integrated information decomposition based on shared probability mass exclusions",
+"publication_year": 2023,
+"publication_date": "2023-03-23",
+"type": "article",
+"biblio": {
+"volume": "18",
+"issue": "3",
+"first_page": "e0282950",
+"last_page": "e0282950"
+},
+"is_retracted": false,
+"cited_by_count": 31,
+"authors": [
+"Thomas F. Varley"
+],
+"venue": "PLoS ONE",
+"abstract": "A core feature of complex systems is that the interactions between elements in the present causally constrain their own futures, and the futures of other elements as the system evolves through time. To fully model all of these interactions (between elements, as well as ensembles of elements), it is possible to decompose the total information flowing from past to future into a set of non-overlapping temporal interactions that describe all the different modes by which information can be stored, transferred, or modified. To achieve this, I propose a novel information-theoretic measure of temporal dependency (I\u03c4sx) based on the logic of local probability mass exclusions. This integrated information decomposition can reveal emergent and higher-order interactions within the dynamics of a system, as well as refining existing measures. To demonstrate the utility of this framework, I apply the decomposition to spontaneous spiking activity recorded from dissociated neural cultures of rat cerebral cortex to show how different modes of information processing are distributed over the system. Furthermore, being a localizable analysis, I\u03c4sx can provide insight into the computational structure of single moments. I explore the time-resolved computational structure of neuronal avalanches and find that different types of information atoms have distinct profiles over the course of an avalanche, with the majority of non-trivial information dynamics happening before the first half of the cascade is completed. These analyses allow us to move beyond the historical focus on single measures of dependency such as information transfer or information integration, and explore a panoply of different relationships between elements (and groups of elements) in complex systems."
+},
+"goodwell2017temporal": {
+"id": "https://openalex.org/W2728659743",
+"doi": "https://doi.org/10.1002/2016wr020216",
+"title": "Temporal information partitioning: Characterizing synergy, uniqueness, and redundancy in interacting environmental variables",
+"publication_year": 2017,
+"publication_date": "2017-06-27",
+"type": "article",
+"biblio": {
+"volume": "53",
+"issue": "7",
+"first_page": "5920",
+"last_page": "5942"
+},
+"is_retracted": false,
+"cited_by_count": 97,
+"authors": [
+"Allison E. Goodwell",
+"Praveen Kumar"
+],
+"venue": "Water Resources Research",
+"abstract": "Abstract Information theoretic measures can be used to identify nonlinear interactions between source and target variables through reductions in uncertainty. In information partitioning, multivariate mutual information is decomposed into synergistic, unique, and redundant components. Synergy is information shared only when sources influence a target together, uniqueness is information only provided by one source, and redundancy is overlapping shared information from multiple sources. While this partitioning has been applied to provide insights into complex dependencies, several proposed partitioning methods overestimate redundant information and omit a component of unique information because they do not account for source dependencies. Additionally, information partitioning has only been applied to time\u2010series data in a limited context, using basic pdf estimation techniques or a Gaussian assumption. We develop a Rescaled Redundancy measure (Rs) to solve the source dependency issue, and present Gaussian, autoregressive, and chaotic test cases to demonstrate its advantages over existing techniques in the presence of noise, various source correlations, and different types of interactions. This study constitutes the first rigorous application of information partitioning to environmental time\u2010series data, and addresses how noise, pdf estimation technique, or source dependencies can influence detected measures. We illustrate how our techniques can unravel the complex nature of forcing and feedback within an ecohydrologic system with an application to 1 min environmental signals of air temperature, relative humidity, and windspeed. The methods presented here are applicable to the study of a broad range of complex systems composed of interacting variables."
+},
+"goodwell2017tipnets": {
+"id": "https://openalex.org/W2676609914",
+"doi": "https://doi.org/10.1002/2016wr020218",
+"title": "Temporal Information Partitioning Networks (TIPNets): A process network approach to infer ecohydrologic shifts",
+"publication_year": 2017,
+"publication_date": "2017-06-21",
+"type": "article",
+"biblio": {
+"volume": "53",
+"issue": "7",
+"first_page": "5899",
+"last_page": "5919"
+},
+"is_retracted": false,
+"cited_by_count": 76,
+"authors": [
+"Allison E. Goodwell",
+"Praveen Kumar"
+],
+"venue": "Water Resources Research",
+"abstract": "Abstract In an ecohydrologic system, components of atmospheric, vegetation, and root\u2010soil subsystems participate in forcing and feedback interactions at varying time scales and intensities. The structure of this network of complex interactions varies in terms of connectivity, strength, and time scale due to perturbations or changing conditions such as rainfall, drought, or land use. However, characterization of these interactions is difficult due to multivariate and weak dependencies in the presence of noise, nonlinearities, and limited data. We introduce a framework for Temporal Information Partitioning Networks (TIPNets), in which time\u2010series variables are viewed as nodes, and lagged multivariate mutual information measures are links. These links are partitioned into synergistic, unique, and redundant information components, where synergy is information provided only jointly, unique information is only provided by a single source, and redundancy is overlapping information. We construct TIPNets from 1 min weather station data over several hour time windows. From a comparison of dry, wet, and rainy conditions, we find that information strengths increase when solar radiation and surface moisture are present, and surface moisture and wind variability are redundant and synergistic influences, respectively. Over a growing season, network trends reveal patterns that vary with vegetation and rainfall patterns. The framework presented here enables us to interpret process connectivity in a multivariate context, which can lead to better inference of behavioral shifts due to perturbations in ecohydrologic systems. This work contributes to more holistic characterizations of system behavior, and can benefit a wide variety of studies of complex systems."
+},
+"goodwell2019changing": {
+"id": "https://openalex.org/W2951663146",
+"doi": "https://doi.org/10.1175/jhm-d-19-0013.1",
+"title": "A Changing Climatology of Precipitation Persistence across the United States Using Information-Based Measures",
+"publication_year": 2019,
+"publication_date": "2019-06-14",
+"type": "article",
+"biblio": {
+"volume": "20",
+"issue": "8",
+"first_page": "1649",
+"last_page": "1666"
+},
+"is_retracted": false,
+"cited_by_count": 10,
+"authors": [
+"Allison E. Goodwell",
+"Praveen Kumar"
+],
+"venue": "Journal of Hydrometeorology",
+"abstract": "Abstract The sequencing, or persistence, of daily precipitation influences variability in streamflow, soil moisture, and vegetation states. As these factors influence water availability and ecosystem health, it is important to identify spatial and temporal trends in precipitation persistence and predictability. We take an information theoretic perspective to address regional and temporal trends in daily patterns, based on the Climate Prediction Center (CPC) gridded gauge-based dataset of daily precipitation over the continental United States from 1948 to 2018. We apply information measures to binary sequences of precipitation occurrence to quantify uncertainty, predictability in the form of lagged mutual information between the current state and two time-lagged histories, and associated dominant time scales. We find that this information-based predictability is highest in the western United States, but the relative influence of longer lagged histories in comparison to a 1-day history is highest in the east. Information characteristics and time scales vary seasonally and regionally and constitute an information climatology that can be compared with traditional indices of precipitation and climate. Trend analyses over the 70-yr time period also show varying regional characteristics that differ between seasons. In addition to increasing precipitation frequency over most of the country, we detect increasing and decreasing predictability in western and eastern regions, respectively, with average trend magnitudes corresponding to shifts in predictability ranging from \u221250% to 110%. This new perspective on precipitation persistence has broad potential to link shifts in climate and weather to patterns and predictability of related environmental factors."
+},
+"goodwell2020debates": {
+"id": "https://openalex.org/W3009145004",
+"doi": "https://doi.org/10.1029/2019wr024940",
+"title": "Debates\u2014Does Information Theory Provide a New Paradigm for Earth Science? Causality, Interaction, and Feedback",
+"publication_year": 2020,
+"publication_date": "2020-02-01",
+"type": "article",
+"biblio": {
+"volume": "56",
+"issue": "2",
+"first_page": null,
+"last_page": null
+},
+"is_retracted": false,
+"cited_by_count": 81,
+"authors": [
+"Allison E. Goodwell",
+"Peishi Jiang",
+"Benjamin L. Ruddell",
+"Praveen Kumar"
+],
+"venue": "Water Resources Research",
+"abstract": "Abstract The concept of causal interactions between components is an integral part of hydrology and Earth system sciences. Modelers, decision makers, scientists, and other water resources stakeholders all utilize some notion of cause\u2010and\u2010effect to understand processes, make decisions, and infer how systems react to change. However, there are different perspectives on the meaning of causality in complex systems and, further, different frameworks and methodologies with which to detect causal interactions. We propose here that information theory (IT) provides a compelling framework for the detection of causality and discuss approaches for several levels of analyses that capture interactions that range from pairwise to multivariate in nature. We illustrate these types of analyses with an example based on weather station time series variables, in which variables may interact pairwise or jointly and on short to long time scales. In general, many unsolved or even unanticipated questions in the hydrologic sciences could benefit from this perspective."
+},
+"stam2005nonlinear": {
+"id": "https://openalex.org/W2007919714",
+"doi": "https://doi.org/10.1016/j.clinph.2005.06.011",
+"title": "Nonlinear dynamical analysis of EEG and MEG: Review of an emerging field",
+"publication_year": 2005,
+"publication_date": "2005-08-23",
+"type": "review",
+"biblio": {
+"volume": "116",
+"issue": "10",
+"first_page": "2266",
+"last_page": "2301"
+},
+"is_retracted": false,
+"cited_by_count": 1446,
+"authors": [
+"C.J. Stam"
+],
+"venue": "Clinical Neurophysiology",
+"abstract": ""
+}
+}

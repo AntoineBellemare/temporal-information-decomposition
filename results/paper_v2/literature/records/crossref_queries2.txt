@@ -1,0 +1,107 @@
+## vlachos2010
+   2010 | Vlachos, Kugiumtzis | Nonuniform state-space reconstruction and coupling detection | Physical Review E 82(1):016207 | 10.1103/physreve.82.016207 | journal-article 
+   2009 | Vlachos, Kugiumtzis | State Space Reconstruction from Multiple Time Series | Topics on Chaotic Systems None(None):378-387 | 10.1142/9789814271349_0043 | proceedings-article 
+## frenzel2007
+   2007 | Frenzel, Pompe | Partial Mutual Information for Coupling Analysis of Multivariate Time Series | Physical Review Letters 99(20):204101 | 10.1103/physrevlett.99.204101 | journal-article 
+   2011 | Pompe, Runge | Momentary information transfer as a coupling measure of time series | Physical Review E 83(5):051122 | 10.1103/physreve.83.051122 | journal-article 
+## pompe1993
+   1993 | Pompe | Measuring statistical dependences in a time series | Journal of Statistical Physics 73(3-4):587-610 | 10.1007/bf01054341 | journal-article 
+   1993 | Bandt, Pompe | The entropy profile ? A function describing statistical dependences | Journal of Statistical Physics 70(3-4):967-983 | 10.1007/bf01053603 | journal-article 
+## palus1996eeg
+   1996 | Paluš | Nonlinearity in normal human EEG: cycles, temporal asymmetry, nonstationarity and randomness, not chaos | Biological Cybernetics 75(5):389-396 | 10.1007/s004220050304 | journal-article 
+   1996 | Gundlach, Rand | Spatio-temporal chaos | Nonlinearity 9(2):605-606 | 10.1088/0951-7715/9/2/019 | journal-article 
+## stam2005
+   2005 | Stam | Nonlinear dynamical analysis of EEG and MEG: Review of an emerging field | Clinical Neurophysiology 116(10):2266-2301 | 10.1016/j.clinph.2005.06.011 | journal-article 
+   2008 | Stam | Novel types of EEG–EMG analysis | Clinical Neurophysiology 119(None):S60 | 10.1016/s1388-2457(08)60223-0 | journal-article 
+## jeong2001
+   2001 | Jeong, Gore, Peterson | Mutual information analysis of the EEG in patients with Alzheimer's disease | Clinical Neurophysiology 112(5):827-835 | 10.1016/s1388-2457(01)00513-2 | journal-article 
+   2014 | Neto, Aurlien, Eichele | LP4: Spectral quantitative EEG analysis on patients with vascular dementia and Alzheimer disease | Clinical Neurophysiology 125(None):S67 | 10.1016/s1388-2457(14)50225-8 | journal-article 
+## flecker2011
+   2011 | Flecker, Alford, Beggs, Williams, Beer | Partial information decomposition as a spatiotemporal filter | Chaos: An Interdisciplinary Journal of Nonlinear Science 21(3):037104 | 10.1063/1.3638449 | journal-article 
+   2014 | Timme, Alford, Flecker, Beggs | Synergy, redundancy, and multivariate information measures: an experimentalist’s perspective | Journal of Computational Neuroscience 36(2):119-140 | 10.1007/s10827-013-0458-4 | journal-article 
+## wibral2015bits
+   2015 | Wibral, Lizier, Priesemann | Bits from Brains for Biologically Inspired Computing | Frontiers in Robotics and AI 2(None):None | 10.3389/frobt.2015.00005 | journal-article 
+   2017 | Wibral, Lizier, Priesemann | Bits from Brains: Analyzing Distributed Computation in Neural Systems | From Matter to Life None(None):429-467 | 10.1017/9781316584200.017 | book-chapter 
+## lizier2010modification
+   2010 | Lizier, Prokopenko, Zomaya | Information modification and particle collisions in distributed computation | Chaos: An Interdisciplinary Journal of Nonlinear Science 20(3):037109 | 10.1063/1.3486801 | journal-article 
+   2012 | Lizier, Prokopenko, Zomaya | Local measures of information storage in complex distributed computation | Information Sciences 208(None):39-54 | 10.1016/j.ins.2012.04.016 | journal-article 
+## finn2018
+   2018 | Finn, Lizier | Pointwise Partial Information Decomposition Using the Specificity and Ambiguity Lattices | Entropy 20(4):297 | 10.3390/e20040297 | journal-article 
+   2017 | Lizier, Finn, Prokopenko | Pointwise Information Decomposition Using the Specificity and Ambiguity Lattices | Proceedings of 4th International Electronic Conference on Entropy and Its Applications None(None):5024 | 10.3390/ecea-4-05024 | proceedings-article 
+## kolchinsky2022
+   2022 | Kolchinsky | A Novel Approach to the Partial Information Decomposition | Entropy 24(3):403 | 10.3390/e24030403 | journal-article 
+   2024 | Kolchinsky | Partial Information Decomposition: Redundancy as Information Bottleneck | Entropy 26(7):546 | 10.3390/e26070546 | journal-article 
+## mediano2022greater
+   2022 | Mediano, Rosas, Luppi, Jensen, Seth, Barrett, Carhart-Harris, Bor | Greater than the parts: a review of the information decomposition approach to causal emergence | Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences 380(2227):20210246 | 10.1098/rsta.2021.0246 | journal-article 
+   2020 | Rosas, Mediano, Jensen, Seth, Barrett, Carhart-Harris, Bor | Reconciling emergences: An information-theoretic approach to identify causal emergence in multivariate data | PLOS Computational Biology 16(12):e1008289 | 10.1371/journal.pcbi.1008289 | journal-article [('new_version', '10.1371/journal.pcbi.1008289')]
+## esparza2026
+   2026 | Esparza-Iaizzo, Sierra-Torralba, Klinzing, Minguez, Montesano, López-Larraz | Automatic sleep scoring for real-time monitoring and stimulation in individuals with and without sleep apnea | Computers in Biology and Medicine 205(None):111560 | 10.1016/j.compbiomed.2026.111560 | journal-article 
+   2024 | Esparza-Iaizzo, Sierra-Torralba, Klinzing, Minguez, Montesano, López-Larraz | Automatic sleep scoring for real-time monitoring and stimulation in individuals with and without sleep apnea |  None(None):None | 10.1101/2024.06.12.597764 | posted-content 
+## xiong2017
+   2017 | Xiong, Faes, Ivanov | Entropy measures, entropy estimators, and their performance in quantifying complex dynamics: Effects of artifacts, nonstationarity, and long | Physical Review E 95(6):062114 | 10.1103/physreve.95.062114 | journal-article 
+   2014 | Faes, Porta | Conditional Entropy-Based Evaluation of Information Dynamics in Physiological Systems | Understanding Complex Systems None(None):61-86 | 10.1007/978-3-642-54474-3_3 | book-chapter 
+## ibanez2015
+   2015 | Ibáñez-Molina, Iglesias-Parro, Soriano, Aznarte | Multiscale Lempel–Ziv complexity for EEG measures | Clinical Neurophysiology 126(3):541-548 | 10.1016/j.clinph.2014.07.012 | journal-article 
+   2017 | Ibañez-Molina, Soriano, Lozano, Gomez-Ariza, Aznarte, Bajo | P383 Multiscale lempel-ZIV complexity in schizophrenia at rest and while performing a naming task | Clinical Neurophysiology 128(9):e302 | 10.1016/j.clinph.2017.07.391 | journal-article 
+## zhang2001
+   2001 | Zhang, Roy, Jensen | EEG complexity as a measure of depth of anesthesia for patients | IEEE Transactions on Biomedical Engineering 48(12):1424-1433 | 10.1109/10.966601 | journal-article 
+   2001 | Xu-Sheng Zhang, Roy | Derived fuzzy knowledge model for estimating the depth of anesthesia | IEEE Transactions on Biomedical Engineering 48(3):312-323 | 10.1109/10.914794 | journal-article 
+## ziv1978
+   1978 | Ziv, Lempel | Compression of individual sequences via variable-rate coding | IEEE Transactions on Information Theory 24(5):530-536 | 10.1109/tit.1978.1055934 | journal-article 
+   2026 | Merhav | Universal Random Coding for Successive Refinement of Individual Sequences Based on Lempel–Ziv Complexity | Entropy 28(11):1176 | 10.3390/e28111176 | journal-article 
+## kaspar1987
+   1987 | Kaspar, Schuster | Easily calculable measure for the complexity of spatiotemporal patterns | Physical Review A 36(2):842-848 | 10.1103/physreva.36.842 | journal-article 
+   2008 | Ke, Tong | Easily adaptable complexity measure for finite time series | Physical Review E 77(6):066215 | 10.1103/physreve.77.066215 | journal-article 
+## lombardi2017
+   2017 | Lombardi, Herrmann, de Arcangelis | Balance of excitation and inhibition determines 1/f power spectrum in neuronal networks | Chaos: An Interdisciplinary Journal of Nonlinear Science 27(4):047402 | 10.1063/1.4979043 | journal-article 
+   2012 | Lombardi, Herrmann, Perrone-Capano, Plenz, de Arcangelis | Balance between Excitation and Inhibition Controls the Temporal Organization of Neuronal Avalanches | Physical Review Letters 108(22):228703 | 10.1103/physrevlett.108.228703 | journal-article 
+## wen2016
+   2016 | Wen, Liu | Separating Fractal and Oscillatory Components in the Power Spectrum of Neurophysiological Signal | Brain Topography 29(1):13-26 | 10.1007/s10548-015-0448-0 | journal-article 
+   2020 |  | Review for "Separating scale-free and oscillatory components of neural activity in schizophrenia" |  None(None):None | 10.1002/brb3.2047/v1/review2 | peer-review 
+## voytek2015
+   2015 | Voytek, Kramer, Case, Lepage, Tempesta, Knight, Gazzaley | Age-Related Changes in 1/
+                    <i>f</i>
+                    Neural Electrophysiological Noise | The Journal of Neuroscience 35(38):13257-13265 | 10.1523/jneurosci.2332-14.2015 | journal-article 
+   2020 | Tran, Rolle, Gazzaley, Voytek | Linked Sources of Neural Noise Contribute to Age-related Cognitive Decline | Journal of Cognitive Neuroscience 32(9):1813-1822 | 10.1162/jocn_a_01584 | journal-article 
+## achermann1997
+   1997 | Achermann, Borbély | Low-frequency (&lt;1Hz) oscillations in the human sleep electroencephalogram | Neuroscience 81(1):213-222 | 10.1016/s0306-4522(97)00186-3 | journal-article 
+   1999 | Borbély, Huber, Graf, Fuchs, Gallmann, Achermann | Pulsed high-frequency electromagnetic field affects human sleep and sleep electroencephalogram | Neuroscience Letters 275(3):207-210 | 10.1016/s0304-3940(99)00770-3 | journal-article 
+## dijk1990
+   1990 | Dijk, Brunner, Beersma, Borbély | Electroencephalogram Power Density and Slow Wave Sleep as a Function of Prior Waking and Circadian Phase | Sleep 13(5):430-440 | 10.1093/sleep/13.5.430 | journal-article 
+   1990 | Dijk, Brunner, Borbely | Time course of EEG power density during long sleep in humans | American Journal of Physiology-Regulatory, Integrative and Comparative Physiology 258(3):R650-R661 | 10.1152/ajpregu.1990.258.3.r650 | journal-article 
+## perslev2021
+   2021 | Perslev, Darkner, Kempfner, Nikolic, Jennum, Igel | U-Sleep: resilient high-frequency sleep staging | npj Digital Medicine 4(1):72 | 10.1038/s41746-021-00440-5 | journal-article 
+   2013 | Kempfner, Jennum | Parkinsonism as an outlier detection problem | Sleep Medicine 14(None):e161 | 10.1016/j.sleep.2013.11.373 | journal-article 
+## danker2009
+   2009 | DANKER‐HOPFE, ANDERER, ZEITLHOFER, BOECK, DORN, GRUBER, HELLER, LORETZ +5 | Interrater reliability for sleep scoring according to the Rechtschaffen &amp; Kales and the new AASM standard | Journal of Sleep Research 18(1):74-84 | 10.1111/j.1365-2869.2008.00700.x | journal-article 
+   2009 |  | Sleep Classification According to AASM and Rechtschaffen &amp;amp; Kales: Effects on Sleep Scoring Parameters | Sleep None(None):None | 10.5665/sleep/32.2.139 | journal-article 
+## fernandez2020
+   2020 | Fernandez, Lüthi | Sleep Spindles: Mechanisms and Functions | Physiological Reviews 100(2):805-868 | 10.1152/physrev.00042.2018 | journal-article 
+   2003 | De Gennaro, Ferrara | Sleep spindles: an overview | Sleep Medicine Reviews 7(5):423-440 | 10.1053/smrv.2002.0252 | journal-article 
+## chaudhuri2015
+   2015 | Chaudhuri, Knoblauch, Gariel, Kennedy, Wang | A Large-Scale Circuit Mechanism for Hierarchical Dynamical Processing in the Primate Cortex | Neuron 88(2):419-431 | 10.1016/j.neuron.2015.09.008 | journal-article 
+   2015 | Chaudhuri, Knoblauch, Gariel, Kennedy, Wang | A large-scale circuit mechanism for hierarchical dynamical processing in the primate cortex |  None(None):None | 10.1101/017137 | posted-content 
+## kiebel2008
+   2008 | Kiebel, Daunizeau, Friston | A Hierarchy of Time-Scales and the Brain | PLoS Computational Biology 4(11):e1000209 | 10.1371/journal.pcbi.1000209 | journal-article 
+   2009 | Kiebel, von Kriegstein, Daunizeau, Friston | Recognizing Sequences of Sequences | PLoS Computational Biology 5(8):e1000464 | 10.1371/journal.pcbi.1000464 | journal-article 
+## ito2020
+   2020 | Ito, Hearne, Cole | A cortical hierarchy of localized and distributed processes revealed via dissociation of task activations, connectivity changes, and intrins | NeuroImage 221(None):117141 | 10.1016/j.neuroimage.2020.117141 | journal-article 
+   2018 | Ito, Hearne, Cole | A cortical hierarchy of localized and distributed processes revealed via dissociation of task activations, connectivity changes, and intrins |  None(None):None | 10.1101/262626 | posted-content 
+## cusinato2023
+   2023 | Cusinato, Alnes, van Maren, Boccalaro, Ledergerber, Adamantidis, Imbach, Schindler +2 | Intrinsic neural timescales in the temporal lobe support an auditory processing hierarchy | The Journal of Neuroscience None(None):JN-RM-1941-22 | 10.1523/jneurosci.1941-22.2023 | journal-article 
+   2022 | Cusinato, Alnes, van Maren, Boccalaro, Ledergerber, Adamantidis, Imbach, Schindler +2 | Intrinsic neural timescales in the temporal lobe support an auditory processing hierarchy |  None(None):None | 10.1101/2022.09.27.509695 | posted-content 
+## gutknecht2021
+   2021 | Gutknecht, Wibral, Makkeh | Bits and pieces: understanding information decomposition from part-whole relationships and formal logic | Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences 477(2251):20210110 | 10.1098/rspa.2021.0110 | journal-article 
+   2025 | Gutknecht, A. J., Makkeh, A., Wibral, M. | Author response for "From Babel to Boole: the logical organization of information decompositions" |  None(None):None | 10.1098/rspa.2024.0174/v3/response1 | peer-review 
+## tononi1994
+   1994 | Tononi, Sporns, Edelman | A measure for brain complexity: relating functional segregation and integration in the nervous system. | Proceedings of the National Academy of Sciences 91(11):5033-5037 | 10.1073/pnas.91.11.5033 | journal-article 
+   1996 | Tononi, Sporns, Edelman | A complexity measure for selective matching of signals by the brain. | Proceedings of the National Academy of Sciences 93(8):3422-3427 | 10.1073/pnas.93.8.3422 | journal-article 
+## boly2012
+   2012 | Boly, Moran, Murphy, Boveroux, Bruno, Noirhomme, Ledoux, Bonhomme +4 | Connectivity Changes Underlying Spectral EEG Changes during Propofol-Induced Loss of Consciousness | The Journal of Neuroscience 32(20):7082-7090 | 10.1523/jneurosci.3769-11.2012 | journal-article 
+   2013 | Guldenmund, Demertzi, Boveroux, Boly, Vanhaudenhuyse, Bruno, Gosseries, Noirhomme +4 | Thalamus, Brainstem and Salience Network Connectivity Changes During Propofol-Induced Sedation and Unconsciousness | Brain Connectivity 3(3):273-285 | 10.1089/brain.2012.0117 | journal-article 
+## lee2013
+   2013 | Lee, Ku, Noh, Baek, Choi, Mashour | Disruption of Frontal–Parietal Communication by Ketamine, Propofol, and Sevoflurane | Anesthesiology 118(6):1264-1275 | 10.1097/aln.0b013e31829103f5 | journal-article 
+   2013 | Dickinson | Faculty Opinions recommendation of Disruption of frontal-parietal communication by ketamine, propofol, and sevoflurane. | Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature None(None):None | 10.3410/f.718023266.793479378 | dataset 
+## sarasso2015
+   2015 | Sarasso, Boly, Napolitani, Gosseries, Charland-Verville, Casarotto, Rosanova, Casali +6 | Consciousness and Complexity during Unresponsiveness Induced by Propofol, Xenon, and Ketamine | Current Biology 25(23):3099-3105 | 10.1016/j.cub.2015.10.014 | journal-article 
+   2019 | Colombo, Napolitani, Boly, Gosseries, Casarotto, Rosanova, Brichant, Boveroux +5 | The spectral exponent of the resting EEG indexes the presence of consciousness during unresponsiveness induced by propofol, xenon, and ketam | NeuroImage 189(None):631-644 | 10.1016/j.neuroimage.2019.01.024 | journal-article 

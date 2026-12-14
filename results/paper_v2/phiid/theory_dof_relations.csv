@@ -1,0 +1,10 @@
+relation,in_null_space,max_abs_violation_bits
+rts - str = 0,True,8.881784197001252e-16
+rtx - ytr = 0,True,0.0
+rty - xtr = 0,True,0.0
+stx - yts = 0,True,4.440892098500626e-16
+sty - xts = 0,True,6.140921104957897e-16
+xtx - yty = 0,True,4.440892098500626e-16
+null-space dimension,True,6.0
+net_integration_balance = (rts+xts+yts) - (str+stx+sty) = 0,True,8.881784197001252e-16
+broadcast (xtr+ytr+str) - (rtx+rty+rts) = 0,True,8.881784197001252e-16

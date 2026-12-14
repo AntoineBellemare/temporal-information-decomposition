@@ -1,0 +1,592 @@
+{
+ "rosas2016understanding": [
+  "FT",
+  "Three variables forming a Markov chain carry no synergistic information and no private information between the end variables; maps onto S = U2 = 0 for first-order Markov processes (Pedro T2).",
+  "Location: arXiv 1509.04555v1 Section V-B, Corollary 12, Eq. (72) (full text read). Published Entropy version: Corollary 6 in subsection \"Markov Chains\" (seen in a web-search snippet of the publisher page; the publisher site refuses scripted access, so the published section number 5.2 is inferred from the arXiv layout). Result is for a symmetric decomposition of the dual total correlation, not a target-based PID."
+ ],
+ "faes2022new": [
+  "AB",
+  "O-information rate and its spectral expansion for multivariate rhythmic processes; time-series toy models with known temporal structure (Pedro, 23 Sep 2025).",
+  "Identity inferred: the hyperlink in Pedro's e-mail is lost in the plain-text export. Published title differs from the arXiv title (2202.04179). Abstract read on arXiv full text."
+ ],
+ "faes2017multiscale": [
+  "AB",
+  "Exact redundant and synergistic information transfer for Gaussian processes at multiple temporal scales from VAR/state-space parameters.",
+  "Alternative candidate for Pedro's \"Faes et al.\" pointer; sources are different processes, not lags of one process."
+ ],
+ "mediano2022integrated": [
+  "FT",
+  "Integrated information (Phi-R) of coupled Kuramoto oscillators as a function of the integration timescale tau; redundancy at short, synergy at long timescales (Fig. 5).",
+  "Read in arXiv version 2106.10211; multivariate system, not a single process."
+ ],
+ "kraskov2004estimating": [
+  "AB",
+  "k-nearest-neighbour (KSG) mutual-information estimator used for the nonlinear tPID estimator.",
+  "No caveat."
+ ],
+ "liardi2025null": [
+  "FT",
+  "NuMIT: normalise PID atoms as quantiles of a null distribution from systems with the same total mutual information (Pedro S2).",
+  "Confirmed: PLoS Comput Biol 21(11): e1013629, published 5 Nov 2025; code github.com/alberto-liardi/NuMIT. No KSG estimator in this paper."
+ ],
+ "rosas2020reconciling": [
+  "FT",
+  "Example of a Mediano co-authored study using the KSG estimator (via JIDT) for emergence criteria.",
+  "Only a candidate for Pedro's lost \"like we did here\" link: KSG is used for the flocking simulation, not stated for the ECoG analysis. Do not cite as \"the\" example without checking the original e-mail hyperlink."
+ ],
+ "wollstadt2017breakdown": [
+  "FT",
+  "Nearest-neighbour (KSG-family) and NSB estimation of active information storage and transfer entropy in ferret LFP; AIS increased under isoflurane.",
+  "Information storage/transfer, not PID atoms."
+ ],
+ "faes2015estimating": [
+  "AB",
+  "Nearest-neighbour estimation with nonuniform embedding of predictive information decomposed into storage and transfer; applied to brain-heart dynamics during sleep.",
+  "Full text not retrievable; abstract only. Storage/transfer decomposition, not PID atoms."
+ ],
+ "gutknecht2025shannon": [
+  "AB",
+  "Shannon invariants: PID-related quantities that depend only on entropy, usable without choosing a redundancy function (Pedro T1).",
+  "arXiv preprint 2504.15779, no journal version found in Crossref/OpenAlex on 2026-11-10. Identity with Pedro's \"Shannon observable\" remark is inferred."
+ ],
+ "williams2010nonnegative": [
+  "AB",
+  "Original partial information decomposition and redundancy lattice.",
+  "arXiv preprint only (1004.2515); never published in a journal."
+ ],
+ "barrett2015exploration": [
+  "FT",
+  "For jointly Gaussian systems with a univariate target, PIDs whose redundancy and unique terms depend only on source-target marginals reduce to MMI; synergy is the extra information of the weaker source given the stronger one. Also analyses dynamical Gaussian systems with the target's own past as a source.",
+  "Read in arXiv version 1411.2832v2."
+ ],
+ "mediano2025toward": [
+  "REC",
+  "Integrated Information Decomposition (PhiID).",
+  "Current status: published, PNAS 122(39): e2423297122 (22 Sep 2025). The 2021 arXiv preprint (2109.13186) has a different title (\"Towards an extended taxonomy ...\"). Record only."
+ ],
+ "rosas2019quantifying": [
+  "FT",
+  "O-information; for three variables it coincides with the interaction information (co-information), i.e. R - S.",
+  "Read in arXiv version 1902.11239."
+ ],
+ "ince2017statistical": [
+  "AB",
+  "Gaussian-copula mutual information estimation.",
+  "Year: online 2016, print 2017."
+ ],
+ "lizier2012local": [
+  "REC",
+  "Definition of (local) active information storage.",
+  "Full text and abstract not retrievable; the relation AIS = H - entropy rate is taken from vonwegner2018partial (full text)."
+ ],
+ "wibral2014local": [
+  "AB",
+  "Local active information storage applied to neural data.",
+  "No caveat."
+ ],
+ "bialek2001predictability": [
+  "AB",
+  "Predictive information: mutual information between past and future of a time series.",
+  "No caveat."
+ ],
+ "crutchfield2003regularities": [
+  "AB",
+  "Entropy-rate convergence and measures of memory (excess entropy) for stationary processes.",
+  "No caveat."
+ ],
+ "grassberger1986toward": [
+  "REC",
+  "Early quantitative theory of the self-generated complexity (memory) of sequences.",
+  "Record only; no abstract available. Cite alongside crutchfield2003regularities."
+ ],
+ "theiler1992testing": [
+  "REC",
+  "Surrogate-data method for testing nonlinearity.",
+  "Record only. Crossref stores the last author as family \"Doyne Farmer\"; corrected to \"Farmer, J. Doyne\" from the OpenAlex record."
+ ],
+ "schreiber1996improved": [
+  "AB",
+  "IAAFT surrogates: same autocorrelations and amplitude distribution as the data.",
+  "No caveat."
+ ],
+ "schreiber2000surrogate": [
+  "REC",
+  "Review of surrogate time-series methods.",
+  "Record only."
+ ],
+ "panzeri1996analytical": [
+  "AB",
+  "Analytical first-order bias of plug-in information estimates.",
+  "Two Crossref DOIs exist for this article; the Taylor & Francis DOI 10.1080/0954898X.1996.11978656 carries full metadata."
+ ],
+ "treves1995upward": [
+  "AB",
+  "Upward bias of information estimates from limited samples.",
+  "No caveat."
+ ],
+ "panzeri2007correcting": [
+  "AB",
+  "Review of sampling-bias corrections for information estimates.",
+  "No caveat."
+ ],
+ "paninski2003estimation": [
+  "REC",
+  "Bias and variance of entropy and mutual-information estimators.",
+  "Record only."
+ ],
+ "berry2017aasm": [
+  "REC",
+  "AASM scoring rules (30-s epochs; W, N1, N2, N3, R).",
+  "This is the journal summary of manual version 2.4. The dataset README states scoring followed version 2.2 (Berry et al. 2015), which has no DOI; see unverified list."
+ ],
+ "gramfort2013meg": [
+  "FT",
+  "MNE-Python software.",
+  "Crossref and OpenAlex list only the first author; the 11-author list was taken from the article PDF."
+ ],
+ "donoghue2020parameterizing": [
+  "FT",
+  "specparam/FOOOF parameterisation of power spectra into periodic and aperiodic components.",
+  "Read in bioRxiv version."
+ ],
+ "bertschinger2014quantifying": [
+  "REC",
+  "Unique information determined by the source-target marginals; the property behind the Gaussian MMI result.",
+  "Record only; role confirmed through barrett2015exploration full text."
+ ],
+ "griffith2014quantifying": [
+  "REC",
+  "A proposed synergy measure; context for the Gaussian MMI result.",
+  "Book chapter; record only."
+ ],
+ "mcgill1954multivariate": [
+  "REC",
+  "Interaction information (co-information).",
+  "Record only."
+ ],
+ "cover2005elements": [
+  "REC",
+  "Textbook identities: Gaussian mutual information, entropy rate, data-processing inequality, entropy rate of Gaussian processes from the spectrum.",
+  "Second edition; Crossref dates it 2005 (print copyright 2006). Section numbers not checked."
+ ],
+ "brockwell1991time": [
+  "REC",
+  "Autocovariance, partial autocorrelation function, spectral density of stationary processes.",
+  "Book; record only."
+ ],
+ "takens1981detecting": [
+  "REC",
+  "Delay-embedding theorem.",
+  "Book chapter; record only."
+ ],
+ "kay2018exact": [
+  "REC",
+  "Alternative exact PIDs for Gaussian systems.",
+  "Record only."
+ ],
+ "lizier2018information": [
+  "REC",
+  "Review of PID approaches.",
+  "Record only."
+ ],
+ "gutknecht2021bits": [
+  "REC",
+  "Logical/part-whole foundations of PID.",
+  "Record only."
+ ],
+ "kolchinsky2022novel": [
+  "REC",
+  "Alternative approach to defining PID redundancy.",
+  "Record only."
+ ],
+ "james2018dit": [
+  "REC",
+  "dit toolbox (v1 analysis).",
+  "Crossref author names are mis-split; corrected from OpenAlex."
+ ],
+ "combrisson2022frites": [
+  "REC",
+  "Frites toolbox (candidate host for a tPID implementation).",
+  "Record only."
+ ],
+ "lizier2014jidt": [
+  "REC",
+  "JIDT toolbox (KSG, AIS implementations).",
+  "Record only. Neither Crossref nor OpenAlex gives an article number, so the entry has no pages field."
+ ],
+ "wollstadt2019idtxl": [
+  "REC",
+  "IDTxl toolbox (AIS, TE, PID).",
+  "Record only."
+ ],
+ "ehrlich2024partial": [
+  "AB",
+  "Nearest-neighbour estimator for a continuous PID (shared exclusions).",
+  "Not applied to neural data in the abstract."
+ ],
+ "pakman2021estimating": [
+  "AB",
+  "Estimator of unique information for continuous variables (copula-based).",
+  "NeurIPS 2021 paper identified through arXiv 2102.00218 (journal_ref \"NeurIPS 2021\"); no DOI."
+ ],
+ "luppi2024information": [
+  "REC",
+  "Review of information decomposition in neuroscience.",
+  "Record only."
+ ],
+ "mediano2022greater": [
+  "REC",
+  "Review of information decomposition and causal emergence.",
+  "Record only."
+ ],
+ "bartlett1946theoretical": [
+  "REC",
+  "Sampling properties of autocorrelated series (effective sample size).",
+  "Record only."
+ ],
+ "afyouni2019effective": [
+  "AB",
+  "Autocorrelation reduces effective degrees of freedom in fMRI correlation estimates.",
+  "No caveat."
+ ],
+ "esparza2026automatic": [
+  "REC",
+  "Automatic sleep-scoring model associated with the dataset (source of the stage_ai labels).",
+  "Record only; link to the dataset inferred from the dataset description."
+ ],
+ "lopezlarraz2025bitbrain": [
+  "AB",
+  "Sleep dataset: 128 nights, PSG plus headband, consensus of three scorers, AASM criteria.",
+  "No data-descriptor paper found; cite the dataset. Version v1.1.1 (registered 22 May 2025) was the newest DOI on the local download date (3 Apr 2026); confirm the snapshot. Other DOIs: v1.0.0 (2024, title \"Bitbrain Open Access Sleep Dataset\"), v1.1.3 (2026)."
+ ],
+ "murray2014hierarchy": [
+  "FT",
+  "Intrinsic timescales from exponential decay of spike-count autocorrelation; hierarchy across primate cortex.",
+  "Read in PMC author manuscript."
+ ],
+ "watanabe2019atypical": [
+  "AB",
+  "Intrinsic neural timescale estimated from the autocorrelation of resting-state fMRI signals.",
+  "No caveat."
+ ],
+ "gao2020neuronal": [
+  "FT",
+  "Neuronal timescales inferred from the knee of the aperiodic power spectrum of intracranial recordings.",
+  "Read in bioRxiv version; formula text garbled in extraction, so no explicit formula quoted."
+ ],
+ "zeraati2022flexible": [
+  "AB",
+  "Exponential fitting of sample autocorrelation gives biased timescales in finite samples.",
+  "No caveat."
+ ],
+ "raut2020hierarchical": [
+  "AB",
+  "Hierarchy of timescales in human fMRI (slower autocorrelation decay in higher-order regions).",
+  "No caveat."
+ ],
+ "zilio2021intrinsic": [
+  "AB",
+  "EEG autocorrelation window and power-law exponent; prolonged timescales in anaesthesia, unresponsive wakefulness and N1-N3 sleep.",
+  "No caveat."
+ ],
+ "wolff2022intrinsic": [
+  "REC",
+  "Review of intrinsic neural timescales.",
+  "Record only."
+ ],
+ "shinn2023functional": [
+  "AB",
+  "Spatial and temporal autocorrelation explain many network-topology measures in resting-state fMRI.",
+  "Abstract read in bioRxiv version (different preprint title)."
+ ],
+ "rudelt2021embedding": [
+  "AB",
+  "History dependence: mutual information between the entire past and current spiking, with an information timescale.",
+  "No caveat."
+ ],
+ "lempel1976complexity": [
+  "AB",
+  "Lempel-Ziv complexity of finite sequences.",
+  "No caveat."
+ ],
+ "ziv1978compression": [
+  "AB",
+  "Compressibility of individual sequences and its asymptotic optimality.",
+  "No caveat."
+ ],
+ "kaspar1987easily": [
+  "AB",
+  "Practical algorithm for Lempel-Ziv complexity.",
+  "No caveat."
+ ],
+ "amigo2004estimating": [
+  "AB",
+  "Normalised Lempel-Ziv complexity as an estimator (lower bound) of entropy rate.",
+  "No caveat."
+ ],
+ "aboy2006interpretation": [
+  "AB",
+  "Lempel-Ziv complexity of biomedical signals reflects signal bandwidth and harmonic variability.",
+  "No caveat."
+ ],
+ "schartner2015complexity": [
+  "AB",
+  "Lempel-Ziv complexity of spontaneous EEG decreases under propofol anaesthesia.",
+  "No caveat."
+ ],
+ "schartner2017global": [
+  "AB",
+  "Lempel-Ziv complexity of intracranial EEG decreases in NREM sleep (10 patients).",
+  "Volume and issue (2017, 1) taken from OpenAlex; Crossref has none."
+ ],
+ "casali2013theoretically": [
+  "AB",
+  "Perturbational complexity index (compression of TMS-evoked responses).",
+  "No caveat."
+ ],
+ "mediano2021decomposing": [
+  "FT",
+  "Decomposition of a difference in a nonlinear feature (e.g. LZ) into spectral, phasic and interaction components using null models.",
+  "Read in arXiv version 2009.10015."
+ ],
+ "mediano2023spectrally": [
+  "AB",
+  "Entropy rate estimated with state-space models (CSER) and decomposed spectrally; LZ as entropy-rate estimator.",
+  "eLife reviewed preprint (posted content, 12 Sep 2023); no version of record found in Crossref on 2026-11-10."
+ ],
+ "medel2023complexity": [
+  "AB",
+  "Strong inverse monotonic relation between 1/f slope and Lempel-Ziv complexity (simulations, rat EEG, monkey ECoG).",
+  "No caveat."
+ ],
+ "hohn2024spectral": [
+  "AB",
+  "Broadband slope steepens and LZ decreases from wake to N3 (28 subjects); REM best separated by the 30-45 Hz slope.",
+  "No caveat."
+ ],
+ "he2014scale": [
+  "REC",
+  "Review of scale-free (1/f) brain activity.",
+  "Record only."
+ ],
+ "gao2017inferring": [
+  "AB",
+  "Spectral exponent as a proxy for excitation/inhibition balance.",
+  "Abstract read in bioRxiv version."
+ ],
+ "lendner2020electrophysiological": [
+  "AB",
+  "1/f spectral slope separates wakefulness from anaesthesia, NREM and REM sleep.",
+  "No caveat."
+ ],
+ "colombo2019spectral": [
+  "AB",
+  "Spectral exponent of resting EEG under propofol, xenon and ketamine; relation to PCI.",
+  "No caveat."
+ ],
+ "miskovic2019changes": [
+  "AB",
+  "Multiscale entropy and spectral scaling across sleep stages; surrogate tests attribute most entropy change to the linear power spectrum.",
+  "Year: online 2018, print 2019."
+ ],
+ "kozhemiako2022sources": [
+  "AB",
+  "Within individuals the 30-45 Hz slope steepens from wake to NREM to REM (N = 10,255 recordings).",
+  "No caveat."
+ ],
+ "borbely1981sleep": [
+  "REC",
+  "Sleep stages and EEG power density (classical spectral quantification of sleep).",
+  "Record only."
+ ],
+ "steriade1993thalamocortical": [
+  "AB",
+  "Thalamocortical origin of sleep oscillations.",
+  "No caveat."
+ ],
+ "achermann1997low": [
+  "REC",
+  "Slow (<1 Hz) oscillations in human sleep EEG.",
+  "Record only."
+ ],
+ "prerau2017sleep": [
+  "AB",
+  "Multitaper spectral analysis of sleep EEG.",
+  "No caveat."
+ ],
+ "vallat2021open": [
+  "FT",
+  "Automated staging from per-epoch features including relative spectral power in slow, delta, theta, alpha, sigma and beta bands (Welch).",
+  "Read in bioRxiv version."
+ ],
+ "fernandez2020sleep": [
+  "AB",
+  "Sleep spindles: mechanisms and functions.",
+  "No caveat."
+ ],
+ "danker2009interrater": [
+  "AB",
+  "Inter-rater agreement of AASM scoring (overall 82.0%, kappa 0.76).",
+  "Author names are stored in capitals in Crossref; case normalised."
+ ],
+ "king2013information": [
+  "REC",
+  "Information sharing between EEG signals indexes consciousness in non-communicative patients.",
+  "Record only."
+ ],
+ "imperatori2021cross": [
+  "AB",
+  "wPLI and wSMI connectivity across wake, N2, N3, REM; adds to power features.",
+  "No caveat."
+ ],
+ "olofsen2008permutation": [
+  "REC",
+  "Permutation entropy of EEG tracks anaesthetic drug effect.",
+  "Record only."
+ ],
+ "bandt2017new": [
+  "AB",
+  "Permutation-entropy variant (\"distance to white noise\") as a depth-of-sleep measure.",
+  "No caveat."
+ ],
+ "luppi2024synergistic": [
+  "AB",
+  "PhiID synergy in a \"synergistic workspace\" is reduced under anaesthesia and in disorders of consciousness.",
+  "Year: reviewed preprint 2023, version of record 2024."
+ ],
+ "faes2014information": [
+  "AB",
+  "Information storage and transfer among EEG band-power and heart-rate series during sleep (10 subjects).",
+  "Full text not retrievable."
+ ],
+ "pinzuti2023information": [
+  "AB",
+  "Frequency-resolved active information storage under isoflurane.",
+  "No caveat."
+ ],
+ "lizier2013towards": [
+  "AB",
+  "PID applied to distributed computation; information modification as synergy between information sources.",
+  "No caveat."
+ ],
+ "wibral2017quantifying": [
+  "AB",
+  "PID-based information modification in developing neural cultures.",
+  "No caveat."
+ ],
+ "flecker2011partial": [
+  "AB",
+  "PID used to separate storage, transfer and modification in cellular automata.",
+  "No caveat."
+ ],
+ "faes2016information": [
+  "AB",
+  "Decomposition of target information into storage, transfer and modification in multivariate (VAR) processes.",
+  "Crossref/OpenAlex date 24 Dec 2016; volume 19(1) is the 2017 volume and may be cited as 2017."
+ ],
+ "faes2025partial": [
+  "AB",
+  "Partial information rate decomposition: PID for processes with temporal structure, spectral implementation.",
+  "No caveat."
+ ],
+ "sparacino2025decomposing": [
+  "AB",
+  "Partial information rate decomposition with frequency-domain MMI redundancy.",
+  "No caveat."
+ ],
+ "faes2025predictive": [
+  "AB",
+  "Predictive information between present and past network states split into unique, redundant, synergistic parts from the past of each unit.",
+  "No caveat."
+ ],
+ "james2011anatomy": [
+  "AB",
+  "Decomposition of the information in one observation of a discrete process with respect to its past and future.",
+  "No caveat."
+ ],
+ "fraser1986independent": [
+  "AB",
+  "Lagged mutual information of a single series; first minimum as embedding delay.",
+  "No caveat."
+ ],
+ "fraser1989information": [
+  "AB",
+  "Entropy of delay-coordinate measurements separated into noise and deterministic parts; choice of delay.",
+  "No caveat."
+ ],
+ "palus1995testing": [
+  "FT",
+  "Redundancies of lagged copies of one series, linear and nonlinear forms, as functions of lag and embedding dimension, tested against surrogates.",
+  "Abstract read in arXiv version comp-gas/9406002. Two Crossref DOIs exist; 10.1016/0167-2789(95)90079-9 used."
+ ],
+ "palus1996nonlinearity": [
+  "REC",
+  "Tests of nonlinearity in normal human EEG.",
+  "Record only (title)."
+ ],
+ "prichard1995generalized": [
+  "FT",
+  "Generalised redundancies from correlation integrals for time-series analysis.",
+  "Abstract read in arXiv version comp-gas/9405006."
+ ],
+ "pompe1993measuring": [
+  "REC",
+  "Information-based measurement of statistical dependences within a single time series.",
+  "Record only (title)."
+ ],
+ "granger1994using": [
+  "AB",
+  "Mutual-information function for choosing lags in nonlinear models.",
+  "Abstract concerns a pair of series."
+ ],
+ "vonwegner2017information": [
+  "REC",
+  "Information-theoretical analysis (non-Markovianity, periodicities) of EEG microstate sequences.",
+  "Record only (title)."
+ ],
+ "vonwegner2018partial": [
+  "FT",
+  "Partial autoinformation: conditional MI between X[n] and X[n+k] given all intermediate values; relation to entropy rate and active information storage.",
+  "No caveat."
+ ],
+ "vlachos2010nonuniform": [
+  "AB",
+  "Nonuniform embedding: lags selected progressively by information criteria.",
+  "No caveat."
+ ],
+ "brenner2000synergy": [
+  "AB",
+  "Synergy among spikes at different times about a stimulus.",
+  "Target is an external stimulus."
+ ],
+ "varley2023decomposing": [
+  "AB",
+  "PhiID with a shared-exclusion redundancy; temporal decomposition for multivariate neural data.",
+  "No caveat."
+ ],
+ "goodwell2017temporal": [
+  "AB",
+  "\"Temporal information partitioning\": PID with time-lagged sources in environmental time series; rescaled redundancy.",
+  "Full text not retrievable (publisher 403)."
+ ],
+ "goodwell2017tipnets": [
+  "AB",
+  "Networks of lagged PID links between environmental variables.",
+  "Full text not retrievable. A search snippet indicates a variable's own history can act as a source."
+ ],
+ "goodwell2019changing": [
+  "AB",
+  "Closest precedent: lagged mutual information between the current state of one binary precipitation series and two of its time-lagged histories.",
+  "Full text not retrievable. That the two-history information is split into unique, redundant and synergistic parts is seen only in a web-search snippet of the article PDF; read the paper before finalising the novelty wording."
+ ],
+ "goodwell2020debates": [
+  "AB",
+  "Overview of lagged information partitioning in Earth science.",
+  "No caveat."
+ ],
+ "stam2005nonlinear": [
+  "REC",
+  "Review of nonlinear analysis of EEG/MEG.",
+  "Record only."
+ ]
+}

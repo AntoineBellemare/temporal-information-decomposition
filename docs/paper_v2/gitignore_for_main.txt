@@ -1,0 +1,63 @@
+# Dependencies (install via pip)
+dit/
+integrated-info-decomp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (raw datasets, reproducible from OpenNeuro / source)
+data/
+
+# Generated analysis artifacts of the earlier version (large; reproducible from scripts)
+results/*
+
+# Paper v2: tables and figures are tracked; per-epoch caches are not
+# (listed with checksums in results/paper_v2/LARGE_FILES_NOT_IN_GIT.csv)
+!results/paper_v2/
+results/paper_v2/sleep/cache/
+results/paper_v2/sleep/per_epoch/
+results/paper_v2/toy/_tmp/
+results/paper_v2/toy/summary_nan_check.csv
+
+# Kept off the public repository
+paper/response_to_*.md
